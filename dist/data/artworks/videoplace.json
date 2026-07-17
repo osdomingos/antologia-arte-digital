@@ -1,0 +1,68 @@
+{
+  "id": 9,
+  "slug": "videoplace",
+  "title": "Videoplace",
+  "artist_name": "Myron Krueger",
+  "artist_country": "Estados Unidos",
+  "year_label": "1974",
+  "start_year": 1974,
+  "period_label": "1970–1979",
+  "period_color": "#24a77c",
+  "medium": "Instalação interativa com câmeras, projeção em tempo real e visão computacional",
+  "summary": "Ambiente interativo pioneiro no qual o corpo do visitante torna-se a principal interface entre pessoa e computador.",
+  "artist_bio": "Myron Krueger (1942) é um artista e pesquisador norte-americano considerado um dos pioneiros da arte interativa. Desde o final da década de 1960 investiga ambientes responsivos, realidade artificial e interfaces baseadas no corpo humano.",
+  "statement": "Videoplace substitui teclado, mouse e botões pelo próprio corpo do participante. A interação passa a ocorrer por gestos, deslocamentos e presença física.",
+  "body_text": "Videoplace foi desenvolvido a partir de uma série de pesquisas iniciadas por Myron Krueger no final da década de 1960 sobre ambientes responsivos. O sistema utiliza câmeras para captar a silhueta do visitante e projetá-la em uma tela juntamente com elementos gráficos gerados pelo computador.\n\nAo mover o corpo, o participante interage diretamente com objetos virtuais, figuras geométricas e outras pessoas presentes em diferentes espaços. Não existem controles físicos: o corpo inteiro torna-se a interface.\n\nA obra antecipa conceitos que hoje fazem parte de videogames, instalações imersivas, realidade aumentada, interfaces gestuais e visão computacional. Em vez de controlar o computador através de dispositivos externos, o visitante passa a habitar um ambiente que responde continuamente às suas ações.\n\nVideoplace representa uma mudança decisiva na história da arte digital. O computador deixa de produzir apenas imagens e passa a construir situações interativas nas quais obra e público existem simultaneamente.",
+  "quote_text": "The interface is the environment.",
+  "quote_author": "Myron Krueger",
+  "portrait_url": "/assets/videoplace/myron-krueger.jpg",
+  "hero_url": "/assets/videoplace/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/videoplace/01.jpg",
+      "alt": "Visitante interagindo com Videoplace",
+      "caption": "Videoplace, primeira metade da década de 1970."
+    },
+    {
+      "url": "/assets/videoplace/02.jpg",
+      "alt": "Silhuetas digitais em Videoplace",
+      "caption": "O corpo torna-se interface para interação."
+    },
+    {
+      "url": "/assets/videoplace/03.gif",
+      "alt": "Registro histórico da instalação",
+      "caption": "Sistema pioneiro de interação em tempo real."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Myron+Krueger+Videoplace",
+      "title": "Pesquisar vídeos sobre Videoplace"
+    }
+  ],
+  "references": [
+    {
+      "url": "http://www.myronkrueger.com/videoplace.html",
+      "label": "Myron Krueger — Videoplace"
+    },
+    {
+      "url": "https://collections.vam.ac.uk/item/O1370236/videoplace-installation-krueger-myron/",
+      "label": "Victoria & Albert Museum — Videoplace"
+    },
+    {
+      "url": "https://dam.org/museum/artists_ui/artists/myron-krueger/",
+      "label": "Digital Art Museum — Myron Krueger"
+    }
+  ],
+  "tags": [
+    "arte interativa",
+    "visão computacional",
+    "interface",
+    "corpo",
+    "ambiente responsivo",
+    "instalação",
+    "realidade artificial",
+    "interação"
+  ]
+}

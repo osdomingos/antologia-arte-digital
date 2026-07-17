@@ -1,0 +1,70 @@
+{
+  "id": 30,
+  "slug": "re-move",
+  "title": "re-move.org",
+  "artist_name": "LIA",
+  "artist_country": "Áustria",
+  "year_label": "1999–2003",
+  "start_year": 1999,
+  "period_label": "1990–1999",
+  "period_color": "#9b59b6",
+  "medium": "Net art, arte generativa, website interativo",
+  "summary": "Website generativo em que linhas, formas e sons respondem continuamente aos movimentos do cursor do visitante.",
+  "artist_bio": "LIA é uma artista austríaca pioneira da arte generativa e da net art. Desde o final da década de 1990 produz obras baseadas em algoritmos, interação e animação em tempo real, sendo uma das principais referências internacionais em programação criativa.",
+  "statement": "re-move.org transforma o navegador em um espaço de desenho vivo, onde cada movimento do visitante modifica continuamente a composição visual.",
+  "body_text": "Desenvolvido entre 1999 e 2003, re-move.org é um dos marcos da primeira geração da arte generativa para navegadores web.\n\nA obra consiste em um conjunto de páginas interativas nas quais linhas, pontos e superfícies geométricas respondem continuamente aos movimentos do cursor do usuário. Não existe uma imagem final ou uma sequência fixa de eventos: cada interação produz uma composição diferente.\n\nMuito antes da popularização do HTML5 ou do p5.js, LIA explorava JavaScript, DHTML e animações vetoriais para criar experiências visuais fluidas diretamente no navegador.\n\nA simplicidade formal da obra esconde uma investigação profunda sobre movimento, percepção, tempo e interação. Em vez de apresentar imagens prontas, re-move.org convida o visitante a construir continuamente o próprio acontecimento visual.\n\nA preservação realizada pela Net Art Anthology consolidou a obra como uma das referências fundamentais da história da arte generativa online.",
+  "quote_text": "Movement is the image.",
+  "quote_author": "LIA",
+  "portrait_url": "/assets/re-move/portrait.jpg",
+  "hero_url": "/assets/re-move/hero.png",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/re-move/01.png",
+      "alt": "Interface de re-move.org",
+      "caption": "A composição reage ao movimento do cursor."
+    },
+    {
+      "url": "/assets/re-move/02.png",
+      "alt": "Estudo visual",
+      "caption": "Linhas e superfícies são geradas em tempo real."
+    },
+    {
+      "url": "/assets/re-move/03.png",
+      "alt": "Versão preservada",
+      "caption": "Documentação da obra na Net Art Anthology."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=LIA+re-move.org",
+      "title": "Pesquisar vídeos sobre re-move.org"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/re-move-org",
+      "label": "Net Art Anthology — re-move.org"
+    },
+    {
+      "url": "https://www.re-move.org/",
+      "label": "Site oficial da obra"
+    },
+    {
+      "url": "https://liaworks.com/",
+      "label": "Site oficial de LIA"
+    }
+  ],
+  "tags": [
+    "net art",
+    "arte generativa",
+    "JavaScript",
+    "interatividade",
+    "LIA",
+    "algoritmo",
+    "creative coding",
+    "browser art",
+    "internet",
+    "programação"
+  ]
+}

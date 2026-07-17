@@ -1,0 +1,70 @@
+{
+  "id": 33,
+  "slug": "domestic-tension",
+  "title": "Domestic Tension",
+  "artist_name": "Wafaa Bilal",
+  "artist_country": "Iraque / Estados Unidos",
+  "year_label": "2007",
+  "start_year": 2007,
+  "period_label": "2000–2009",
+  "period_color": "#00a878",
+  "medium": "Performance, instalação interativa, internet, telepresença",
+  "summary": "Performance de um mês na qual visitantes online podiam controlar remotamente uma arma de paintball apontada para o artista.",
+  "artist_bio": "Wafaa Bilal (1966) é um artista iraquiano radicado nos Estados Unidos. Seu trabalho investiga guerra, vigilância, tecnologias militares, participação remota e as consequências humanas dos conflitos armados.",
+  "statement": "Domestic Tension transforma a internet em um espaço de responsabilidade ética, revelando como a distância tecnológica modifica nossa relação com a violência.",
+  "body_text": "Realizada em 2007 na FlatFile Gallery, em Chicago, Domestic Tension consistiu em uma performance contínua de trinta dias. Wafaa Bilal permaneceu vivendo dentro da galeria enquanto uma arma de paintball controlada pela internet permanecia permanentemente apontada para ele.\n\nQualquer pessoa conectada ao website podia assumir o controle da arma, mirar e disparar em tempo real. Durante a performance foram efetuados mais de sessenta mil disparos por participantes distribuídos ao redor do mundo.\n\nAlém da violência física, a obra tornou-se um espaço intenso de debate. Enquanto alguns visitantes tentavam proteger Bilal desenvolvendo softwares para bloquear os tiros, outros organizavam ataques coordenados. O projeto revelou como anonimato, distância e interfaces digitais transformam decisões éticas em simples gestos mecânicos.\n\nDomestic Tension tornou-se uma das obras mais influentes da arte digital do século XXI por discutir telepresença, guerra remota, participação online e responsabilidade moral em ambientes conectados.",
+  "quote_text": "Distance changes responsibility.",
+  "quote_author": "Wafaa Bilal",
+  "portrait_url": "/assets/domestic-tension/portrait.jpg",
+  "hero_url": "/assets/domestic-tension/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/domestic-tension/01.jpg",
+      "alt": "Wafaa Bilal durante a performance",
+      "caption": "O artista permaneceu durante trinta dias sob a mira da arma controlada pela internet."
+    },
+    {
+      "url": "/assets/domestic-tension/02.jpg",
+      "alt": "Interface do website",
+      "caption": "Participantes podiam controlar a arma remotamente."
+    },
+    {
+      "url": "/assets/domestic-tension/03.jpg",
+      "alt": "Documentação da instalação",
+      "caption": "A performance tornou-se um marco da arte participativa online."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Wafaa+Bilal+Domestic+Tension",
+      "title": "Pesquisar vídeos sobre Domestic Tension"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/domestic-tension",
+      "label": "Net Art Anthology — Domestic Tension"
+    },
+    {
+      "url": "https://wafaabilal.com/",
+      "label": "Site oficial de Wafaa Bilal"
+    },
+    {
+      "url": "https://sites.rhizome.org/anthology/domestic-tension.html",
+      "label": "Versão preservada da obra"
+    }
+  ],
+  "tags": [
+    "net art",
+    "performance",
+    "telepresença",
+    "guerra",
+    "vigilância",
+    "participação",
+    "internet",
+    "Wafaa Bilal",
+    "violência",
+    "arte digital"
+  ]
+}

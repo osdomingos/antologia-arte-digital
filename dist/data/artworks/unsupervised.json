@@ -1,0 +1,70 @@
+{
+  "id": 51,
+  "slug": "unsupervised",
+  "title": "Unsupervised",
+  "artist_name": "Refik Anadol",
+  "artist_country": "Turquia",
+  "year_label": "2022",
+  "start_year": 2022,
+  "period_label": "2020–Presente",
+  "period_color": "#8E24AA",
+  "medium": "Instalação audiovisual, inteligência artificial, aprendizagem de máquina",
+  "summary": "Instalação generativa que utiliza inteligência artificial para reinterpretar continuamente o acervo do Museum of Modern Art (MoMA), produzindo imagens inéditas em tempo real.",
+  "artist_bio": "Refik Anadol (1985) é um artista e pesquisador turco radicado em Los Angeles. Seu trabalho combina aprendizado de máquina, visualização de dados, arquitetura e arte pública para investigar novas formas de percepção produzidas pela inteligência artificial.",
+  "statement": "Unsupervised trata a inteligência artificial como uma ferramenta capaz de produzir interpretações inéditas da história da arte, em vez de apenas reproduzir imagens existentes.",
+  "body_text": "Comissionada pelo Museum of Modern Art de Nova York em 2022, Unsupervised foi desenvolvida a partir de um modelo de inteligência artificial treinado sobre o acervo do museu. Em vez de reproduzir obras específicas, o sistema aprende padrões formais presentes em mais de duzentos anos de produção artística e gera composições inéditas em fluxo contínuo.\n\nA instalação ocupa uma grande parede de LED onde imagens, cores e formas se transformam permanentemente. O resultado não é uma coleção de obras existentes, mas uma interpretação estatística da memória visual do museu, modificada em tempo real por processos computacionais.\n\nAo deslocar o aprendizado de máquina para dentro de uma instituição dedicada à preservação da arte, Unsupervised levanta questões sobre autoria, criatividade, arquivo, curadoria e o papel dos modelos generativos na produção cultural contemporânea.\n\nA obra tornou-se um marco da arte produzida com inteligência artificial ao aproximar pesquisa tecnológica, patrimônio artístico e experiência imersiva para um público amplo.",
+  "quote_text": "Can machines dream the history of art?",
+  "quote_author": "Refik Anadol",
+  "portrait_url": "/assets/unsupervised/portrait.jpg",
+  "hero_url": "/assets/unsupervised/hero.jpeg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/unsupervised/01.jpg",
+      "alt": "Instalação Unsupervised no MoMA",
+      "caption": "A instalação ocupa o átrio principal do Museum of Modern Art."
+    },
+    {
+      "url": "/assets/unsupervised/02.webp",
+      "alt": "Imagem generativa",
+      "caption": "As imagens são produzidas continuamente por um modelo de aprendizado de máquina."
+    },
+    {
+      "url": "/assets/unsupervised/03.jpg",
+      "alt": "Detalhe da instalação",
+      "caption": "O acervo do MoMA torna-se matéria-prima para novas composições visuais."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Refik+Anadol+Unsupervised",
+      "title": "Unsupervised"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://refikanadol.com/works/unsupervised/",
+      "label": "Página oficial da obra"
+    },
+    {
+      "url": "https://refikanadol.com/",
+      "label": "Site oficial de Refik Anadol"
+    },
+    {
+      "url": "https://www.moma.org/calendar/exhibitions/5535",
+      "label": "Museum of Modern Art (MoMA)"
+    }
+  ],
+  "tags": [
+    "inteligência artificial",
+    "IA generativa",
+    "aprendizado de máquina",
+    "visualização de dados",
+    "MoMA",
+    "arquivo",
+    "Refik Anadol",
+    "instalação",
+    "arte generativa",
+    "arte digital"
+  ]
+}

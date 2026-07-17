@@ -1,0 +1,70 @@
+{
+  "id": 41,
+  "slug": "material-speculation-isis",
+  "title": "Material Speculation: ISIS",
+  "artist_name": "Morehshin Allahyari",
+  "artist_country": "Irã",
+  "year_label": "2015–2016",
+  "start_year": 2015,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Escultura 3D, impressão 3D, arquivo digital, pesquisa",
+  "summary": "Série de esculturas impressas em 3D que reconstrói artefatos destruídos pelo Estado Islâmico e transforma cada objeto em um arquivo digital para o futuro.",
+  "artist_bio": "Morehshin Allahyari (1985) é uma artista, pesquisadora e escritora iraniana radicada nos Estados Unidos. Sua produção combina escultura, modelagem tridimensional, arquivos digitais, vídeo e código para discutir colonialismo, patrimônio cultural, tecnologia e narrativas do Oriente Médio.",
+  "statement": "Material Speculation: ISIS utiliza tecnologias de fabricação digital não apenas para reconstruir objetos perdidos, mas para preservar conhecimento ameaçado.",
+  "body_text": "Iniciada em 2015, após a destruição de importantes sítios arqueológicos em Hatra e Nínive pelo Estado Islâmico, Material Speculation: ISIS reconstrói digitalmente doze esculturas e artefatos históricos utilizando modelagem tridimensional e impressão 3D.\n\nCada objeto impresso contém em seu interior um cartão de memória e um pendrive com fotografias, mapas, artigos acadêmicos, vídeos e documentação histórica reunidos durante a pesquisa da artista. As esculturas tornam-se cápsulas do tempo, armazenando informações que poderão ser utilizadas por futuras gerações para compreender e reconstruir esse patrimônio.\n\nMais do que reproduzir objetos desaparecidos, Allahyari investiga quem controla a memória cultural na era digital. A série propõe a impressão 3D como ferramenta de resistência, preservação e descolonização do conhecimento, articulando tecnologia, arqueologia e política em um mesmo gesto artístico.",
+  "quote_text": "Technology can become an act of remembrance.",
+  "quote_author": "Morehshin Allahyari",
+  "portrait_url": "/assets/material-speculation-isis/portrait.jpg",
+  "hero_url": "/assets/material-speculation-isis/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/material-speculation-isis/01.jpg",
+      "alt": "King Uthal",
+      "caption": "Uma das reconstruções tridimensionais da série."
+    },
+    {
+      "url": "/assets/material-speculation-isis/02.jpg",
+      "alt": "Escultura aberta",
+      "caption": "As obras escondem dispositivos de armazenamento com documentação histórica."
+    },
+    {
+      "url": "/assets/material-speculation-isis/03.jpg",
+      "alt": "Vista da instalação",
+      "caption": "A impressão 3D torna-se ferramenta de preservação cultural."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Morehshin+Allahyari+Material+Speculation+ISIS",
+      "title": "Pesquisar vídeos sobre Material Speculation: ISIS"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://morehshin.com/material-speculation-isis/",
+      "label": "Página oficial da obra"
+    },
+    {
+      "url": "https://morehshin.com/about",
+      "label": "Site oficial de Morehshin Allahyari"
+    },
+    {
+      "url": "https://rhizome.org/editorial/2016/feb/16/morehshin-allahyari/",
+      "label": "Rhizome — The Download (King Uthal)"
+    }
+  ],
+  "tags": [
+    "impressão 3D",
+    "patrimônio cultural",
+    "arqueologia",
+    "arquivo",
+    "descolonização",
+    "Irã",
+    "Morehshin Allahyari",
+    "escultura",
+    "arte digital",
+    "memória"
+  ]
+}

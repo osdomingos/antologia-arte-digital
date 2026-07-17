@@ -1,0 +1,78 @@
+{
+  "id": 24,
+  "slug": "processing",
+  "title": "Processing",
+  "artist_name": "Casey Reas & Ben Fry",
+  "artist_country": "Estados Unidos",
+  "year_label": "2001",
+  "start_year": 2001,
+  "period_label": "2000–2009",
+  "period_color": "#00a878",
+  "medium": "Linguagem de programação, ambiente de desenvolvimento, software livre",
+  "summary": "Linguagem de programação criada especificamente para artistas, designers e estudantes, tornando a programação uma ferramenta acessível para a produção artística.",
+  "artist_bio": "Casey Reas (1972) e Ben Fry (1975) desenvolveram o Processing em 2001 no MIT Media Lab como parte do grupo Aesthetics and Computation. O projeto tornou-se uma das ferramentas mais influentes da arte generativa, visualização de dados e ensino de programação criativa.",
+  "statement": "Processing democratiza a programação artística. Em vez de exigir conhecimentos avançados de ciência da computação, transforma o código em um instrumento de experimentação visual.",
+  "body_text": "Lançado em 2001, Processing nasceu como um projeto educacional destinado a artistas, designers e arquitetos interessados em utilizar programação como linguagem criativa.\n\nInspirado em linguagens anteriores como Design By Numbers, desenvolvida por John Maeda, o Processing simplificou drasticamente a criação de gráficos, animações e sistemas interativos. Poucas linhas de código eram suficientes para desenhar formas, controlar animações, utilizar sensores ou processar imagens.\n\nSeu impacto rapidamente ultrapassou o ambiente acadêmico. Processing tornou-se uma das plataformas mais utilizadas na produção de arte generativa, instalações interativas, visualização de dados, fabricação digital e ensino de programação criativa.\n\nGrande parte das ferramentas contemporâneas utilizadas por artistas deriva diretamente do Processing. Entre elas estão p5.js, Processing.py, OpenFrameworks e inúmeros frameworks voltados à computação criativa.\n\nMais do que um software, Processing consolidou uma comunidade internacional baseada no compartilhamento de código, documentação aberta e aprendizagem colaborativa. Sua influência permanece visível em milhares de obras produzidas nas últimas duas décadas.",
+  "quote_text": "Software is a sketchbook.",
+  "quote_author": "Casey Reas",
+  "portrait_url": "/assets/processing/portrait.jpg",
+  "hero_url": "/assets/processing/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/processing/01.png",
+      "alt": "Primeiras versões do Processing",
+      "caption": "Interface do ambiente de desenvolvimento."
+    },
+    {
+      "url": "/assets/processing/02.jpg",
+      "alt": "Exemplos oficiais do Processing",
+      "caption": "Sketches publicados pela Processing Foundation."
+    },
+    {
+      "url": "/assets/processing/03.jpg",
+      "alt": "Visualização generativa desenvolvida em Processing",
+      "caption": "O código torna-se matéria artística."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Processing+Casey+Reas+Ben+Fry",
+      "title": "Pesquisar vídeos sobre Processing"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/processing",
+      "label": "Net Art Anthology — Processing"
+    },
+    {
+      "url": "https://processing.org/",
+      "label": "Site oficial do Processing"
+    },
+    {
+      "url": "https://processingfoundation.org/",
+      "label": "Processing Foundation"
+    },
+    {
+      "url": "https://reas.com/",
+      "label": "Site de Casey Reas"
+    },
+    {
+      "url": "https://benfry.com/",
+      "label": "Site de Ben Fry"
+    }
+  ],
+  "tags": [
+    "processing",
+    "programação criativa",
+    "arte generativa",
+    "creative coding",
+    "software livre",
+    "visualização",
+    "p5.js",
+    "design",
+    "código",
+    "arte digital"
+  ]
+}

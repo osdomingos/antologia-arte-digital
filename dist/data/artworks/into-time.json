@@ -1,0 +1,70 @@
+{
+  "id": 36,
+  "slug": "into-time",
+  "title": "into time",
+  "artist_name": "Rafaël Rozendaal",
+  "artist_country": "Países Baixos",
+  "year_label": "2010",
+  "start_year": 2010,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Website, net art, animação generativa",
+  "summary": "Website concebido como obra de arte autônoma, em que uma composição abstrata reage continuamente ao movimento do cursor.",
+  "artist_bio": "Rafaël Rozendaal (1980) é um artista holandês-brasileiro cuja produção consiste principalmente em websites, instalações e pinturas derivadas da linguagem da internet. Desde o início dos anos 2000 cria obras existentes exclusivamente como domínios acessíveis a qualquer pessoa.",
+  "statement": "into time demonstra que um website pode ser simultaneamente pintura, escultura cinética e experiência interativa.",
+  "body_text": "Lançado em 2010, into time pertence à série de websites desenvolvidos por Rafaël Rozendaal como obras autônomas. Em vez de utilizar a internet apenas como meio de divulgação, o artista transforma o próprio navegador em espaço expositivo.\n\nNa obra, formas abstratas flutuam lentamente sobre um fundo de cores chapadas. Os movimentos do cursor alteram continuamente a composição, produzindo uma experiência contemplativa baseada em pequenas mudanças de ritmo, profundidade e equilíbrio visual.\n\nCada website de Rozendaal possui um domínio próprio e pode ser adquirido por colecionadores sem deixar de permanecer permanentemente acessível ao público. O proprietário recebe o domínio, enquanto o artista mantém a obra online, propondo um modelo inédito de circulação para a arte digital.\n\ninto time consolidou a ideia de que websites podem existir como objetos artísticos independentes, sem necessidade de galerias, plugins ou softwares adicionais.",
+  "quote_text": "The website is the artwork.",
+  "quote_author": "Rafaël Rozendaal",
+  "portrait_url": "/assets/into-time/portrait.jpg",
+  "hero_url": "/assets/into-time/hero.png",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/into-time/01.jpg",
+      "alt": "Tela principal de into time",
+      "caption": "A composição responde continuamente ao movimento do visitante."
+    },
+    {
+      "url": "/assets/into-time/02.png",
+      "alt": "Detalhe da animação",
+      "caption": "Formas simples produzem uma experiência contemplativa."
+    },
+    {
+      "url": "/assets/into-time/03.png",
+      "alt": "Website em funcionamento",
+      "caption": "O navegador torna-se espaço expositivo."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Rafael+Rozendaal+into+time",
+      "title": "Pesquisar vídeos sobre into time"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/into-time",
+      "label": "Net Art Anthology — into time"
+    },
+    {
+      "url": "https://www.newrafael.com/",
+      "label": "Site oficial de Rafaël Rozendaal"
+    },
+    {
+      "url": "https://intotime.com/",
+      "label": "Website da obra"
+    }
+  ],
+  "tags": [
+    "website",
+    "net art",
+    "browser art",
+    "interatividade",
+    "abstração",
+    "Rafaël Rozendaal",
+    "internet",
+    "minimalismo",
+    "animação",
+    "arte digital"
+  ]
+}

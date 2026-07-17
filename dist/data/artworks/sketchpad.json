@@ -1,0 +1,71 @@
+{
+  "id": 4,
+  "slug": "sketchpad",
+  "title": "Sketchpad",
+  "artist_name": "Ivan Sutherland",
+  "artist_country": "Estados Unidos",
+  "year_label": "1963",
+  "start_year": 1963,
+  "period_label": "1960–1969",
+  "period_color": "#ef426f",
+  "medium": "Software gráfico interativo executado no computador TX-2, com caneta óptica e monitor CRT",
+  "summary": "Sistema pioneiro que permitia desenhar, selecionar, copiar, mover e modificar formas diretamente em uma tela de computador.",
+  "artist_bio": "Ivan Sutherland, nascido em 1938, é um cientista da computação norte-americano e um dos pioneiros da computação gráfica. Desenvolveu Sketchpad durante seu doutorado em Engenharia Elétrica no Massachusetts Institute of Technology, concluído em 1963.",
+  "statement": "Sketchpad transforma o computador de uma máquina operada por comandos abstratos em um espaço visual no qual a pessoa pode agir diretamente sobre imagens.",
+  "body_text": "Sketchpad foi desenvolvido por Ivan Sutherland no computador experimental TX-2 do MIT Lincoln Laboratory. Utilizando uma caneta óptica, o usuário podia apontar diretamente para a tela, desenhar linhas, selecionar elementos e modificar figuras geométricas em tempo real.\n\nO sistema introduziu uma forma de interação radicalmente diferente da computação baseada apenas em cartões perfurados, números e comandos textuais. A tela deixou de ser somente um dispositivo de saída e passou a funcionar como uma superfície ativa de criação.\n\nSketchpad também permitia estabelecer relações e restrições entre elementos geométricos. Linhas podiam ser mantidas paralelas ou perpendiculares, formas podiam compartilhar dimensões e alterações feitas em um elemento original podiam ser propagadas para suas cópias.\n\nEssa lógica antecipou recursos presentes em programas de desenho vetorial, modelagem tridimensional, arquitetura, engenharia e interfaces gráficas contemporâneas. Sua importância para a arte digital está menos em uma imagem específica e mais na criação de um novo modo de produzir imagens: desenhar, editar e organizar formas diretamente dentro de um sistema computacional.",
+  "quote_text": "The Sketchpad system makes it possible for a man and a computer to converse rapidly through the medium of line drawings.",
+  "quote_author": "Ivan Sutherland",
+  "portrait_url": "/assets/sketchpad/ivan-sutherland.jpg",
+  "hero_url": "/assets/sketchpad/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/sketchpad/01.png",
+      "alt": "Ivan Sutherland utilizando Sketchpad no computador TX-2",
+      "caption": "Ivan Sutherland demonstra Sketchpad utilizando uma caneta óptica."
+    },
+    {
+      "url": "/assets/sketchpad/02.jpg",
+      "alt": "Interface gráfica do sistema Sketchpad",
+      "caption": "Formas geométricas manipuladas diretamente na tela do TX-2."
+    },
+    {
+      "url": "/assets/sketchpad/03.jpg",
+      "alt": "Diagrama produzido com Sketchpad",
+      "caption": "Desenho estruturado produzido no sistema Sketchpad."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=6orsmFndx_o",
+      "title": "Ivan Sutherland demonstrando Sketchpad"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://dspace.mit.edu/entities/publication/b5e8025c-c8b2-4843-84e0-76db824e07e6",
+      "label": "MIT — Sketchpad: A Man-Machine Graphical Communication System"
+    },
+    {
+      "url": "https://www.computerhistory.org/revolution/computer-graphics-music-and-art/15/209",
+      "label": "Computer History Museum — Don't Write It, Draw It"
+    },
+    {
+      "url": "https://computerhistory.org/blog/the-remarkable-ivan-sutherland/",
+      "label": "Computer History Museum — The Remarkable Ivan Sutherland"
+    },
+    {
+      "url": "https://www.computerhistory.org/timeline/1963/",
+      "label": "Computer History Museum — Timeline 1963"
+    }
+  ],
+  "tags": [
+    "computação gráfica",
+    "interface gráfica",
+    "interação humano-computador",
+    "caneta óptica",
+    "desenho vetorial",
+    "CAD",
+    "manipulação direta"
+  ]
+}

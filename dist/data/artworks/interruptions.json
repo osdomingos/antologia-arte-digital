@@ -1,0 +1,67 @@
+{
+  "id": 6,
+  "slug": "interruptions",
+  "title": "Interruptions",
+  "artist_name": "Vera Molnár",
+  "artist_country": "Hungria / França",
+  "year_label": "1968–1969",
+  "start_year": 1968,
+  "period_label": "1960–1969",
+  "period_color": "#ef426f",
+  "medium": "Desenho computacional em tinta preta sobre papel para plotter",
+  "summary": "Série pioneira em que linhas regulares são submetidas a interrupções e variações determinadas por regras.",
+  "artist_bio": "Vera Molnár (1924–2023) foi uma artista húngara radicada na França e uma das pioneiras da arte algorítmica e computacional. Antes de ter acesso direto a computadores, desenvolveu a machine imaginaire: um método mental baseado em instruções, parâmetros e alterações sistemáticas.",
+  "statement": "Interruptions demonstra que o algoritmo pode funcionar como procedimento estético: a artista define regras, mas introduz desvios capazes de perturbar a ordem inicial.",
+  "body_text": "Interruptions é formada por numerosas linhas verticais organizadas segundo uma estrutura regular. Em diferentes pontos, algumas linhas são interrompidas, criando vazios e deslocamentos dentro da repetição.\n\nA obra parte de uma lógica algorítmica: Molnár determina um conjunto de instruções, parâmetros e possibilidades de variação. O desenho final não nasce apenas de decisões feitas linha por linha, mas da execução de um sistema previamente concebido.\n\nAntes de trabalhar diretamente com computadores, a artista já utilizava sua chamada machine imaginaire. Ela imaginava uma máquina capaz de executar regras visuais e realizava manualmente as operações. O computador apareceu depois como extensão e acelerador desse pensamento, não como sua origem.\n\nEm 1968, Molnár começou a produzir desenhos digitais utilizando um computador conectado a uma mesa traçante. A folha de Interruptions preservada pela National Gallery of Art é datada de 1969 e foi realizada em tinta preta sobre papel para plotter.\n\nA importância da obra está na relação entre ordem e perturbação. A regularidade cria uma expectativa visual, enquanto as interrupções introduzem diferença, instabilidade e surpresa. Essa combinação entre regras e variação tornou-se central para a arte generativa.",
+  "quote_text": null,
+  "quote_author": null,
+  "portrait_url": "/assets/interruptions/vera-molnar.png",
+  "hero_url": "/assets/interruptions/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/interruptions/01.jpg",
+      "alt": "Desenho computacional Interruptions, de Vera Molnár",
+      "caption": "Vera Molnár, Interruptions, 1969."
+    },
+    {
+      "url": "/assets/interruptions/02.jpg",
+      "alt": "Detalhe das linhas interrompidas da obra",
+      "caption": "Detalhe da relação entre repetição, vazio e desvio."
+    },
+    {
+      "url": "/assets/interruptions/03.png",
+      "alt": "Documentação de desenho produzido em plotter",
+      "caption": "Desenho computacional em tinta sobre papel para plotter."
+    }
+  ],
+  "videos": [],
+  "references": [
+    {
+      "url": "https://www.nga.gov/artworks/216160-interruptions",
+      "label": "National Gallery of Art — Interruptions"
+    },
+    {
+      "url": "https://www.nga.gov/artists/49303-vera-molnar",
+      "label": "National Gallery of Art — Vera Molnár"
+    },
+    {
+      "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/PA7jRZ5",
+      "label": "Centre Pompidou — Vera Molnár: Parler à l'œil"
+    },
+    {
+      "url": "https://www.centrepompidou.fr/fr/pompidou-plus/magazine/article/vera-molnar-aux-sources-du-code",
+      "label": "Centre Pompidou — Vera Molnár, aux sources du code"
+    }
+  ],
+  "tags": [
+    "pensamento algorítmico",
+    "arte computacional",
+    "arte generativa",
+    "plotter",
+    "algoritmo",
+    "regra e variação",
+    "machine imaginaire",
+    "abstração geométrica"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": 17,
+  "slug": "bodies-incorporated",
+  "title": "Bodies© INCorporated",
+  "artist_name": "Victoria Vesna",
+  "artist_country": "Estados Unidos",
+  "year_label": "1996",
+  "start_year": 1996,
+  "period_label": "1990–1999",
+  "period_color": "#0077b6",
+  "medium": "Website, VRML, ambiente virtual 3D, instalação online participativa",
+  "summary": "Projeto pioneiro de net art que permite aos participantes construir avatares tridimensionais enquanto questiona identidade, propriedade do corpo e cultura corporativa.",
+  "artist_bio": "Victoria Vesna (1959) é artista, escritora e pesquisadora norte-americana. Sua produção situa-se entre arte, ciência e tecnologia, investigando identidade, redes, biotecnologia, inteligência artificial e visualização científica. Foi uma das pioneiras da arte em realidade virtual e da net art.",
+  "statement": "Bodies© INCorporated transforma o corpo em um objeto de negociação digital. Antes mesmo das redes sociais, a obra propõe que identidades online sejam construídas, compartilhadas e submetidas a contratos de propriedade.",
+  "body_text": "Iniciado em 1996, Bodies© INCorporated foi um dos primeiros grandes projetos tridimensionais da Web utilizando VRML (Virtual Reality Modeling Language). Ao acessar o site, o participante era convidado a criar um corpo virtual escolhendo partes anatômicas, texturas, sons e outras características visuais.\n\nEntretanto, antes de construir seu avatar, o visitante precisava aceitar um longo contrato jurídico. Ao concordar com seus termos, cedia simbolicamente os direitos sobre o próprio corpo digital para a empresa fictícia Bodies© INCorporated.\n\nA obra utiliza a linguagem das corporações, da propriedade intelectual e dos contratos digitais para discutir quem controla nossos corpos e nossas identidades em ambientes computacionais. Questões que hoje aparecem nas redes sociais, plataformas digitais e sistemas de inteligência artificial já eram antecipadas por Victoria Vesna na década de 1990.\n\nAlém da construção dos avatares, os participantes podiam visitar ambientes tridimensionais compartilhados, conversar com outros usuários e integrar comunidades distribuídas pela internet. A obra tornou-se um dos marcos da utilização artística do VRML e das experiências imersivas online.\n\nBodies© INCorporated permanece uma referência fundamental para compreender como identidade, participação, economia digital e vigilância passaram a constituir temas centrais da Net Art.",
+  "quote_text": "What value does identity have when its possible forms are defined by corporate systems?",
+  "quote_author": "Victoria Vesna",
+  "portrait_url": "/assets/bodies-incorporated/portrait.jpg",
+  "hero_url": "/assets/bodies-incorporated/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/bodies-incorporated/01.jpg",
+      "alt": "Tela inicial de Bodies© INCorporated",
+      "caption": "Página inicial da obra."
+    },
+    {
+      "url": "/assets/bodies-incorporated/02.jpg",
+      "alt": "Construção de avatar em VRML",
+      "caption": "Interface para criação dos corpos virtuais."
+    },
+    {
+      "url": "/assets/bodies-incorporated/03.jpeg",
+      "alt": "Ambiente tridimensional",
+      "caption": "Espaço virtual compartilhado pelos participantes."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Victoria+Vesna+Bodies+Incorporated",
+      "title": "Pesquisar vídeos sobre Bodies© INCorporated"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/bodies-incorporated",
+      "label": "Net Art Anthology — Bodies© INCorporated"
+    },
+    {
+      "url": "https://sites.rhizome.org/anthology/bodiesinc.html",
+      "label": "Versão preservada da obra"
+    },
+    {
+      "url": "https://victoriavesna.com/project/bodies-incorporated/",
+      "label": "Projeto oficial"
+    },
+    {
+      "url": "https://artbase.rhizome.org/wiki/Q3253",
+      "label": "Rhizome ArtBase"
+    }
+  ],
+  "tags": [
+    "net art",
+    "VRML",
+    "avatar",
+    "identidade",
+    "corpo",
+    "participação",
+    "realidade virtual",
+    "arte em rede",
+    "vigilância",
+    "cultura digital"
+  ]
+}

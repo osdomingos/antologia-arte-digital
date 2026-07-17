@@ -1,0 +1,74 @@
+{
+  "id": 15,
+  "slug": "automatic-rain",
+  "title": "Automatic Rain",
+  "artist_name": "JODI",
+  "artist_country": "Países Baixos / Bélgica",
+  "year_label": "1995",
+  "start_year": 1995,
+  "period_label": "1990–1999",
+  "period_color": "#0077b6",
+  "medium": "Website, HTML, animação, browser art",
+  "summary": "Uma das primeiras obras concebidas especificamente para o navegador Web, explorando o carregamento lento das páginas e o próprio funcionamento do navegador como matéria artística.",
+  "artist_bio": "JODI é o coletivo formado por Joan Heemskerk (Países Baixos) e Dirk Paesmans (Bélgica). Desde 1994 desenvolvem trabalhos que desmontam convenções da World Wide Web, sistemas operacionais, videogames e interfaces digitais. São considerados os pioneiros mais influentes da Net Art.",
+  "statement": "Automatic Rain transforma limitações técnicas da Web dos anos 1990 em linguagem estética. O tempo de carregamento, os erros de renderização e os recursos nativos do HTML tornam-se os elementos centrais da obra.",
+  "body_text": "Criada em 1995, Automatic Rain é uma das primeiras obras produzidas especificamente para navegadores web. Inspirada pelos aspersores automáticos (\"automatic rain\") vistos por JODI nos jardins do Vale do Silício, a obra utiliza apenas elementos extremamente simples do HTML da época.\n\nAo abrir a página, o visitante encontra uma pequena bandeira vermelha com o título da obra. Em seguida, caracteres azuis começam lentamente a preencher a tela. Em conexões dial-up típicas dos anos 1990, esse preenchimento ocorria gradualmente, fazendo com que o carregamento da página se tornasse parte da experiência estética.\n\nA animação também utilizava a antiga tag <blink>, disponível no Netscape Navigator, produzindo um efeito intermitente que reforçava a sensação de chuva digital. Ao clicar na tela, o usuário era conduzido a novas páginas aparentemente vazias, mas repletas de pequenas alterações estruturais.\n\nAutomatic Rain demonstra uma das ideias fundamentais da Net Art: utilizar o comportamento do navegador e da infraestrutura da Web como matéria artística. Em vez de esconder limitações técnicas, JODI as transforma na própria linguagem da obra.\n\nHoje Automatic Rain é reconhecida como uma das primeiras obras-primas da browser art e foi restaurada pela Rhizome para integrar a Net Art Anthology.",
+  "quote_text": "The browser itself becomes the artwork.",
+  "quote_author": "JODI",
+  "portrait_url": "/assets/automatic-rain/portrait.jpg",
+  "hero_url": "/assets/automatic-rain/hero.png",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/automatic-rain/01.png",
+      "alt": "Tela inicial de Automatic Rain",
+      "caption": "Primeira tela da obra."
+    },
+    {
+      "url": "/assets/automatic-rain/02.png",
+      "alt": "Sequência de caracteres formando a chuva",
+      "caption": "O carregamento progressivo fazia parte da experiência estética."
+    },
+    {
+      "url": "/assets/automatic-rain/03.jpg",
+      "alt": "Documentação da restauração da obra",
+      "caption": "Versão preservada pela Rhizome."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=JODI+Automatic+Rain",
+      "title": "Pesquisar vídeos sobre Automatic Rain"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/automatic-rain",
+      "label": "Net Art Anthology — Automatic Rain"
+    },
+    {
+      "url": "https://sites.rhizome.org/anthology/automatic-rain.html",
+      "label": "Versão preservada da obra"
+    },
+    {
+      "url": "https://www.archive-digitalart.eu/database/general/work/automatic-rain.html",
+      "label": "Archive of Digital Art"
+    },
+    {
+      "url": "https://dam.org/museum/artists_ui/artists/jodi/",
+      "label": "Digital Art Museum — JODI"
+    }
+  ],
+  "tags": [
+    "net art",
+    "browser art",
+    "HTML",
+    "Netscape",
+    "JODI",
+    "interface",
+    "web",
+    "glitch",
+    "internet",
+    "história da web"
+  ]
+}

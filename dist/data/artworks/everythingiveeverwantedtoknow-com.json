@@ -1,0 +1,70 @@
+{
+  "id": 28,
+  "slug": "everythingiveeverwantedtoknow-com",
+  "title": "EverythingIveEverWantedtoKnow.com",
+  "artist_name": "Martine Syms",
+  "artist_country": "Estados Unidos",
+  "year_label": "2017",
+  "start_year": 2017,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Website, banco de dados, net art",
+  "summary": "Obra que transforma anos de buscas realizadas no Google em um retrato autobiográfico composto apenas por dados.",
+  "artist_bio": "Martine Syms (1988) é artista, escritora e editora norte-americana. Sua produção investiga raça, linguagem, tecnologia, internet e cultura visual, articulando vídeo, publicação, performance e net art. É uma das principais artistas negras da arte digital contemporânea.",
+  "statement": "EverythingIveEverWantedtoKnow.com demonstra que mecanismos de busca produzem uma autobiografia involuntária muito antes das redes sociais transformarem dados pessoais em mercadoria.",
+  "body_text": "Produzida a partir do histórico de pesquisas realizadas entre 2004 e 2007, a obra apresenta exclusivamente as consultas feitas pela artista em mecanismos de busca. O visitante encontra apenas uma longa lista de perguntas, palavras e frases pesquisadas ao longo de vários anos.\n\nNão há fotografias, vídeos ou informações biográficas convencionais. Ainda assim, a sucessão das buscas revela interesses, medos, desejos, dúvidas e mudanças de vida. A obra transforma rastros digitais em autorretrato.\n\nAntecipando discussões sobre vigilância algorítmica, mineração de dados e capitalismo de plataforma, EverythingIveEverWantedtoKnow.com mostra que nossos históricos de busca podem revelar aspectos íntimos da personalidade, mesmo quando produzidos sem intenção autobiográfica.",
+  "quote_text": "Search history is autobiography.",
+  "quote_author": "Martine Syms",
+  "portrait_url": "/assets/everythingiveeverwantedtoknow-com/portrait.jpg",
+  "hero_url": "/assets/everythingiveeverwantedtoknow-com/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/everythingiveeverwantedtoknow-com/01.png",
+      "alt": "Interface da obra",
+      "caption": "Buscas."
+    },
+    {
+      "url": "/assets/everythingiveeverwantedtoknow-com/02.png",
+      "alt": "Detalhe das buscas",
+      "caption": "O histórico de pesquisas torna-se narrativa autobiográfica."
+    },
+    {
+      "url": "/assets/everythingiveeverwantedtoknow-com/03.png",
+      "alt": "Versão preservada",
+      "caption": "Documentação da obra na Net Art Anthology."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Martine+Syms+EverythingIveEverWantedtoKnow.com",
+      "title": "Pesquisar vídeos sobre a obra"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/everythingiveeverwantedtoknow-com",
+      "label": "Net Art Anthology — EverythingIveEverWantedtoKnow.com"
+    },
+    {
+      "url": "https://everythingiveeverwantedtoknow.com/",
+      "label": "Website da obra"
+    },
+    {
+      "url": "https://www.martinesy.ms/",
+      "label": "Site oficial de Martine Syms"
+    }
+  ],
+  "tags": [
+    "net art",
+    "Google",
+    "dados",
+    "autobiografia",
+    "vigilância",
+    "identidade",
+    "internet",
+    "Martine Syms",
+    "busca",
+    "capitalismo de dados"
+  ]
+}

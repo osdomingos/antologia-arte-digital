@@ -1,0 +1,74 @@
+{
+  "id": 42,
+  "slug": "multidao-4",
+  "title": "Multidão 4",
+  "artist_name": "Lucas Bambozzi",
+  "artist_country": "Brasil",
+  "year_label": "2013",
+  "start_year": 2013,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Videoinstalação urbana, projeção panorâmica, vídeo multicanal, intervenção pública",
+  "summary": "Videoinstalação urbana que projeta uma multidão em escala monumental, colocando o público real diante de corpos filmados que avançam, hesitam e recuam.",
+  "artist_bio": "Lucas Bambozzi (1965) é artista e pesquisador brasileiro cuja produção atravessa vídeo, instalações, arte em rede, mídias móveis e intervenções urbanas. Seu trabalho investiga espaço público, vigilância, mobilidade e as relações entre corpos e dispositivos tecnológicos.",
+  "statement": "Multidão transforma a projeção em uma presença coletiva. A obra confronta o público com um grupo de pessoas que parece avançar sobre o espaço urbano, produzindo tensão entre imagem, arquitetura e comportamento social.",
+  "body_text": "Multidão foi concebida originalmente em 2006 como uma videoinstalação site-specific para a fachada de vidro do Sesc Pinheiros, em São Paulo. Em 2013, Lucas Bambozzi criou uma nova versão em grande escala para a Virada Cultural, apresentada sob o Viaduto do Chá.\n\nNa versão de 2013, duas projeções panorâmicas espelhadas, com aproximadamente vinte e seis metros de largura cada, ocupavam o espaço arquitetônico. As imagens mostravam um grupo de pessoas caminhando, parando, hesitando e reagindo a uma ameaça nunca revelada.\n\nA obra não oferece uma narrativa fechada. O comportamento da multidão permanece ambíguo: os corpos parecem simultaneamente atraídos, intimidados e impedidos de seguir adiante.\n\nAo projetar esses movimentos em escala monumental, Bambozzi aproxima a multidão registrada da multidão real presente na cidade. O público deixa de observar uma imagem à distância e passa a ocupar fisicamente o mesmo campo de tensão.\n\nMultidão discute comportamento coletivo, medo, vigilância, circulação urbana e controle dos corpos. A tecnologia não aparece como espetáculo isolado, mas como dispositivo capaz de reorganizar a percepção do espaço público.",
+  "quote_text": null,
+  "quote_author": null,
+  "portrait_url": "/assets/multidao-4/portrait.jpg",
+  "hero_url": "/assets/multidao-4/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/multidao-4/01.jpg",
+      "alt": "Multidão 4 projetada sob o Viaduto do Chá",
+      "caption": "Multidão 4 durante a Virada Cultural de São Paulo, 2013."
+    },
+    {
+      "url": "/assets/multidao-4/02.jpg",
+      "alt": "Projeção panorâmica da multidão",
+      "caption": "A instalação utilizou duas projeções espelhadas de aproximadamente vinte e seis metros."
+    },
+    {
+      "url": "/assets/multidao-4/03.jpg",
+      "alt": "Público diante da videoinstalação",
+      "caption": "A multidão filmada encontra a multidão presente no espaço urbano."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://vimeo.com/74349825",
+      "title": "Multidão — documentação da Virada Cultural de 2013"
+    },
+    {
+      "url": "https://www.youtube.com/results?search_query=Lucas+Bambozzi+Multidao",
+      "title": "Pesquisar vídeos sobre Multidão"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://lucasbambozzi.net/projetosprojects/multidao-4",
+      "label": "Lucas Bambozzi — Multidão 4"
+    },
+    {
+      "url": "https://vimeo.com/74349825",
+      "label": "Documentação em vídeo — Multidão, 2013"
+    },
+    {
+      "url": "https://enciclopedia.itaucultural.org.br/pessoas/5017-lucas-bambozzi",
+      "label": "Enciclopédia Itaú Cultural — Lucas Bambozzi"
+    }
+  ],
+  "tags": [
+    "videoinstalação",
+    "Brasil",
+    "espaço urbano",
+    "multidão",
+    "projeção",
+    "comportamento coletivo",
+    "vigilância",
+    "site-specific",
+    "Lucas Bambozzi",
+    "arte digital"
+  ]
+}

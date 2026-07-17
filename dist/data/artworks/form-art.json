@@ -1,0 +1,74 @@
+{
+  "id": 18,
+  "slug": "form-art",
+  "title": "Form Art",
+  "artist_name": "Alexei Shulgin",
+  "artist_country": "Rússia",
+  "year_label": "1997",
+  "start_year": 1997,
+  "period_label": "1990–1999",
+  "period_color": "#0077b6",
+  "medium": "Website, HTML, browser art, interface art",
+  "summary": "Obra pioneira da Net Art que transforma elementos de formulários HTML — botões, caixas de seleção, menus e campos de texto — em composição visual abstrata.",
+  "artist_bio": "Alexei Shulgin (1963) é um artista russo, fotógrafo e um dos principais nomes do movimento net.art. Em 1995 fundou o Moscow WWWArt Centre e tornou-se uma figura central na consolidação da arte produzida especificamente para a World Wide Web. Seu trabalho investiga interfaces, software, participação e cultura digital, frequentemente utilizando humor e apropriação de tecnologias cotidianas.",
+  "statement": "Form Art revela que os componentes mais banais da interface gráfica — normalmente invisíveis ao usuário — podem tornar-se matéria-prima para uma linguagem artística própria.",
+  "body_text": "Criada em 1997 durante uma residência no centro C3, em Budapeste, Form Art é considerada uma das obras fundamentais da browser art.\n\nShulgin utiliza exclusivamente elementos nativos dos formulários HTML: botões, caixas de seleção, menus suspensos, campos de texto e radio buttons. Esses componentes deixam de exercer sua função prática e passam a compor imagens abstratas, animações e estruturas geométricas.\n\nAo navegar pela obra, o visitante percorre uma sequência de páginas aparentemente inúteis. Os controles continuam clicáveis, mas não servem para preencher formulários ou transmitir dados; tornam-se formas visuais organizadas segundo princípios compositivos próximos ao concretismo e à arte minimalista.\n\nA aparência da obra muda conforme o navegador e o sistema operacional utilizados. Como os componentes HTML são renderizados de maneira diferente por cada software, Form Art nunca possui uma aparência completamente fixa. A obra incorpora a própria evolução tecnológica da Web como parte de sua existência.\n\nApós lançar Form Art, Shulgin organizou a First International Form Art Competition, convidando artistas do mundo inteiro a criar novas composições utilizando apenas elementos de formulários HTML. A iniciativa ajudou a consolidar uma das primeiras comunidades internacionais da Net Art.\n\nForm Art permanece como uma obra-chave para compreender como a interface gráfica deixou de ser apenas um meio de interação e passou a constituir material artístico.",
+  "quote_text": "A computer interface is not a transparent layer to be taken for granted.",
+  "quote_author": "Alexei Shulgin",
+  "portrait_url": "/assets/form-art/portrait.jpg",
+  "hero_url": "/assets/form-art/hero.png",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/form-art/01.jpg",
+      "alt": "Página inicial de Form Art",
+      "caption": "Primeira composição utilizando apenas elementos HTML."
+    },
+    {
+      "url": "/assets/form-art/02.png",
+      "alt": "Composição de formulários HTML",
+      "caption": "Botões, caixas de seleção e menus transformados em linguagem visual."
+    },
+    {
+      "url": "/assets/form-art/03.jpg",
+      "alt": "Form Art em navegador histórico",
+      "caption": "A aparência da obra varia conforme navegador e sistema operacional."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Alexei+Shulgin+Form+Art",
+      "title": "Pesquisar vídeos sobre Form Art"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/form-art",
+      "label": "Net Art Anthology — Form Art"
+    },
+    {
+      "url": "https://sites.rhizome.org/anthology/form-art.html",
+      "label": "Versão preservada da obra"
+    },
+    {
+      "url": "https://net-art.org/alexei-shulgin",
+      "label": "net-art.org — Alexei Shulgin"
+    },
+    {
+      "url": "https://artsandculture.google.com/asset/form-art-alexei-shulgin/GgGzElaZFmgysA",
+      "label": "Google Arts & Culture — Form Art"
+    }
+  ],
+  "tags": [
+    "net.art",
+    "browser art",
+    "HTML",
+    "interface",
+    "GUI",
+    "formulários",
+    "web",
+    "Alexei Shulgin",
+    "internet",
+    "HTML art"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": 45,
+  "slug": "art-thoughtz",
+  "title": "ART THOUGHTZ",
+  "artist_name": "Jayson Musson",
+  "artist_country": "Estados Unidos",
+  "year_label": "2010–2011",
+  "start_year": 2010,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Vídeo para YouTube, performance, crítica de arte",
+  "summary": "Série de vídeos em que o personagem Hennessy Youngman mistura humor, hip-hop e teoria para criticar o sistema da arte contemporânea.",
+  "artist_bio": "Jayson Musson (1977) é artista norte-americano que trabalha com vídeo, pintura, performance e escultura. Tornou-se conhecido internacionalmente através da persona Hennessy Youngman, criada para discutir raça, mercado da arte e cultura digital utilizando a linguagem do YouTube.",
+  "statement": "ART THOUGHTZ demonstra que plataformas populares de vídeo podem funcionar como espaços legítimos de produção crítica e artística.",
+  "body_text": "Lançada em 2010, a série ART THOUGHTZ apresenta pequenos episódios publicados diretamente no YouTube. Neles, Musson interpreta Hennessy Youngman, um personagem que combina a postura de professor, comediante e rapper para comentar história da arte, racismo institucional, mercado, apropriação cultural e formação artística.\n\nEm vez da linguagem acadêmica tradicional, Youngman utiliza memes, gírias, humor e referências à cultura hip-hop para discutir artistas como Jackson Pollock, Jean-Michel Basquiat, Marina Abramović e Kara Walker.\n\nA escolha do YouTube é parte central da obra. A plataforma deixa de ser apenas um meio de divulgação e torna-se o próprio espaço expositivo, aproximando arte contemporânea e cultura digital de massa.\n\nART THOUGHTZ influenciou uma geração de artistas e produtores culturais interessados em utilizar formatos típicos da internet como ensaio crítico, antecipando práticas hoje comuns em canais de vídeo, podcasts e redes sociais.",
+  "quote_text": "The internet can teach art history too.",
+  "quote_author": "Jayson Musson",
+  "portrait_url": "/assets/art-thoughtz/portrait.jpg",
+  "hero_url": "/assets/art-thoughtz/hero.png",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/art-thoughtz/01.jpg",
+      "alt": "Hennessy Youngman durante um episódio",
+      "caption": "O personagem mistura humor e teoria da arte."
+    },
+    {
+      "url": "/assets/art-thoughtz/02.jpg",
+      "alt": "Frame da série",
+      "caption": "O YouTube torna-se espaço para crítica institucional."
+    },
+    {
+      "url": "/assets/art-thoughtz/03.jpg",
+      "alt": "Vídeo da série",
+      "caption": "ART THOUGHTZ antecipou formatos hoje comuns na cultura digital."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=ART+THOUGHTZ+Jayson+Musson",
+      "title": "Pesquisar episódios de ART THOUGHTZ"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/art-thoughtz",
+      "label": "Net Art Anthology — ART THOUGHTZ"
+    },
+    {
+      "url": "https://www.jaysonmusson.com/",
+      "label": "Site oficial de Jayson Musson"
+    },
+    {
+      "url": "https://www.youtube.com/results?search_query=ART+THOUGHTZ+Hennessy+Youngman",
+      "label": "Série no YouTube"
+    }
+  ],
+  "tags": [
+    "YouTube",
+    "performance",
+    "vídeo",
+    "crítica de arte",
+    "hip-hop",
+    "Hennessy Youngman",
+    "Jayson Musson",
+    "internet",
+    "post-internet",
+    "arte digital"
+  ]
+}

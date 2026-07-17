@@ -1,0 +1,23 @@
+THE FILE ROOM — ASSETS
+
+1. Extraia a pasta `the-file-room` dentro de:
+   public/assets/
+
+2. O resultado deve ser:
+   public/assets/the-file-room/portrait.jpg
+   public/assets/the-file-room/hero.jpg
+   public/assets/the-file-room/01.jpg
+   public/assets/the-file-room/02.jpg
+
+3. Copie `update-the-file-room.sql` para a pasta database ou execute pelo caminho completo.
+
+4. Dentro do SQLite:
+   .read update-the-file-room.sql
+
+Fontes:
+- portrait.jpg: Antoni Muntadas, fotografia de Álvaro García, publicada por El País.
+- hero.jpg: documentação da instalação reproduzida por Cultura/Biografieonline.
+- 01.jpg: documentação reproduzida pela Artsy, cortesia do New Museum.
+- 02.jpg: detalhe recortado de hero.jpg.
+
+Uso preparado para apresentação educacional; preserve os créditos nas legendas.

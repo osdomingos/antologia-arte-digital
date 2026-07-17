@@ -1,0 +1,70 @@
+{
+  "id": 35,
+  "slug": "nine-eyes-of-google-street-view",
+  "title": "Nine Eyes of Google Street View",
+  "artist_name": "Jon Rafman",
+  "artist_country": "Canadá",
+  "year_label": "2009",
+  "start_year": 2009,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Fotografia apropriada, internet, Google Street View",
+  "summary": "Projeto que reúne imagens inesperadas capturadas automaticamente pelos carros do Google Street View, questionando autoria, vigilância e fotografia na era algorítmica.",
+  "artist_bio": "Jon Rafman (1981) é um artista canadense cuja produção investiga internet, videogames, mundos virtuais, inteligência artificial e cultura digital. Seu trabalho explora as transformações da experiência humana mediadas por tecnologias computacionais.",
+  "statement": "Nine Eyes of Google Street View demonstra que, na era dos algoritmos, algumas das imagens mais marcantes já não são produzidas por fotógrafos, mas por máquinas.",
+  "body_text": "Iniciado em 2009, Nine Eyes of Google Street View consiste na coleta e curadoria de imagens encontradas no Google Street View. Em vez de fotografar diretamente, Jon Rafman percorre virtualmente milhares de quilômetros utilizando a plataforma do Google até encontrar cenas extraordinárias: acidentes, paisagens remotas, animais, acontecimentos cotidianos e situações inesperadas registradas automaticamente pelas câmeras instaladas sobre os veículos da empresa.\n\nO título faz referência ao conjunto de nove lentes utilizado pelas primeiras câmeras do Street View. Essas imagens são produzidas sem intenção artística, por um sistema automatizado voltado ao mapeamento do planeta.\n\nAo selecionar, enquadrar e apresentar essas fotografias em museus, livros e exposições, Rafman desloca a autoria da captura para o gesto curatorial. A obra questiona quem produz uma fotografia quando a câmera pertence a uma corporação e o registro é realizado automaticamente por um algoritmo.\n\nNine Eyes tornou-se uma das obras mais influentes da década de 2010 por discutir vigilância, bancos massivos de imagens, inteligência computacional e novas formas de fotografia produzidas por máquinas.",
+  "quote_text": "Photography is no longer made only by photographers.",
+  "quote_author": "Jon Rafman",
+  "portrait_url": "/assets/nine-eyes-of-google-street-view/portrait.jpg",
+  "hero_url": "/assets/nine-eyes-of-google-street-view/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/nine-eyes-of-google-street-view/01.jpg",
+      "alt": "Imagem da série Nine Eyes",
+      "caption": "Fotografia encontrada no Google Street View."
+    },
+    {
+      "url": "/assets/nine-eyes-of-google-street-view/02.jpg",
+      "alt": "Paisagem capturada automaticamente",
+      "caption": "O algoritmo registra acontecimentos inesperados."
+    },
+    {
+      "url": "/assets/nine-eyes-of-google-street-view/03.jpg",
+      "alt": "Seleção apresentada por Jon Rafman",
+      "caption": "A curadoria transforma imagens automáticas em obra."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Jon+Rafman+Nine+Eyes+of+Google+Street+View",
+      "title": "Pesquisar vídeos sobre Nine Eyes of Google Street View"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/nine-eyes-of-google-street-view",
+      "label": "Net Art Anthology — Nine Eyes of Google Street View"
+    },
+    {
+      "url": "https://9-eyes.com/",
+      "label": "Website oficial da obra"
+    },
+    {
+      "url": "https://jonrafman.com/",
+      "label": "Site oficial de Jon Rafman"
+    }
+  ],
+  "tags": [
+    "Google Street View",
+    "fotografia",
+    "apropriação",
+    "algoritmos",
+    "vigilância",
+    "internet",
+    "Jon Rafman",
+    "Google",
+    "post-internet",
+    "arte digital"
+  ]
+}

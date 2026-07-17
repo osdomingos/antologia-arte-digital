@@ -1,0 +1,74 @@
+{
+  "id": 19,
+  "slug": "blacklash",
+  "title": "BlackLash",
+  "artist_name": "Mongrel",
+  "artist_country": "Reino Unido",
+  "year_label": "1998",
+  "start_year": 1998,
+  "period_label": "1990–1999",
+  "period_color": "#0077b6",
+  "medium": "Videogame artístico, browser game, game art, net art",
+  "summary": "Jogo online que apropria a estrutura de um arcade clássico para discutir racismo, violência policial e estereótipos associados à juventude negra britânica.",
+  "artist_bio": "Mongrel foi um coletivo britânico formado por Graham Harwood, Richard Pierre-Davis, Matsuko Yokokoji e Mervin Jarman. Atuando entre arte, programação e ativismo, o grupo investigou identidade racial, vigilância, colonialismo, classificação e cultura digital por meio de software, websites, jogos e instalações.",
+  "statement": "BlackLash transforma um videogame em instrumento de crítica social. Em vez de utilizar a estética dos jogos apenas como linguagem visual, o próprio ato de jogar torna-se uma experiência política.",
+  "body_text": "Criado em 1998, BlackLash é um dos primeiros exemplos importantes de game art dentro da história da Net Art. A obra apropria a mecânica de Tempest (1981), clássico jogo vetorial da Atari, substituindo sua abstração geométrica por um universo marcado por racismo estrutural e violência urbana.\n\nNo início da partida, o jogador escolhe entre quatro personagens estereotipados da juventude negra britânica: Professional, Crime Lord, Lover ou Dry Cleaner. Em seguida, enfrenta ondas sucessivas de policiais, membros da Ku Klux Klan, juízes, agulhas hipodérmicas, símbolos neonazistas e outros elementos associados à opressão racial.\n\nMongrel utiliza deliberadamente caricaturas ofensivas para revelar como a sociedade produz identidades racializadas. O objetivo não é reproduzir esses estereótipos, mas desmontá-los através da ironia e da participação ativa do jogador.\n\nAo converter um jogo de arcade em comentário político, BlackLash inaugura uma vertente crítica da game art que influenciaria artistas como Gonzalo Frasca, Molleindustria e inúmeros projetos posteriores de jogos ativistas.\n\nA obra também demonstra que a Net Art não se restringia ao navegador ou ao hipertexto. Jogos digitais, software e interfaces interativas tornaram-se igualmente espaços de experimentação artística e política.",
+  "quote_text": "We are in the middle of a war of classification.",
+  "quote_author": "Mongrel",
+  "portrait_url": "/assets/blacklash/portrait.jpg",
+  "hero_url": "/assets/blacklash/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/blacklash/01.jpg",
+      "alt": "Tela inicial de BlackLash",
+      "caption": "Menu principal da obra."
+    },
+    {
+      "url": "/assets/blacklash/02.jpg",
+      "alt": "Gameplay de BlackLash",
+      "caption": "Combate inspirado em Tempest."
+    },
+    {
+      "url": "/assets/blacklash/03.jpg",
+      "alt": "Inimigos da obra",
+      "caption": "Policiais, membros da KKK e outros símbolos da violência racial."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Mongrel+BlackLash",
+      "title": "Pesquisar vídeos sobre BlackLash"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/blacklash",
+      "label": "Net Art Anthology — BlackLash"
+    },
+    {
+      "url": "https://sites.rhizome.org/anthology/blacklash.html",
+      "label": "Versão preservada da obra"
+    },
+    {
+      "url": "https://www.mongrel.org.uk/",
+      "label": "Arquivo do coletivo Mongrel"
+    },
+    {
+      "url": "https://nettime.org/Lists-Archives/nettime-l-9902/msg00077.html",
+      "label": "Entrevista com Mongrel sobre BlackLash"
+    }
+  ],
+  "tags": [
+    "net art",
+    "game art",
+    "videogame",
+    "racismo",
+    "ativismo",
+    "Mongrel",
+    "browser game",
+    "Tempest",
+    "crítica social",
+    "identidade"
+  ]
+}

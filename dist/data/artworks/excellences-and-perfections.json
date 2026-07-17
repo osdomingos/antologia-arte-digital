@@ -1,0 +1,70 @@
+{
+  "id": 38,
+  "slug": "excellences-and-perfections",
+  "title": "Excellences & Perfections",
+  "artist_name": "Amalia Ulman",
+  "artist_country": "Argentina / Espanha",
+  "year_label": "2014",
+  "start_year": 2014,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Performance em Instagram, fotografia, redes sociais",
+  "summary": "Performance realizada inteiramente no Instagram na qual Amalia Ulman construiu uma personagem fictícia durante cinco meses, confundindo deliberadamente arte e vida.",
+  "artist_bio": "Amalia Ulman (1989) nasceu na Argentina, cresceu na Espanha e atua internacionalmente entre arte, cinema e performance. Sua produção investiga identidade, gênero, consumo, trabalho emocional e as formas como plataformas digitais moldam a construção do eu.",
+  "statement": "Excellences & Perfections transformou o Instagram em palco para uma das performances mais influentes da arte contemporânea do século XXI.",
+  "body_text": "Realizada entre abril e setembro de 2014, Excellences & Perfections consistiu em uma performance desenvolvida exclusivamente através do Instagram. Durante cinco meses, Amalia Ulman publicou centenas de fotografias, vídeos e textos construindo a narrativa aparentemente autobiográfica de uma jovem que se muda para Los Angeles em busca de sucesso, beleza e reconhecimento.\n\nA história foi dividida em três atos. A artista simulou mudanças de estilo de vida, procedimentos estéticos, crises emocionais, consumo de produtos de luxo, relacionamentos e uma suposta recuperação pessoal. Grande parte do público acreditou acompanhar acontecimentos reais, sem perceber que toda a narrativa havia sido cuidadosamente roteirizada.\n\nAo utilizar apenas ferramentas já existentes na plataforma — selfies, filtros, hashtags, legendas e comentários — Ulman revelou como identidades digitais podem ser fabricadas e consumidas como mercadoria. A obra tornou visíveis os mecanismos de performatividade presentes nas redes sociais muito antes da consolidação da cultura dos influenciadores.\n\nHoje Excellences & Perfections é considerada um marco da arte para redes sociais e uma das obras mais importantes da década de 2010.",
+  "quote_text": "Everyone performs online.",
+  "quote_author": "Amalia Ulman",
+  "portrait_url": "/assets/excellences-and-perfections/portrait.jpg",
+  "hero_url": "/assets/excellences-and-perfections/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/excellences-and-perfections/01.jpg",
+      "alt": "Publicação da primeira fase da performance",
+      "caption": "A construção da personagem começa através de imagens cuidadosamente produzidas."
+    },
+    {
+      "url": "/assets/excellences-and-perfections/02.jpg",
+      "alt": "Registro da segunda fase",
+      "caption": "A narrativa explora consumo, cirurgia estética e performatividade."
+    },
+    {
+      "url": "/assets/excellences-and-perfections/03.jpg",
+      "alt": "Encerramento da performance",
+      "caption": "Ao final, Ulman revela que toda a narrativa era uma obra de arte."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Amalia+Ulman+Excellences+and+Perfections",
+      "title": "Pesquisar vídeos sobre Excellences & Perfections"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://webenact.rhizome.org/excellences-and-perfections/",
+      "label": "Rhizome Webrecorder — Excellences & Perfections"
+    },
+    {
+      "url": "https://amaliaulman.eu/",
+      "label": "Site oficial de Amalia Ulman"
+    },
+    {
+      "url": "https://amaliaulman.eu/excellences-perfections-archive/",
+      "label": "Excellences & Perfections Archive"
+    }
+  ],
+  "tags": [
+    "Instagram",
+    "performance",
+    "redes sociais",
+    "identidade",
+    "feminilidade",
+    "autorrepresentação",
+    "Amalia Ulman",
+    "internet",
+    "post-internet",
+    "arte digital"
+  ]
+}

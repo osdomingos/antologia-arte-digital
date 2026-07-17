@@ -1,0 +1,74 @@
+{
+  "id": 60,
+  "slug": "sin-sol-no-sun",
+  "title": "Sin Sol / No Sun",
+  "artist_name": "micha cárdenas",
+  "artist_country": "Estados Unidos / Colômbia",
+  "year_label": "2018",
+  "start_year": 2018,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Jogo em realidade aumentada (AR), instalação e poesia digital",
+  "summary": "Obra em realidade aumentada que combina poesia, ficção científica e interação espacial para imaginar futuros marcados pela crise climática a partir de perspectivas trans, migrantes e decoloniais.",
+  "artist_bio": "micha cárdenas (1980) é artista, escritora, pesquisadora e professora colombiano-americana. Seu trabalho combina realidade aumentada, realidade virtual, performance, videogames e teoria crítica para investigar tecnologia, identidade trans, migração, colonialismo e justiça climática. É diretora do Critical Realities Studio na University of California, Santa Cruz.",
+  "statement": "Sin Sol / No Sun utiliza a realidade aumentada para transformar o espaço físico em um território de memória e imaginação política, onde crise climática e justiça social tornam-se inseparáveis.",
+  "body_text": "Apresentada pela primeira vez em 2018, Sin Sol / No Sun é uma obra de realidade aumentada desenvolvida por micha cárdenas em colaboração com Marcelo Viana Neto, Kara Stone, Abraham Avnisan, Morgan Thomas, Dorothy Santos, Wynne Greenwood e Adrian Phillips, no âmbito do Critical Realities Studio. :contentReference[oaicite:0]{index=0}\n\nSituada cinquenta anos no futuro, a obra convida o público a percorrer o espaço físico utilizando um dispositivo móvel. Sobre a paisagem real surgem poemas, organismos virtuais e a personagem Aura, uma inteligência artificial trans latina que narra sua experiência de sobrevivência após um colapso ambiental provocado por incêndios extremos. O percurso também é acompanhado por Roja, um cão que conduz o visitante através desse ecossistema híbrido. :contentReference[oaicite:1]{index=1}\n\nAo contrário de muitos projetos de realidade aumentada voltados ao espetáculo tecnológico, Sin Sol / No Sun utiliza a sobreposição entre espaço físico e virtual para construir uma experiência contemplativa. A interação ocorre por meio da caminhada, da escuta e da leitura, aproximando videogame, poesia e instalação em uma mesma linguagem artística.\n\nA obra articula mudanças climáticas, migração, colonialismo, deficiência e experiências trans, propondo uma ecologia que ultrapassa o humano. Em vez de apresentar um futuro distópico centrado apenas na catástrofe, imagina formas de cuidado, memória e resistência que persistem mesmo após o colapso ambiental. Esses temas tornaram a obra uma referência na história recente da arte em realidade aumentada e dos jogos experimentais.",
+  "quote_text": null,
+  "quote_author": null,
+  "portrait_url": "/assets/sin-sol-no-sun/portrait.webp",
+  "hero_url": "/assets/sin-sol-no-sun/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/sin-sol-no-sun/01.jpg",
+      "alt": "Visitante utilizando a aplicação de realidade aumentada",
+      "caption": "A obra sobrepõe personagens, poemas e paisagens digitais ao espaço físico."
+    },
+    {
+      "url": "/assets/sin-sol-no-sun/02.jpg",
+      "alt": "Aura, personagem da obra",
+      "caption": "A inteligência artificial Aura conduz a narrativa sobre memória e sobrevivência."
+    },
+    {
+      "url": "/assets/sin-sol-no-sun/03.jpg",
+      "alt": "Interface da experiência em realidade aumentada",
+      "caption": "A caminhada do visitante ativa diferentes fragmentos narrativos e poéticos."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://sinsol.co/",
+      "title": "Sin Sol / No Sun"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://michacardenas.sites.ucsc.edu/sin-sol-no-sun/",
+      "label": "Critical Realities Studio"
+    },
+    {
+      "url": "https://wp.nyu.edu/gallatingalleries/micha-cardenas/",
+      "label": "NYU Gallatin Galleries"
+    },
+    {
+      "url": "https://sinsol.co/",
+      "label": "Aplicação oficial"
+    },
+    {
+      "url": "https://doi.org/10.5749/mech.17.2.0008",
+      "label": "Media-N – análise crítica"
+    }
+  ],
+  "tags": [
+    "realidade aumentada",
+    "AR",
+    "videogame",
+    "poesia digital",
+    "crise climática",
+    "migração",
+    "ecologia",
+    "ficção científica",
+    "arte digital",
+    "micha cárdenas"
+  ]
+}

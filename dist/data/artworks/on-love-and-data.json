@@ -1,0 +1,66 @@
+{
+  "id": 53,
+  "slug": "on-love-and-data",
+  "title": "On Love & Data",
+  "artist_name": "Stephanie Dinkins",
+  "artist_country": "Estados Unidos",
+  "year_label": "2024",
+  "start_year": 2024,
+  "period_label": "2020–Presente",
+  "period_color": "#8E24AA",
+  "medium": "Instalação multimídia, inteligência artificial, dados, vídeo",
+  "summary": "Instalação que investiga como comunidades podem construir sistemas de inteligência artificial baseados em cuidado, memória coletiva e justiça social.",
+  "artist_bio": "Stephanie Dinkins (1964) é uma artista transdisciplinar norte-americana cuja pesquisa aborda inteligência artificial, dados, raça, memória e participação comunitária. Seu trabalho procura desenvolver tecnologias mais inclusivas e transparentes.",
+  "statement": "On Love & Data propõe que dados e inteligência artificial também podem ser construídos a partir de relações de cuidado, memória e responsabilidade coletiva.",
+  "body_text": "Apresentada em 2024, On Love & Data reúne vídeo, entrevistas, visualizações de dados e sistemas computacionais para refletir sobre quem produz os dados que alimentam a inteligência artificial e quais histórias permanecem ausentes desses sistemas.\n\nA obra parte de pesquisas desenvolvidas por Stephanie Dinkins junto a comunidades negras nos Estados Unidos, buscando formas de criar arquivos digitais que preservem memórias locais e ampliem a participação pública no desenvolvimento de tecnologias baseadas em dados.\n\nEm vez de tratar a inteligência artificial como uma tecnologia neutra, a instalação evidencia que todo modelo computacional depende das pessoas, culturas e histórias que compõem seus conjuntos de dados. A ausência ou a distorção dessas experiências produz consequências sociais concretas.\n\nOn Love & Data sintetiza uma das principais questões da arte digital contemporânea: como imaginar sistemas inteligentes que sejam transparentes, responsáveis e construídos em colaboração com as comunidades que representam.",
+  "quote_text": "Data should care for the people from whom it comes.",
+  "quote_author": "Stephanie Dinkins",
+  "portrait_url": "/assets/on-love-and-data/portrait.webp",
+  "hero_url": "/assets/on-love-and-data/hero.jpeg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/on-love-and-data/01.webp",
+      "alt": "Vista da instalação On Love & Data",
+      "caption": "A instalação reúne vídeo, dados e participação comunitária."
+    },
+    {
+      "url": "/assets/on-love-and-data/02.webp",
+      "alt": "Visualização da obra",
+      "caption": "Memória coletiva e inteligência artificial tornam-se inseparáveis."
+    },
+    {
+      "url": "/assets/on-love-and-data/03.jpg",
+      "alt": "Detalhe da instalação",
+      "caption": "A obra propõe uma IA baseada em responsabilidade social."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Stephanie+Dinkins+On+Love+and+Data",
+      "title": "On Love & Data"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://stephaniedinkins.com/",
+      "label": "Site oficial de Stephanie Dinkins"
+    },
+    {
+      "url": "https://www.pacegallery.com/artists/stephanie-dinkins/",
+      "label": "Pace Gallery"
+    }
+  ],
+  "tags": [
+    "inteligência artificial",
+    "dados",
+    "justiça algorítmica",
+    "memória",
+    "arquivo",
+    "comunidade",
+    "Stephanie Dinkins",
+    "ética",
+    "arte digital",
+    "IA"
+  ]
+}

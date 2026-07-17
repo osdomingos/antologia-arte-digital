@@ -1,0 +1,74 @@
+{
+  "id": 13,
+  "slug": "mezangelle",
+  "title": "Mezangelle",
+  "artist_name": "Mez Breeze",
+  "artist_country": "Austrália",
+  "year_label": "1994",
+  "start_year": 1994,
+  "period_label": "1990–1999",
+  "period_color": "#0077b6",
+  "medium": "Codework, poesia digital, linguagem eletrônica",
+  "summary": "Sistema de escrita criado por Mez Breeze que mistura inglês, sintaxe computacional, ASCII, abreviações da internet e múltiplas leituras simultâneas.",
+  "artist_bio": "Mez Breeze é uma artista e escritora australiana considerada uma das pioneiras da Net Art e da literatura eletrônica. Desde meados da década de 1990 desenvolve trabalhos que exploram linguagem, identidade digital, jogos, inteligência artificial e cultura de rede.",
+  "statement": "Mezangelle transforma a própria linguagem da internet em matéria artística. Em vez de utilizar o computador apenas como suporte, a escrita incorpora comandos, erros, símbolos e estruturas típicas dos ambientes digitais.",
+  "body_text": "Criada em 1994, Mezangelle surgiu nos primeiros ambientes sociais da internet, como listas de discussão, IRC, MUDs e correio eletrônico. A proposta consistia em desenvolver uma forma de escrita que misturasse linguagem natural e sintaxe computacional.\n\nAs palavras são fragmentadas, sobrepostas e interrompidas por colchetes, barras, operadores, números e símbolos. Cada termo passa a conter diversas possibilidades de leitura simultaneamente, aproximando poesia, programação e hipertexto.\n\nAo contrário de uma linguagem de programação tradicional, Mezangelle não foi criada para ser executada por computadores. Seu funcionamento acontece na interpretação do leitor, que precisa percorrer visualmente diferentes caminhos possíveis dentro da mesma palavra.\n\nEssa escrita tornou-se uma das contribuições mais importantes da Net Art para a literatura eletrônica, influenciando artistas, poetas digitais e pesquisadores interessados nas relações entre linguagem, código e cultura de rede.\n\nMais do que um estilo textual, Mezangelle propõe uma nova forma de pensar a linguagem em ambientes computacionais: híbrida, instável, colaborativa e aberta à multiplicidade de sentidos.",
+  "quote_text": "Code can be read as poetry, and poetry can behave like code.",
+  "quote_author": "Mez Breeze",
+  "portrait_url": "/assets/mezangelle/portrait.jpg",
+  "hero_url": "/assets/mezangelle/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/mezangelle/01.jpg",
+      "alt": "Primeiros exemplos de Mezangelle",
+      "caption": "Trechos publicados em listas de discussão e ambientes digitais na década de 1990."
+    },
+    {
+      "url": "/assets/mezangelle/02.jpg",
+      "alt": "Documentação de trabalhos em Mezangelle",
+      "caption": "A linguagem combina inglês, código e símbolos computacionais."
+    },
+    {
+      "url": "/assets/mezangelle/03.jpg",
+      "alt": "Interface digital utilizando Mezangelle",
+      "caption": "Exemplo da escrita híbrida criada por Mez Breeze."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Mez+Breeze+Mezangelle",
+      "title": "Pesquisar vídeos sobre Mezangelle"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/mez-breeze",
+      "label": "Net Art Anthology"
+    },
+    {
+      "url": "https://rhizome.org/editorial/2016/dec/15/mezangelle-an-online-language-for-codework-and-poetry/",
+      "label": "Rhizome — Mezangelle"
+    },
+    {
+      "url": "https://www.mezbreezedesign.com/",
+      "label": "Site oficial de Mez Breeze"
+    },
+    {
+      "url": "https://archive.transmediale.de/content/mez-breeze",
+      "label": "transmediale"
+    }
+  ],
+  "tags": [
+    "net art",
+    "codework",
+    "poesia digital",
+    "literatura eletrônica",
+    "linguagem",
+    "internet",
+    "código",
+    "ASCII",
+    "hipertexto",
+    "escrita experimental"
+  ]
+}

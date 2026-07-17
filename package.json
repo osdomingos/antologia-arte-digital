@@ -1,0 +1,23 @@
+{
+  "name": "antologia-arte-digital",
+  "private": true,
+  "version": "2.0.0",
+  "homepage": "https://osdomingos.github.io/antologia-arte-digital",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+  "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "4.7.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "vite": "6.4.3"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}

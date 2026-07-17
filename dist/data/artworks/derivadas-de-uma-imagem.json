@@ -1,0 +1,68 @@
+{
+  "id": 7,
+  "slug": "derivadas-de-uma-imagem",
+  "title": "Derivadas de uma imagem",
+  "artist_name": "Waldemar Cordeiro & Giorgio Moscati",
+  "artist_country": "Brasil",
+  "year_label": "1969",
+  "start_year": 1969,
+  "period_label": "1960–1969",
+  "period_color": "#ef426f",
+  "medium": "Processamento digital de imagem; computador IBM 360/44; impressão sobre papel",
+  "summary": "Primeira obra de arte produzida com computador na América Latina, utilizando processamento digital de imagens.",
+  "artist_bio": "Waldemar Cordeiro (1925–1973) foi um artista ítalo-brasileiro, crítico e teórico, considerado o principal nome da arte concreta brasileira e um dos pioneiros da arte computacional. Giorgio Moscati era físico da Universidade de São Paulo e colaborou no desenvolvimento dos programas que tornaram possível a realização das obras computacionais de Cordeiro.",
+  "statement": "Derivadas de uma imagem marca a passagem da programação geométrica para a manipulação computacional de fotografias, inaugurando um novo campo da arte digital latino-americana.",
+  "body_text": "Em 1969, Waldemar Cordeiro iniciou uma colaboração com o físico Giorgio Moscati no Instituto de Física da Universidade de São Paulo. Utilizando um computador IBM 360/44, desenvolveram programas capazes de transformar imagens fotográficas em novas estruturas visuais.\n\nAo contrário de muitos pioneiros europeus, que programavam formas geométricas do zero, Cordeiro partia de fotografias existentes. A imagem era convertida em dados numéricos, processada por algoritmos e posteriormente impressa.\n\nDerivadas de uma imagem utiliza como ponto de partida o retrato de uma menina. Em vez de simplesmente reproduzir a fotografia, o computador altera matematicamente sua estrutura, produzindo novas configurações visuais. A obra não representa apenas uma imagem: ela demonstra que uma imagem pode ser tratada como informação.\n\nEsse deslocamento é extremamente importante para a história da arte digital. A fotografia deixa de ser um objeto fixo e passa a ser um conjunto de dados manipuláveis. Muitas práticas atuais — edição digital, filtros, visão computacional, inteligência artificial e processamento de imagens — têm nesse princípio um de seus antecedentes históricos.\n\nEmbora realizada apenas alguns anos após os primeiros experimentos europeus de arte computacional, Derivadas de uma imagem representa uma abordagem própria da produção latino-americana, interessada menos na abstração geométrica e mais na transformação crítica das imagens e dos meios tecnológicos.",
+  "quote_text": "A imagem deixa de ser representação e passa a ser informação manipulável.",
+  "quote_author": "Texto curatorial",
+  "portrait_url": "/assets/derivadas-de-uma-imagem/waldemar-cordeiro.jpg",
+  "hero_url": "/assets/derivadas-de-uma-imagem/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/derivadas-de-uma-imagem/01.jpg",
+      "alt": "Derivadas de uma imagem, 1969",
+      "caption": "Waldemar Cordeiro e Giorgio Moscati, Derivadas de uma imagem, 1969."
+    },
+    {
+      "url": "/assets/derivadas-de-uma-imagem/02.jpg",
+      "alt": "Detalhe da obra",
+      "caption": "A fotografia é convertida em dados e processada por algoritmos."
+    },
+    {
+      "url": "/assets/derivadas-de-uma-imagem/03.jpg",
+      "alt": "IBM 360/44 utilizado no projeto",
+      "caption": "Computador IBM 360/44 utilizado nas pesquisas de Cordeiro e Moscati."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Waldemar+Cordeiro+Derivadas+de+uma+imagem",
+      "title": "Vídeos sobre Waldemar Cordeiro e arte computacional"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://enciclopedia.itaucultural.org.br/pessoa9650/waldemar-cordeiro",
+      "label": "Enciclopédia Itaú Cultural — Waldemar Cordeiro"
+    },
+    {
+      "url": "https://www.scielo.br/j/ars/a/RhVxWk7WVk7Kt7ZLk6cQxNm/",
+      "label": "Ars (USP) — Waldemar Cordeiro e a arte computacional"
+    },
+    {
+      "url": "https://dam.org/museum/artists_ui/artists/waldemar-cordeiro/",
+      "label": "Digital Art Museum — Waldemar Cordeiro"
+    }
+  ],
+  "tags": [
+    "arte computacional",
+    "processamento de imagem",
+    "América Latina",
+    "Brasil",
+    "IBM 360",
+    "algoritmos",
+    "fotografia",
+    "história da arte digital"
+  ]
+}

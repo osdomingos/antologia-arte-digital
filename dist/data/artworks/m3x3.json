@@ -1,0 +1,68 @@
+{
+  "id": 8,
+  "slug": "m3x3",
+  "title": "M3x3",
+  "artist_name": "Analívia Cordeiro",
+  "artist_country": "Brasil",
+  "year_label": "1973",
+  "start_year": 1973,
+  "period_label": "1970–1979",
+  "period_color": "#24a77c",
+  "medium": "Videodança; coreografia assistida por computador; vídeo em preto e branco",
+  "summary": "Primeira videodança brasileira concebida a partir de um programa computacional que organiza matematicamente os movimentos dos bailarinos.",
+  "artist_bio": "Analívia Cordeiro (1954) é bailarina, coreógrafa e pesquisadora brasileira. Ainda muito jovem, desenvolveu M3x3 em parceria com engenheiros da Universidade de São Paulo e com seu pai, Waldemar Cordeiro, pioneiro da arte computacional no Brasil.",
+  "statement": "M3x3 demonstra que algoritmos podem organizar não apenas imagens, mas também o corpo humano, transformando o computador em um instrumento coreográfico.",
+  "body_text": "Realizada em 1973, M3x3 é considerada a primeira videodança produzida no Brasil e uma das primeiras do mundo concebidas a partir de procedimentos computacionais.\n\nA obra parte da ideia de que movimentos podem ser descritos matematicamente. Um programa calcula combinações possíveis de posições e deslocamentos, que posteriormente são executados por bailarinos diante da câmera.\n\nAo contrário do cinema tradicional, em que a câmera registra uma coreografia previamente criada, em M3x3 a própria estrutura coreográfica nasce de um sistema algorítmico. O computador deixa de ser apenas uma ferramenta de cálculo e passa a participar da construção estética da obra.\n\nA pesquisa amplia o alcance da arte computacional iniciado por Waldemar Cordeiro poucos anos antes. Em vez de manipular imagens digitais, Analívia transforma o corpo em um sistema programável, aproximando dança, matemática, computação e vídeo.\n\nHoje, M3x3 é reconhecida internacionalmente como uma obra pioneira da videodança, da arte computacional e das relações entre performance e algoritmos.",
+  "quote_text": "O computador pode organizar movimentos da mesma maneira que organiza formas geométricas.",
+  "quote_author": "Analívia Cordeiro",
+  "portrait_url": "/assets/m3x3/analivia-cordeiro.jpg",
+  "hero_url": "/assets/m3x3/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/m3x3/01.jpg",
+      "alt": "Cena de M3x3",
+      "caption": "Analívia Cordeiro, M3x3, 1973."
+    },
+    {
+      "url": "/assets/m3x3/02.jpg",
+      "alt": "Sequência coreográfica",
+      "caption": "A composição dos movimentos segue uma estrutura algorítmica."
+    },
+    {
+      "url": "/assets/m3x3/03.png",
+      "alt": "Registro da videodança",
+      "caption": "Computador, dança e vídeo articulados em um mesmo sistema."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=ana+livia+cordeiro+m3x3",
+      "title": "Pesquisar vídeos sobre M3x3 no YouTube"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://enciclopedia.itaucultural.org.br/pessoa3914/analivia-cordeiro",
+      "label": "Enciclopédia Itaú Cultural — Analívia Cordeiro"
+    },
+    {
+      "url": "https://www.videobrasil.org.br/",
+      "label": "Associação Cultural Videobrasil"
+    },
+    {
+      "url": "https://www.scielo.br/j/ars/",
+      "label": "Revista Ars (USP)"
+    }
+  ],
+  "tags": [
+    "videodança",
+    "algoritmos",
+    "coreografia",
+    "Brasil",
+    "performance",
+    "arte computacional",
+    "corpo",
+    "vídeo"
+  ]
+}

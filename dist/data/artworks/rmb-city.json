@@ -1,0 +1,70 @@
+{
+  "id": 47,
+  "slug": "rmb-city",
+  "title": "RMB City",
+  "artist_name": "Cao Fei",
+  "artist_country": "China",
+  "year_label": "2008–2011",
+  "start_year": 2008,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Mundo virtual, Second Life, instalação, machinima",
+  "summary": "Cidade virtual construída dentro do Second Life que combina urbanismo, arquitetura, performance e ficção para refletir sobre a rápida transformação econômica da China.",
+  "artist_bio": "Cao Fei (1978) é uma artista chinesa reconhecida internacionalmente por trabalhar com vídeo, fotografia, realidade virtual, mundos digitais e cultura urbana. Sua produção investiga os efeitos da globalização, do capitalismo e das tecnologias sobre a vida contemporânea.",
+  "statement": "RMB City transforma um mundo virtual em laboratório para imaginar cidades, economias e identidades impossíveis no espaço físico.",
+  "body_text": "Desenvolvida entre 2008 e 2011 dentro da plataforma Second Life, RMB City foi concebida como uma cidade fictícia inspirada nas profundas transformações urbanas vividas pela China no início do século XXI.\n\nO projeto reúne edifícios icônicos de Pequim, Xangai e outras metrópoles chinesas em uma paisagem impossível, onde monumentos históricos convivem com arranha-céus futuristas, infraestruturas inacabadas e objetos gigantescos. Habitantes reais do Second Life podiam visitar a cidade, participar de eventos, performances, exposições e interagir livremente com seus espaços.\n\nMais do que uma representação digital da China, RMB City funciona como uma crítica à aceleração econômica, ao crescimento imobiliário e à espetacularização das cidades contemporâneas. A obra utiliza um ambiente virtual compartilhado para investigar questões de identidade, trabalho, arquitetura e imaginação política.\n\nRMB City tornou-se uma das obras mais influentes da arte digital da década ao demonstrar que mundos virtuais persistentes podem constituir espaços legítimos de produção artística, social e cultural, antecipando discussões atuais sobre metaverso, economias digitais e presença virtual.",
+  "quote_text": "Virtual cities reveal real societies.",
+  "quote_author": "Cao Fei",
+  "portrait_url": "/assets/rmb-city/portrait.jpg",
+  "hero_url": "/assets/rmb-city/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/rmb-city/01.jpg",
+      "alt": "Vista aérea de RMB City",
+      "caption": "A cidade combina monumentos chineses e arquitetura futurista."
+    },
+    {
+      "url": "/assets/rmb-city/02.webp",
+      "alt": "Avatar em RMB City",
+      "caption": "Visitantes exploravam livremente a cidade dentro do Second Life."
+    },
+    {
+      "url": "/assets/rmb-city/03.webp",
+      "alt": "Paisagem virtual",
+      "caption": "A obra investiga urbanismo, capitalismo e mundos digitais."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Cao+Fei+RMB+City",
+      "title": "Pesquisar vídeos sobre RMB City"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.caofei.com/projects/rmb-city/",
+      "label": "Página oficial da obra"
+    },
+    {
+      "url": "https://www.caofei.com/",
+      "label": "Site oficial de Cao Fei"
+    },
+    {
+      "url": "https://www.serpentinegalleries.org/art-and-ideas/cao-fei-rmb-city-a-second-life-city-planning/",
+      "label": "Serpentine Galleries — RMB City"
+    }
+  ],
+  "tags": [
+    "Second Life",
+    "mundo virtual",
+    "metaverso",
+    "China",
+    "urbanismo",
+    "avatar",
+    "Cao Fei",
+    "arquitetura",
+    "realidade virtual",
+    "arte digital"
+  ]
+}

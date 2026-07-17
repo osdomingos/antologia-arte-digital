@@ -1,0 +1,70 @@
+{
+  "id": 46,
+  "slug": "contra-internet-inversion-practice-1",
+  "title": "Contra-Internet: Inversion Practice #1",
+  "artist_name": "Zach Blas",
+  "artist_country": "Estados Unidos",
+  "year_label": "2015",
+  "start_year": 2015,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Vídeo, instalação, manifesto, pesquisa",
+  "summary": "Instalação multimídia que propõe imaginar uma internet alternativa às plataformas corporativas, à vigilância em massa e ao capitalismo de dados.",
+  "artist_bio": "Zach Blas (1981) é artista, cineasta e pesquisador norte-americano. Sua produção investiga biometria, inteligência artificial, vigilância, computação quântica, teoria queer e política das infraestruturas digitais.",
+  "statement": "Contra-Internet propõe abandonar a ideia de que existe apenas uma internet possível. Em vez de reformar a rede existente, a obra imagina outras infraestruturas, outros protocolos e outras formas de comunicação.",
+  "body_text": "Apresentada em 2015, Contra-Internet: Inversion Practice #1 combina vídeo, escultura, textos e pesquisa para construir uma ficção política sobre uma internet que resiste às grandes plataformas tecnológicas.\n\nO projeto parte da constatação de que a internet deixou de ser um espaço descentralizado para tornar-se uma infraestrutura dominada por poucas empresas responsáveis por organizar informação, comunicação, publicidade e vigilância em escala global.\n\nMisturando teoria política, ficção científica, criptografia, movimentos hackers e estética cinematográfica, Blas constrói um manifesto visual que questiona a concentração de poder nas redes digitais e propõe imaginar formas alternativas de organização tecnológica.\n\nMais do que denunciar empresas específicas, a obra convida o visitante a pensar a internet como uma infraestrutura política passível de ser reinventada. Contra-Internet tornou-se uma referência para debates sobre soberania tecnológica, colonialismo digital e resistência algorítmica.",
+  "quote_text": "The internet does not have to remain as it is.",
+  "quote_author": "Zach Blas",
+  "portrait_url": "/assets/contra-internet-inversion-practice-1/portrait.jpg",
+  "hero_url": "/assets/contra-internet-inversion-practice-1/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/contra-internet-inversion-practice-1/01.jpg",
+      "alt": "Instalação Contra-Internet",
+      "caption": "Vídeo e escultura compõem o manifesto visual."
+    },
+    {
+      "url": "/assets/contra-internet-inversion-practice-1/02.jpg",
+      "alt": "Frame do filme",
+      "caption": "A ficção científica torna-se ferramenta crítica."
+    },
+    {
+      "url": "/assets/contra-internet-inversion-practice-1/03.jpg",
+      "alt": "Vista da instalação",
+      "caption": "A obra propõe imaginar infraestruturas digitais alternativas."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Zach+Blas+Contra+Internet+Inversion+Practice+1",
+      "title": "Pesquisar vídeos sobre Contra-Internet"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://zachblas.info/works/contra-internet/",
+      "label": "Página oficial da obra"
+    },
+    {
+      "url": "https://zachblas.info/",
+      "label": "Site oficial de Zach Blas"
+    },
+    {
+      "url": "https://www.vdrome.org/contra-internet-inversion-practice-1",
+      "label": "Exibição do filme"
+    }
+  ],
+  "tags": [
+    "internet",
+    "vigilância",
+    "criptografia",
+    "plataformas",
+    "algoritmos",
+    "capitalismo de dados",
+    "Zach Blas",
+    "infraestrutura",
+    "arte política",
+    "arte digital"
+  ]
+}

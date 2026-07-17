@@ -1,0 +1,70 @@
+{
+  "id": 34,
+  "slug": "vvebcam",
+  "title": "VVEBCAM",
+  "artist_name": "Petra Cortright",
+  "artist_country": "Estados Unidos",
+  "year_label": "2007",
+  "start_year": 2007,
+  "period_label": "2000–2009",
+  "period_color": "#00a878",
+  "medium": "Vídeo para YouTube, webcam, net art",
+  "summary": "Vídeo realizado com uma webcam doméstica e filtros digitais simples, publicado no YouTube, que transformou a estética amadora da internet em linguagem artística.",
+  "artist_bio": "Petra Cortright (1986) é uma artista norte-americana cuja produção investiga vídeo online, plataformas digitais, pintura, inteligência artificial e circulação de imagens na internet. É considerada uma das principais representantes da Post-Internet Art.",
+  "statement": "VVEBCAM demonstra que uma webcam doméstica e um software gratuito podem constituir um espaço legítimo para a produção artística.",
+  "body_text": "Publicado em 2007 no YouTube, VVEBCAM apresenta Petra Cortright diante da webcam utilizando efeitos gráficos encontrados em programas de videoconferência da época. Borboletas, arco-íris, estrelas, folhas e outros elementos animados aparecem automaticamente sobre a imagem da artista enquanto ela permanece quase imóvel diante da câmera.\n\nA simplicidade da ação desloca a atenção para a própria linguagem das plataformas digitais. Em vez de ocultar os filtros considerados kitsch ou amadores, Cortright os transforma no centro da obra.\n\nAo ser publicado diretamente no YouTube, o vídeo confundia-se com milhares de registros domésticos semelhantes. Essa estratégia aproximava deliberadamente arte contemporânea e cultura vernacular da internet.\n\nHoje VVEBCAM é reconhecido como um marco da estética pós-internet, antecipando práticas que se tornariam comuns anos depois em redes sociais, aplicativos de filtros faciais e transmissões ao vivo.",
+  "quote_text": "The webcam became a studio.",
+  "quote_author": "Petra Cortright",
+  "portrait_url": "/assets/vvebcam/portrait.jpg",
+  "hero_url": "/assets/vvebcam/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/vvebcam/01.jpg",
+      "alt": "Frame de VVEBCAM",
+      "caption": "Filtros animados tornam-se matéria artística."
+    },
+    {
+      "url": "/assets/vvebcam/02.jpg",
+      "alt": "Petra Cortright",
+      "caption": "Registro da performance em webcam."
+    },
+    {
+      "url": "/assets/vvebcam/03.jpg",
+      "alt": "Interface do YouTube",
+      "caption": "A obra foi publicada diretamente na plataforma."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Petra+Cortright+VVEBCAM",
+      "title": "Pesquisar vídeos sobre VVEBCAM"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/vvebcam",
+      "label": "Net Art Anthology — VVEBCAM"
+    },
+    {
+      "url": "https://www.petra-cortright.com/",
+      "label": "Site oficial de Petra Cortright"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nQOZtQ5D6qg",
+      "label": "Vídeo original"
+    }
+  ],
+  "tags": [
+    "YouTube",
+    "webcam",
+    "post-internet",
+    "vídeo",
+    "performance",
+    "Petra Cortright",
+    "internet",
+    "filtros",
+    "redes sociais",
+    "arte digital"
+  ]
+}

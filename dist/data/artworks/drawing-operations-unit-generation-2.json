@@ -1,0 +1,70 @@
+{
+  "id": 50,
+  "slug": "drawing-operations-unit-generation-2",
+  "title": "Drawing Operations Unit: Generation 2 (DOUG_2)",
+  "artist_name": "Sougwen Chung",
+  "artist_country": "Canadá / China",
+  "year_label": "2019–2021",
+  "start_year": 2019,
+  "period_label": "2020–Presente",
+  "period_color": "#8E24AA",
+  "medium": "Performance, robótica, desenho, inteligência artificial",
+  "summary": "Performance em que a artista desenha ao lado de um braço robótico treinado a partir de seu próprio arquivo de desenhos, investigando coautoria entre humanos e máquinas.",
+  "artist_bio": "Sougwen Chung (1985) é uma artista e pesquisadora sino-canadense cujo trabalho combina desenho, performance, robótica e inteligência artificial. Sua prática investiga como sistemas computacionais podem ampliar processos criativos em vez de simplesmente automatizá-los.",
+  "statement": "Drawing Operations Unit propõe uma relação colaborativa entre artista e máquina, substituindo a lógica da automação pela da coevolução.",
+  "body_text": "Drawing Operations Unit: Generation 2 (DOUG_2) integra uma série de performances iniciada por Sougwen Chung para investigar novas formas de colaboração entre humanos e sistemas robóticos. Nesta versão, um braço robótico desenha simultaneamente com a artista utilizando um modelo treinado sobre milhares de seus desenhos anteriores.\n\nEm vez de copiar fielmente seus gestos, o robô responde em tempo real aos movimentos da artista, produzindo linhas que dialogam com sua prática sem reproduzi-la exatamente. O desenho torna-se uma negociação contínua entre intenção humana, aprendizado de máquina e comportamento robótico.\n\nA obra questiona modelos tradicionais de autoria ao apresentar a inteligência artificial como colaboradora criativa. O resultado não pertence exclusivamente nem à artista nem ao algoritmo, mas emerge da interação entre ambos.\n\nDrawing Operations Unit tornou-se uma referência internacional na discussão sobre criatividade computacional e colaboração humano-máquina, influenciando pesquisas em arte generativa, robótica e inteligência artificial.",
+  "quote_text": "The future of creativity is collaborative.",
+  "quote_author": "Sougwen Chung",
+  "portrait_url": "/assets/drawing-operations-unit-generation-2/portrait.jpg",
+  "hero_url": "/assets/drawing-operations-unit-generation-2/hero.webp",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/drawing-operations-unit-generation-2/01.webp",
+      "alt": "Sougwen Chung desenhando ao lado do robô",
+      "caption": "Artista e braço robótico produzem o desenho simultaneamente."
+    },
+    {
+      "url": "/assets/drawing-operations-unit-generation-2/02.jpg",
+      "alt": "Detalhe do braço robótico",
+      "caption": "O robô utiliza modelos treinados a partir do arquivo gráfico da artista."
+    },
+    {
+      "url": "/assets/drawing-operations-unit-generation-2/03.jpg",
+      "alt": "Performance DOUG_2",
+      "caption": "A obra investiga coautoria entre humanos e inteligência artificial."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Sougwen+Chung+Drawing+Operations+Unit+Generation+2",
+      "title": "Drawing Operations Unit"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://sougwen.com/project/drawing-operations",
+      "label": "Página oficial da obra"
+    },
+    {
+      "url": "https://sougwen.com/",
+      "label": "Site oficial de Sougwen Chung"
+    },
+    {
+      "url": "https://www.arebyte.com/sougwen-chung",
+      "label": "arebyte Gallery"
+    }
+  ],
+  "tags": [
+    "robótica",
+    "inteligência artificial",
+    "desenho",
+    "performance",
+    "coautoria",
+    "aprendizado de máquina",
+    "Sougwen Chung",
+    "arte generativa",
+    "criatividade computacional",
+    "arte digital"
+  ]
+}

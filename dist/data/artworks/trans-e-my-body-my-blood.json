@@ -1,0 +1,70 @@
+{
+  "id": 21,
+  "slug": "trans-e-my-body-my-blood",
+  "title": "TRANS-E: My Body, My Blood",
+  "artist_name": "Diana Domingues",
+  "artist_country": "Brasil",
+  "year_label": "1997",
+  "start_year": 1997,
+  "period_label": "1990–1999",
+  "period_color": "#0077b6",
+  "medium": "Instalação interativa, sensores, redes neurais artificiais, vídeo, arte imersiva",
+  "summary": "Instalação interativa que transforma sinais corporais em imagens, sons e comportamentos computacionais, aproximando corpo, ritual e inteligência artificial.",
+  "artist_bio": "Diana Domingues (1947–2025) foi uma das principais pioneiras da arte e tecnologia na América Latina. Professora da Universidade de Caxias do Sul e fundadora do Grupo Artecno, desenvolveu pesquisas sobre interatividade, realidade virtual, telepresença, inteligência artificial e sistemas sensoriais, tornando-se referência internacional na arte digital brasileira.",
+  "statement": "TRANS-E propõe um diálogo entre corpo biológico e sistemas computacionais. O visitante deixa de observar uma obra para tornar-se parte de um ecossistema sensível que reage continuamente à sua presença.",
+  "body_text": "Apresentada originalmente na ISEA 1997, em Chicago, TRANS-E: My Body, My Blood é uma instalação interativa baseada em sensores distribuídos pelo espaço expositivo. Conforme o visitante caminha e interage com o ambiente, sinais captados pelos sensores são enviados a programas de redes neurais artificiais que modificam imagens, sons e comportamentos do sistema em tempo real.\n\nNo centro da instalação encontra-se uma bacia contendo um líquido vermelho semelhante ao sangue. Nas paredes, grandes projeções apresentam metamorfoses inspiradas nas inscrições rupestres da Pedra do Ingá, na Paraíba. O espaço também incorpora batimentos cardíacos, luzes e imagens médicas, produzindo uma experiência imersiva próxima de um ritual tecnológico.\n\nDomingues descreve a obra como um \"transe eletrônico\", no qual tecnologias digitais ampliam a percepção do corpo e criam estados de consciência mediados por interfaces computacionais. O visitante não controla diretamente a instalação; ele participa de um sistema vivo capaz de aprender padrões de comportamento por meio de redes neurais artificiais.\n\nTRANS-E tornou-se uma referência internacional por integrar arte, inteligência artificial, sensores, imagens em tempo real e conceitos de xamanismo, antecipando discussões contemporâneas sobre inteligência ambiental, computação ubíqua e ambientes responsivos.",
+  "quote_text": "Electronic interfaces create new forms of consciousness propagation.",
+  "quote_author": "Diana Domingues",
+  "portrait_url": "/assets/trans-e-my-body-my-blood/portrait.jpg",
+  "hero_url": "/assets/trans-e-my-body-my-blood/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/trans-e-my-body-my-blood/01.gif",
+      "alt": "Vista geral da instalação",
+      "caption": "TRANS-E apresentada na ISEA 1997."
+    },
+    {
+      "url": "/assets/trans-e-my-body-my-blood/02.jpg",
+      "alt": "Bacia com líquido vermelho",
+      "caption": "Elemento central da instalação."
+    },
+    {
+      "url": "/assets/trans-e-my-body-my-blood/03.jpg",
+      "alt": "Projeções interativas",
+      "caption": "As imagens modificam-se em resposta aos participantes."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Diana+Domingues+TRANS-E+My+Body+My+Blood",
+      "title": "Pesquisar vídeos sobre TRANS-E"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://digitalartarchive.at/database/work/290/",
+      "label": "Archive of Digital Art — TRANS-E: My Body, My Blood"
+    },
+    {
+      "url": "https://isea-archives.siggraph.org/art-events/diana-domingues-trans-e-my-body-my-blood/",
+      "label": "ISEA Archives"
+    },
+    {
+      "url": "https://digitalartarchive.at/database/artist/449/",
+      "label": "Archive of Digital Art — Diana Domingues"
+    }
+  ],
+  "tags": [
+    "arte digital",
+    "Brasil",
+    "arte interativa",
+    "sensores",
+    "redes neurais",
+    "instalação",
+    "imersão",
+    "IA",
+    "corpo",
+    "América Latina"
+  ]
+}

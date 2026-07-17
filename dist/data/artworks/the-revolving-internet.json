@@ -1,0 +1,69 @@
+{
+  "id": 37,
+  "slug": "the-revolving-internet",
+  "title": "The Revolving Internet",
+  "artist_name": "Constant Dullaart",
+  "artist_country": "Países Baixos",
+  "year_label": "2010",
+  "start_year": 2010,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Website, browser art, intervenção em interface",
+  "summary": "Versão rotativa da página inicial do Google que revela a infraestrutura invisível da internet ao modificar minimamente sua interface.",
+  "artist_bio": "Constant Dullaart (1979) é um artista holandês cuja produção investiga motores de busca, redes sociais, plataformas digitais e os mecanismos invisíveis que estruturam a experiência cotidiana da internet.",
+  "statement": "The Revolving Internet demonstra que basta alterar levemente uma interface extremamente familiar para revelar seu poder sobre nossa percepção da rede.",
+  "body_text": "Lançado em 2010, The Revolving Internet integra uma série de trabalhos em que Constant Dullaart modifica discretamente a página inicial do Google. Nesta versão, toda a interface gira continuamente enquanto permanece totalmente funcional. O visitante pode realizar pesquisas normalmente, acessar serviços e navegar, mas toda a experiência ocorre sobre uma página em constante rotação.\n\nA intervenção é mínima, porém profundamente perturbadora. Ao deslocar um elemento considerado neutro e transparente, Dullaart evidencia que mecanismos de busca não são infraestruturas naturais, mas sistemas cuidadosamente projetados que organizam nossa relação com o conhecimento.\n\nA obra alcançou enorme circulação na internet e foi acessada por milhões de pessoas, ultrapassando em audiência muitos museus. Pouco tempo depois, o próprio Google passou a oferecer o famoso comando \"do a barrel roll\", frequentemente associado ao impacto cultural da obra, embora sem relação oficial.\n\nThe Revolving Internet tornou-se uma referência da net art contemporânea ao demonstrar que pequenas alterações na interface podem produzir uma crítica poderosa às plataformas digitais.",
+  "quote_text": "Google is not the Internet.",
+  "quote_author": "Constant Dullaart",
+  "portrait_url": "/assets/the-revolving-internet/portrait.jpg",
+  "hero_url": "/assets/the-revolving-internet/hero.png",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/the-revolving-internet/01.png",
+      "alt": "Página girando",
+      "caption": "A interface do Google permanece funcional enquanto gira continuamente."
+    },
+    {
+      "url": "/assets/the-revolving-internet/02.jpg",
+      "alt": "Captura da obra",
+      "caption": "Uma pequena alteração transforma completamente a experiência de navegação."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Constant+Dullaart+The+Revolving+Internet",
+      "title": "Pesquisar vídeos sobre The Revolving Internet"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://anthology.rhizome.org/the-revolving-internet",
+      "label": "Net Art Anthology — The Revolving Internet"
+    },
+    {
+      "url": "https://therevolvinginternet.com/",
+      "label": "Website da obra"
+    },
+    {
+      "url": "https://constantdullaart.com/projects/the-revolving-internet",
+      "label": "Página oficial da obra"
+    },
+    {
+      "url": "https://constantdullaart.com/",
+      "label": "Site oficial de Constant Dullaart"
+    }
+  ],
+  "tags": [
+    "net art",
+    "browser art",
+    "Google",
+    "interface",
+    "plataformas",
+    "infraestrutura",
+    "internet",
+    "Constant Dullaart",
+    "website",
+    "arte digital"
+  ]
+}

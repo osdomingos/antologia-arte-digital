@@ -1,0 +1,70 @@
+{
+  "id": 58,
+  "slug": "third-world-the-bottom-dimension",
+  "title": "Third World: The Bottom Dimension",
+  "artist_name": "Gabriel Massan",
+  "artist_country": "Brasil",
+  "year_label": "2023",
+  "start_year": 2023,
+  "period_label": "2020–Presente",
+  "period_color": "#8E24AA",
+  "medium": "Videogame experimental, instalação multimídia, escultura digital, Web3",
+  "summary": "Projeto colaborativo que combina videogame, instalação e tecnologias descentralizadas para investigar colonialismo, imaginação política e experiências negras brasileiras.",
+  "artist_bio": "Gabriel Massan (1996) é um artista multidisciplinar brasileiro que trabalha com escultura digital, animação, videogames e instalação. Sua prática, definida como \"arqueologia ficcional\", utiliza o worldbuilding para imaginar ecossistemas alternativos e questionar narrativas coloniais sobre tecnologia, natureza e conhecimento.",
+  "statement": "Third World transforma o videogame em uma plataforma para imaginar outras formas de existência, deslocando a lógica da exploração para relações de cuidado, memória e transformação.",
+  "body_text": "Lançado em 2023 pela Serpentine Arts Technologies, Third World: The Bottom Dimension é um projeto multidisciplinar composto por um videogame gratuito para computador, uma exposição imersiva e um sistema de registros digitais construído sobre blockchain.\n\nO projeto foi concebido por Gabriel Massan em colaboração com Castiel Vitorino Brasileiro, Novíssimo Edgar e LYZZA. Cada participante contribui para a construção de um universo ficcional povoado por personagens, ecossistemas e narrativas que dialogam com experiências negras brasileiras, cosmologias afro-diaspóricas, decolonialidade e perspectivas queer.\n\nOs jogadores percorrem ambientes tridimensionais construídos na Unreal Engine, encontrando esculturas digitais, criaturas, idiomas, sons e formas de conhecimento que desafiam modelos tradicionais de exploração presentes na cultura dos videogames. Em vez de conquistar territórios, a experiência incentiva processos de escuta, transformação e consciência ecológica.\n\nParalelamente ao jogo, a instalação apresentada na Serpentine Gallery permitia que visitantes explorassem esse universo em estações escultóricas desenvolvidas especialmente para a exposição. O projeto incluía ainda um sistema de registros de partidas utilizando tecnologias Web3, concebido como um arquivo coletivo das experiências dos jogadores.\n\nThird World: The Bottom Dimension consolidou-se como uma das obras mais relevantes da arte digital recente ao integrar videogame, instalação, escultura digital e tecnologias descentralizadas em uma reflexão sobre colonialismo, memória e futuros possíveis.",
+  "quote_text": null,
+  "quote_author": null,
+  "portrait_url": "/assets/third-world-the-bottom-dimension/portrait.avif",
+  "hero_url": "/assets/third-world-the-bottom-dimension/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/third-world-the-bottom-dimension/01.png",
+      "alt": "Vista da instalação na Serpentine",
+      "caption": "A exposição transformava o universo do jogo em um ambiente físico imersivo."
+    },
+    {
+      "url": "/assets/third-world-the-bottom-dimension/02.jpeg",
+      "alt": "Cena do videogame",
+      "caption": "Esculturas digitais e ecossistemas ficcionais compõem o universo de Third World."
+    },
+    {
+      "url": "/assets/third-world-the-bottom-dimension/03.jpg",
+      "alt": "Gameplay",
+      "caption": "O jogo propõe uma exploração baseada em consciência, memória e colaboração."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=FJtI5e2u5n0",
+      "title": "Third World: The Bottom Dimension – Trailer"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://works.massan.world/third-world",
+      "label": "Site oficial do projeto"
+    },
+    {
+      "url": "https://www.serpentinegalleries.org/whats-on/third-world-the-bottom-dimension/",
+      "label": "Serpentine Galleries"
+    },
+    {
+      "url": "https://www.serpentinegalleries.org/whats-on/gabriel-massan-third-world-the-bottom-dimension-game/",
+      "label": "Página oficial do jogo"
+    }
+  ],
+  "tags": [
+    "videogame",
+    "worldbuilding",
+    "Unreal Engine",
+    "escultura digital",
+    "Brasil",
+    "decolonialidade",
+    "queer",
+    "arte digital",
+    "Web3",
+    "Gabriel Massan"
+  ]
+}

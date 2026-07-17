@@ -1,0 +1,62 @@
+{
+  "id": 5,
+  "slug": "hommage-a-paul-klee",
+  "title": "Hommage à Paul Klee, 13/9/65 Nr. 2",
+  "artist_name": "Frieder Nake",
+  "artist_country": "Alemanha",
+  "year_label": "1965",
+  "start_year": 1965,
+  "period_label": "1960–1969",
+  "period_color": "#ef426f",
+  "medium": "Gráfico gerado por computador; serigrafia a partir de desenho de plotter sobre papel",
+  "summary": "Obra pioneira da arte computacional que transforma estruturas visuais inspiradas em Paul Klee em regras programadas, combinando cálculo e acaso.",
+  "artist_bio": "Frieder Nake, nascido em 1938, é matemático, cientista da computação e um dos pioneiros da arte computacional. Desde o início dos anos 1960, investiga como programas, sistemas formais e procedimentos aleatórios podem produzir imagens.",
+  "statement": "Hommage à Paul Klee demonstra que o artista não precisa desenhar cada linha: ele pode criar um sistema de regras dentro do qual o computador executa escolhas e produz a imagem.",
+  "body_text": "O título numérico, 13/9/65 Nr. 2, registra a data de produção e a posição do desenho entre os trabalhos realizados naquele dia. O subtítulo Hommage à Paul Klee revela sua referência visual: a pintura Hauptwege und Nebenwege, realizada por Paul Klee em 1929.\n\nNake tomou como ponto de partida as relações entre linhas horizontais e verticais, proporções, grades irregulares e formas circulares presentes na obra de Klee. Esses elementos foram convertidos em parâmetros matemáticos e instruções programadas.\n\nO programa foi executado em um computador Standard Elektrik Lorenz ER56, utilizando software desenvolvido pelo próprio artista, e o resultado foi desenhado no papel por um plotter Zuse Graphomat Z64.\n\nUma parte decisiva do processo era a introdução de variáveis aleatórias. Nake definia a estrutura e as possibilidades do desenho, mas permitia que o computador realizasse determinadas escolhas durante a execução.\n\nA obra estabelece uma tensão entre controle e surpresa. O artista não abandona a autoria: ele transfere parte dela para o sistema que construiu. Essa lógica se tornaria central para a arte generativa, em que a obra surge da execução de regras e não apenas de uma composição previamente desenhada.",
+  "quote_text": "A imagem resulta da tensão entre cálculo e acaso.",
+  "quote_author": "Texto curatorial",
+  "portrait_url": "/assets/hommage-a-paul-klee/frieder-nake.jpg",
+  "hero_url": "/assets/hommage-a-paul-klee/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/hommage-a-paul-klee/01.jpg",
+      "alt": "Hommage à Paul Klee, 13/9/65 Nr. 2, de Frieder Nake",
+      "caption": "Frieder Nake, Hommage à Paul Klee, 13/9/65 Nr. 2, 1965."
+    },
+    {
+      "url": "/assets/hommage-a-paul-klee/02.jpg",
+      "alt": "Detalhe das linhas e formas circulares da obra",
+      "caption": "Detalhe da estrutura programada de linhas, grades e círculos."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Frieder+Nake+Hommage+a+Paul+Klee",
+      "title": "Vídeos e entrevistas sobre Frieder Nake"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://zkm.de/en/artworks/hommage-a-paul-klee-nr-2",
+      "label": "ZKM — Hommage à Paul Klee Nr. 2"
+    },
+    {
+      "url": "https://vamaf.org/our-work/acquisitions/hommage-a-paul-klee-13-9-65-nr-2-print-by-frieder-nake-1965/",
+      "label": "V&A Americas Foundation — Hommage à Paul Klee"
+    },
+    {
+      "url": "https://gazelliarthouse.com/artworks/8175-frieder-nake-hommage-a-paul-klee-13-9-65-nr.2-1965/",
+      "label": "Gazelli Art House — Hommage à Paul Klee"
+    }
+  ],
+  "tags": [
+    "arte computacional",
+    "algoritmo",
+    "plotter",
+    "arte generativa",
+    "acaso",
+    "programação",
+    "abstração geométrica"
+  ]
+}

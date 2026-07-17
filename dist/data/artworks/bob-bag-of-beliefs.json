@@ -1,0 +1,70 @@
+{
+  "id": 48,
+  "slug": "bob-bag-of-beliefs",
+  "title": "BOB (Bag of Beliefs)",
+  "artist_name": "Ian Cheng",
+  "artist_country": "Estados Unidos",
+  "year_label": "2018–2019",
+  "start_year": 2018,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Simulação em tempo real, vida artificial, inteligência artificial, instalação",
+  "summary": "Forma de vida artificial que aprende continuamente por meio da experiência e da interação com o público, evoluindo sua personalidade, crenças e comportamento ao longo do tempo.",
+  "artist_bio": "Ian Cheng (1984) é um artista norte-americano cuja prática investiga simulações vivas, agentes autônomos e sistemas capazes de evoluir sem um roteiro fixo. Seus trabalhos unem arte, inteligência artificial, videogames, psicologia cognitiva e teoria da complexidade.",
+  "statement": "BOB propõe uma inteligência artificial que não busca apenas resolver tarefas, mas desenvolver crenças, emoções e personalidade por meio da experiência acumulada.",
+  "body_text": "BOB (Bag of Beliefs) é a primeira obra da série de formas de vida artificiais desenvolvida por Ian Cheng. Apresentada entre 2018 e 2019, a obra assume a forma de uma criatura digital semelhante a uma serpente ramificada, cuja existência se desenrola continuamente durante a exposição.\n\nEm vez de seguir um roteiro pré-programado, BOB é governado por uma arquitetura de inteligência artificial composta por múltiplos \"demônios\" ou subpersonalidades que competem entre si pelo controle de suas ações. Cada uma representa impulsos diferentes, como explorar, fugir, alimentar-se ou descansar. Ao longo de sua vida, a criatura constrói crenças a partir das experiências acumuladas, adaptando seu comportamento diante de situações inesperadas.\n\nO público pode interferir nesse processo através do aplicativo BOB Shrine, enviando estímulos e orientações que influenciam o desenvolvimento da criatura sem determinar completamente suas escolhas. A interação torna-se uma forma de educação, e não de controle.\n\nAo substituir narrativas lineares por um organismo capaz de aprender continuamente, BOB tornou-se uma das obras mais influentes da arte digital recente, antecipando discussões sobre agentes autônomos, inteligência artificial generativa e sistemas computacionais capazes de desenvolver comportamentos emergentes.",
+  "quote_text": "A sentient system is one that can be surprised.",
+  "quote_author": "Ian Cheng",
+  "portrait_url": "/assets/bob/portrait.jpg",
+  "hero_url": "/assets/bob/hero.webp",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/bob/01.jpg",
+      "alt": "BOB em instalação",
+      "caption": "A criatura artificial evolui continuamente durante a exposição."
+    },
+    {
+      "url": "/assets/bob/02.jpg",
+      "alt": "Detalhe da criatura",
+      "caption": "BOB aprende formando crenças a partir da experiência."
+    },
+    {
+      "url": "/assets/bob/03.jpg",
+      "alt": "Interface do BOB Shrine",
+      "caption": "O público influencia a criatura por meio do aplicativo BOB Shrine."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Ian+Cheng+BOB+Bag+of+Beliefs",
+      "title": "BOB (Bag of Beliefs)"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://iancheng.com/bob",
+      "label": "Página oficial da obra"
+    },
+    {
+      "url": "https://iancheng.com/",
+      "label": "Site oficial de Ian Cheng"
+    },
+    {
+      "url": "https://www.labiennale.org/en/art/2019/partecipants/ian-cheng",
+      "label": "Biennale Arte 2019"
+    }
+  ],
+  "tags": [
+    "vida artificial",
+    "agente autônomo",
+    "inteligência artificial",
+    "simulação",
+    "aprendizado",
+    "sistemas complexos",
+    "Ian Cheng",
+    "arte digital",
+    "real-time simulation",
+    "emergência"
+  ]
+}

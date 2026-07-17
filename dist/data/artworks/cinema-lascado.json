@@ -1,0 +1,70 @@
+{
+  "id": 39,
+  "slug": "cinema-lascado",
+  "title": "Cinema Lascado",
+  "artist_name": "Giselle Beiguelman",
+  "artist_country": "Brasil",
+  "year_label": "2010",
+  "start_year": 2010,
+  "period_label": "2010–2019",
+  "period_color": "#009688",
+  "medium": "Vídeo, instalação urbana, glitch art, arte digital",
+  "summary": "Projeto que investiga a deterioração das imagens digitais através de compressão, erros de transmissão e projeções em espaços urbanos.",
+  "artist_bio": "Giselle Beiguelman (1962) é artista, professora e pesquisadora brasileira. Sua produção investiga cultura digital, memória, preservação tecnológica, inteligência artificial e os impactos das mídias sobre a paisagem urbana.",
+  "statement": "Cinema Lascado transforma falhas digitais em linguagem estética, revelando a beleza presente na degradação tecnológica.",
+  "body_text": "Iniciado em 2010, Cinema Lascado reúne vídeos produzidos a partir de imagens extremamente comprimidas, corrompidas ou degradadas por sucessivos processos de transmissão digital. Em vez de restaurar essas falhas, Giselle Beiguelman as utiliza como matéria-prima para composições visuais apresentadas em projeções urbanas e instalações.\n\nA obra investiga como algoritmos de compressão, perdas de informação e obsolescência tecnológica modificam radicalmente a experiência contemporânea da imagem. Os chamados \"erros\" deixam de representar defeitos técnicos e passam a constituir uma linguagem visual própria.\n\nAo projetar essas imagens em fachadas e grandes superfícies da cidade, Cinema Lascado aproxima estética digital, arquitetura e espaço público, evidenciando que a circulação incessante de arquivos transforma continuamente aquilo que vemos.\n\nA obra tornou-se uma referência internacional na discussão sobre preservação digital, materialidade da informação e estética do glitch.",
+  "quote_text": "Every compressed image carries the memory of what it lost.",
+  "quote_author": "Giselle Beiguelman",
+  "portrait_url": "/assets/cinema-lascado/portrait.jpg",
+  "hero_url": "/assets/cinema-lascado/hero.jpg",
+  "is_published": 1,
+  "gallery": [
+    {
+      "url": "/assets/cinema-lascado/01.jpg",
+      "alt": "Projeção de Cinema Lascado",
+      "caption": "As falhas de compressão tornam-se composição visual."
+    },
+    {
+      "url": "/assets/cinema-lascado/02.png",
+      "alt": "Detalhe da degradação digital",
+      "caption": "Artefatos de compressão são tratados como linguagem estética."
+    },
+    {
+      "url": "/assets/cinema-lascado/03.jpg",
+      "alt": "Instalação urbana",
+      "caption": "As imagens degradadas ocupam a arquitetura da cidade."
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/results?search_query=Giselle+Beiguelman+Cinema+Lascado",
+      "title": "Pesquisar vídeos sobre Cinema Lascado"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://www.desvirtual.com/project/cinema-lascado/",
+      "label": "Desvirtual — Cinema Lascado"
+    },
+    {
+      "url": "https://www.gisellebeiguelman.com/",
+      "label": "Site oficial de Giselle Beiguelman"
+    },
+    {
+      "url": "https://www.itaucultural.org.br/ocupacao/giselle-beiguelman/",
+      "label": "Ocupação Itaú Cultural"
+    }
+  ],
+  "tags": [
+    "glitch art",
+    "compressão",
+    "vídeo",
+    "Brasil",
+    "arte urbana",
+    "obsolescência",
+    "memória digital",
+    "Giselle Beiguelman",
+    "arte digital",
+    "América Latina"
+  ]
+}
