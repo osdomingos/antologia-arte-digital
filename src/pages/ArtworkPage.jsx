@@ -1,6 +1,7 @@
 import React, { useCallback, useMemo, useState } from "react";
 import { MediaPlaceholder } from "../components/MediaPlaceholder.jsx";
 import Lightbox from "../components/Lightbox.jsx";
+import { assetUrl } from "../utils/assetUrl.js";
 
 export function ArtworkPage({ artwork }) {
   const [selectedIndex, setSelectedIndex] = useState(null);
@@ -14,7 +15,7 @@ export function ArtworkPage({ artwork }) {
 
     if (artwork.portrait_url) {
       images.push({
-        url: artwork.portrait_url,
+        url: assetUrl(artwork.portrait_url),
         alt: `Retrato de ${artwork.artist_name}`,
         caption: artwork.artist_name,
         credit: "",
@@ -23,7 +24,7 @@ export function ArtworkPage({ artwork }) {
 
     if (artwork.hero_url) {
       images.push({
-        url: artwork.hero_url,
+        url: assetUrl(artwork.hero_url),
         alt: artwork.title,
         caption: `${artwork.title}, ${artwork.year_label}`,
         credit: "",
@@ -34,7 +35,7 @@ export function ArtworkPage({ artwork }) {
       artwork.gallery.forEach((media) => {
         if (media?.url) {
           images.push({
-            url: media.url,
+            url: assetUrl(media.url),
             alt: media.alt || artwork.title,
             caption: media.caption || "",
             credit: media.credit || "",
@@ -134,11 +135,11 @@ export function ArtworkPage({ artwork }) {
                 className="zoomable-image portrait-button"
                 type="button"
                 aria-label={`Ampliar retrato de ${artwork.artist_name}`}
-                onClick={() => openImage(artwork.portrait_url)}
+                onClick={() => openImage(assetUrl(artwork.portrait_url))}
               >
                 <img
                   className="portrait"
-                  src={artwork.portrait_url}
+                  src={assetUrl(artwork.portrait_url)}
                   alt={`Retrato de ${artwork.artist_name}`}
                 />
 
@@ -165,11 +166,11 @@ export function ArtworkPage({ artwork }) {
                 className="zoomable-image hero-button"
                 type="button"
                 aria-label={`Ampliar imagem de ${artwork.title}`}
-                onClick={() => openImage(artwork.hero_url)}
+                onClick={() => openImage(assetUrl(artwork.hero_url))}
               >
                 <img
                   className="hero-image"
-                  src={artwork.hero_url}
+                  src={assetUrl(artwork.hero_url)}
                   alt={artwork.title}
                 />
 
@@ -225,10 +226,10 @@ export function ArtworkPage({ artwork }) {
                     aria-label={`Ampliar imagem ${
                       index + 1
                     } da obra ${artwork.title}`}
-                    onClick={() => openImage(media.url)}
+                    onClick={() => openImage(assetUrl(media.url))}
                   >
                     <img
-                      src={media.url}
+                      src={assetUrl(media.url)}
                       alt={media.alt || artwork.title}
                     />
 

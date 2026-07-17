@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { MediaPlaceholder } from "../components/MediaPlaceholder.jsx";
+import { assetUrl } from "../utils/assetUrl.js";
 
 export function IndexPage({ artworks }) {
   const [query, setQuery] = useState("");
@@ -17,7 +18,10 @@ export function IndexPage({ artworks }) {
         artwork.medium,
         artwork.summary,
         ...artwork.tags
-      ].join(" ").toLowerCase().includes(value)
+      ]
+        .join(" ")
+        .toLowerCase()
+        .includes(value)
     );
   }, [artworks, query]);
 
@@ -29,6 +33,7 @@ export function IndexPage({ artworks }) {
       .sort((a, b) => a.start_year - b.start_year)
       .forEach((artwork) => {
         const key = artwork.period_label || "Sem período";
+
         if (!grouped.has(key)) {
           grouped.set(key, {
             label: key,
@@ -36,6 +41,7 @@ export function IndexPage({ artworks }) {
             artworks: []
           });
         }
+
         grouped.get(key).artworks.push(artwork);
       });
 
@@ -55,6 +61,7 @@ export function IndexPage({ artworks }) {
 
         <label className="search-box">
           <span>BUSCAR</span>
+
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
@@ -65,8 +72,12 @@ export function IndexPage({ artworks }) {
 
       <div className="period-nav">
         <button onClick={() => setQuery("")}>Todas</button>
+
         {periods.map((period) => (
-          <a key={period.label} href={`#period-${slugify(period.label)}`}>
+          <a
+            key={period.label}
+            href={`#period-${slugify(period.label)}`}
+          >
             {period.label}
           </a>
         ))}
@@ -87,20 +98,32 @@ export function IndexPage({ artworks }) {
 
             <div className="period-cards">
               {period.artworks.map((artwork) => (
-                <a className="work-card" href={`#/obra/${artwork.slug}`} key={artwork.id || artwork.slug}>
+                <a
+                  className="work-card"
+                  href={`#/obra/${artwork.slug}`}
+                  key={artwork.id || artwork.slug}
+                >
                   <div className="work-media">
                     {artwork.hero_url ? (
-                      <img src={artwork.hero_url} alt="" />
+                      <img
+                        src={assetUrl(artwork.hero_url)}
+                        alt={artwork.title}
+                      />
                     ) : (
                       <MediaPlaceholder label="Imagem" />
                     )}
                   </div>
+
                   <div className="work-info">
                     <small>
                       {artwork.artist_name}
-                      {artwork.artist_country ? ` (${artwork.artist_country})` : ""}
+                      {artwork.artist_country
+                        ? ` (${artwork.artist_country})`
+                        : ""}
                     </small>
+
                     <h3>{artwork.title}</h3>
+
                     <span>{artwork.year_label}</span>
                   </div>
                 </a>
