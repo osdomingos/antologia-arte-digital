@@ -8,67 +8,18 @@
   "start_year": 2021,
   "period_label": "2020–Presente",
   "period_color": "#8E24AA",
-  "medium": "Videogame experimental, instalação interativa e arquivo digital",
-  "summary": "Obra interativa que utiliza a linguagem dos videogames para construir um arquivo vivo das experiências de pessoas trans negras, questionando memória, violência e participação do público.",
+  "medium": "Videogame e instalação interativa",
+  "summary": "Jogo-instalação que coloca o público diante da violência dirigida a pessoas trans negras e pergunta como observar, proteger e recordar vidas ameaçadas pelo apagamento.",
   "artist_bio": "Danielle Brathwaite-Shirley (1995) é uma artista, animadora e desenvolvedora britânica. Sua prática combina videogames, animação, performance, instalação e escrita para registrar histórias de pessoas trans negras frequentemente apagadas dos arquivos institucionais. Seu trabalho foi apresentado em instituições como Tate Modern, Centre Pompidou-Metz, LAS Art Foundation, arebyte Gallery e Somerset House.",
   "statement": "SHE KEEPS ME DAMN ALIVE transforma o videogame em um arquivo vivo onde cada decisão do visitante produz consequências éticas e políticas, confrontando o apagamento histórico de vidas trans negras.",
-  "body_text": "Desenvolvida em 2021, SHE KEEPS ME DAMN ALIVE convida o visitante a explorar um ambiente tridimensional povoado por personagens inspirados em experiências reais de pessoas trans negras. Em vez de oferecer objetivos convencionais ou desafios baseados em vitória e derrota, a obra confronta continuamente o jogador com perguntas sobre responsabilidade, memória e participação.\n\nDurante a navegação, diálogos, escolhas e pequenos desafios modificam a experiência e revelam diferentes fragmentos narrativos. O sistema registra determinadas decisões do visitante, evidenciando que toda interação produz consequências e que nenhum arquivo é neutro. A obra recusa a ideia de documentação objetiva e propõe um arquivo vivo, constantemente reescrito pelas relações entre artista, personagens e público.\n\nVisualmente, Brathwaite-Shirley combina estética low poly, interfaces inspiradas em videogames independentes, animações digitais e ambientes sonoros imersivos. A aparência deliberadamente artificial reforça o caráter construído das identidades digitais e dos próprios sistemas de memória.\n\nAo transformar o videogame em espaço de escuta, testemunho e preservação, SHE KEEPS ME DAMN ALIVE tornou-se uma das obras mais influentes da arte digital recente, ampliando o debate sobre arquivos, participação, representação e justiça social.",
-  "quote_text": null,
-  "quote_author": null,
+  "body_text": "SHE KEEPS ME DAMN ALIVE, de 2021, é uma obra interativa apresentada como videogame e instalação. O público percorre um ambiente digital habitado por figuras trans negras, imagens de arquivo e narrativas fragmentadas.\n\nA estrutura do jogo confronta o visitante com decisões sobre observação, proteção, violência e responsabilidade. Em vez de tratar o jogador como agente neutro, a obra torna suas ações parte do problema ético que apresenta.\n\nDanielle Brathwaite-Shirley desenvolve arquivos digitais dedicados a pessoas trans negras, especialmente àquelas cujas histórias foram ignoradas, distorcidas ou apagadas. Personagens e espaços não funcionam apenas como representação: constituem formas de memória e presença.\n\nA obra apropria-se da linguagem dos jogos — navegação, escolha, alvo e consequência — para questionar quem costuma ser protegido, quem é transformado em ameaça e quem recebe o direito de permanecer vivo no arquivo.",
+  "quote_text": "O arquivo precisa preservar vidas que os sistemas insistem em apagar.",
+  "quote_author": "Texto curatorial",
   "portrait_url": "/assets/she-keeps-me-damn-alive/portrait.jpg",
   "hero_url": "/assets/she-keeps-me-damn-alive/hero.webp",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/she-keeps-me-damn-alive/01.webp",
-      "alt": "Instalação da obra",
-      "caption": "A instalação permite ao visitante explorar o mundo digital criado por Brathwaite-Shirley."
-    },
-    {
-      "url": "/assets/she-keeps-me-damn-alive/02.jpg",
-      "alt": "Gameplay",
-      "caption": "Personagens e diálogos constroem um arquivo vivo de experiências trans negras."
-    },
-    {
-      "url": "/assets/she-keeps-me-damn-alive/03.jpg",
-      "alt": "Interface do jogo",
-      "caption": "As escolhas do visitante tornam-se parte da própria narrativa."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Danielle+Brathwaite-Shirley+SHE+KEEPS+ME+DAMN+ALIVE",
-      "title": "SHE KEEPS ME DAMN ALIVE"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://www.daniellebrathwaiteshirley.com/she-keeps-me-damn-alive",
-      "label": "Página oficial da obra"
-    },
-    {
-      "url": "https://www.arebyte.com/danielle-brathwaite-shirley",
-      "label": "arebyte Gallery"
-    },
-    {
-      "url": "https://worldbuilding.ctrlpompidoumetz.fr/en/artwork/she-keeps-me-damn-alive/",
-      "label": "Worldbuilding – Centre Pompidou-Metz"
-    },
-    {
-      "url": "https://www.tate.org.uk/art/artists/danielle-brathwaite-shirley-34808",
-      "label": "Tate"
-    }
-  ],
-  "tags": [
-    "videogame",
-    "interatividade",
-    "arquivo",
-    "memória",
-    "identidade",
-    "trans",
-    "queer",
-    "participação",
-    "arte digital",
-    "Danielle Brathwaite-Shirley"
-  ]
+  "gallery_json": "[\n    {\n        \"url\":\"/assets/she-keeps-me-damn-alive/01.webp\",\n        \"alt\":\"Instalação da obra\",\n        \"caption\":\"A instalação permite ao visitante explorar o mundo digital criado por Brathwaite-Shirley.\"\n    },\n    {\n        \"url\":\"/assets/she-keeps-me-damn-alive/02.jpg\",\n        \"alt\":\"Gameplay\",\n        \"caption\":\"Personagens e diálogos constroem um arquivo vivo de experiências trans negras.\"\n    },\n    {\n        \"url\":\"/assets/she-keeps-me-damn-alive/03.jpg\",\n        \"alt\":\"Interface do jogo\",\n        \"caption\":\"As escolhas do visitante tornam-se parte da própria narrativa.\"\n    }\n]",
+  "videos_json": "[\n    {\n        \"url\": \"https://www.daniellebrathwaiteshirley.com/she-keeps-me-damn-alive\",\n        \"title\": \"SHE KEEPS ME DAMN ALIVE — documentação oficial\"\n    }\n]",
+  "references_json": "[\n    {\n        \"url\":\"https://www.daniellebrathwaiteshirley.com/she-keeps-me-damn-alive\",\n        \"label\":\"Página oficial da obra\"\n    },\n    {\n        \"url\":\"https://www.arebyte.com/danielle-brathwaite-shirley\",\n        \"label\":\"arebyte Gallery\"\n    },\n    {\n        \"url\":\"https://worldbuilding.ctrlpompidoumetz.fr/en/artwork/she-keeps-me-damn-alive/\",\n        \"label\":\"Worldbuilding – Centre Pompidou-Metz\"\n    },\n    {\n        \"url\":\"https://www.tate.org.uk/art/artists/danielle-brathwaite-shirley-34808\",\n        \"label\":\"Tate\"\n    }\n]",
+  "tags_json": "[\n    \"videogame\",\n    \"interatividade\",\n    \"arquivo\",\n    \"memória\",\n    \"identidade\",\n    \"trans\",\n    \"queer\",\n    \"participação\",\n    \"arte digital\",\n    \"Danielle Brathwaite-Shirley\"\n]",
+  "is_published": 1
 }

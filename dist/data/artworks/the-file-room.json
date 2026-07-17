@@ -13,52 +13,13 @@
   "artist_bio": "Antoni Muntadas (Barcelona, 1942) é um artista espanhol radicado entre Barcelona e Nova York. Desde os anos 1970 investiga mídia, comunicação, arquitetura da informação, vigilância e relações entre espaço público e privado. Sua prática frequentemente assume a forma de arquivos, instalações, intervenções urbanas e plataformas digitais.",
   "statement": "The File Room transforma a internet em um arquivo vivo. A obra não consiste em imagens ou animações, mas em uma base de dados construída coletivamente, onde cada participante pode ampliar continuamente o trabalho.",
   "body_text": "The File Room foi inaugurada em 1994 no Chicago Cultural Center como uma instalação física composta por armários de arquivo, monitores e terminais de computador conectados à internet. Paralelamente, a obra existia como um website acessível mundialmente.\n\nSeu objetivo era documentar casos de censura artística e cultural ocorridos em diferentes épocas, países e contextos políticos. Qualquer visitante podia consultar o arquivo utilizando categorias como país, período histórico, motivo da censura ou linguagem artística.\n\nUm aspecto fundamental da obra é seu caráter colaborativo. Em vez de apresentar um arquivo fechado produzido exclusivamente pelo artista, Muntadas criou um sistema permanentemente expansível, permitindo que novos casos fossem enviados pelos próprios usuários.\n\nA obra desloca a noção tradicional de autoria. O artista projeta a estrutura da plataforma, mas seu conteúdo permanece aberto, coletivo e em constante transformação.\n\nHoje The File Room é considerada uma das obras fundadoras da Net Art e da chamada database art. Mais do que utilizar a internet como suporte de divulgação, ela demonstra que a própria arquitetura da rede pode constituir o material artístico.",
-  "quote_text": "Warning: Perception requires participation.",
+  "quote_text": "Atenção: a percepção exige participação.",
   "quote_author": "Antoni Muntadas",
   "portrait_url": "/assets/the-file-room/portrait.jpg",
   "hero_url": "/assets/the-file-room/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/the-file-room/01.jpg",
-      "alt": "Vista da instalação The File Room, de Antoni Muntadas",
-      "caption": "The File Room, 1994. Vista da instalação no Chicago Cultural Center. Imagem reproduzida em publicação editorial da Artsy, cortesia do New Museum."
-    },
-    {
-      "url": "/assets/the-file-room/02.jpg",
-      "alt": "Detalhe da mesa, computador e arquivos da instalação The File Room",
-      "caption": "Detalhe da instalação: terminal de consulta cercado por arquivos físicos."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Antoni+Muntadas+The+File+Room",
-      "title": "Pesquisar vídeos sobre The File Room"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://anthology.rhizome.org/the-file-room",
-      "label": "Net Art Anthology"
-    },
-    {
-      "url": "https://thefileroom.org/",
-      "label": "The File Room (versão preservada)"
-    },
-    {
-      "url": "https://arxiumuntadas.org/database/es/obra/file-room",
-      "label": "Arquivo oficial de Antoni Muntadas"
-    }
-  ],
-  "tags": [
-    "net art",
-    "database art",
-    "arquivo",
-    "censura",
-    "internet",
-    "colaboração",
-    "web",
-    "participação",
-    "história da internet"
-  ]
+  "gallery_json": "[\n        {\n            \"url\": \"/assets/the-file-room/01.jpg\",\n            \"alt\": \"Vista da instalação The File Room, de Antoni Muntadas\",\n            \"caption\": \"The File Room, 1994. Vista da instalação no Chicago Cultural Center. Imagem reproduzida em publicação editorial da Artsy, cortesia do New Museum.\"\n        },\n        {\n            \"url\": \"/assets/the-file-room/02.jpg\",\n            \"alt\": \"Detalhe da mesa, computador e arquivos da instalação The File Room\",\n            \"caption\": \"Detalhe da instalação: terminal de consulta cercado por arquivos físicos.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://rhizome.org/editorial/2016/nov/17/antoni-muntadas-the-file-room/\",\n        \"title\": \"Antoni Muntadas comenta The File Room e a censura em rede\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\":\"https://anthology.rhizome.org/the-file-room\",\n            \"label\":\"Net Art Anthology\"\n        },\n        {\n            \"url\":\"https://thefileroom.org/\",\n            \"label\":\"The File Room (versão preservada)\"\n        },\n        {\n            \"url\":\"https://arxiumuntadas.org/database/es/obra/file-room\",\n            \"label\":\"Arquivo oficial de Antoni Muntadas\"\n        }\n    ]",
+  "tags_json": "[\n        \"net art\",\n        \"database art\",\n        \"arquivo\",\n        \"censura\",\n        \"internet\",\n        \"colaboração\",\n        \"web\",\n        \"participação\",\n        \"história da internet\"\n    ]",
+  "is_published": 1
 }

@@ -13,62 +13,13 @@
   "artist_bio": "Olia Lialina (1971) é uma artista, curadora e pesquisadora russa considerada uma das figuras centrais da primeira geração da Net Art. Desde meados da década de 1990 investiga estética da Web, cultura dos navegadores, GIFs, hyperlinks e preservação da internet.",
   "statement": "My Boyfriend Came Back from the War demonstra que a própria estrutura do navegador pode tornar-se linguagem narrativa. A história é construída pelos hyperlinks e pela divisão progressiva da tela em frames.",
   "body_text": "Criada em 1996, My Boyfriend Came Back from the War tornou-se uma das obras mais influentes da história da Net Art.\n\nA página inicial apresenta apenas uma fotografia em preto e branco acompanhada da frase \"My boyfriend came back from the war.\" A partir desse ponto, o visitante escolhe diferentes hyperlinks que dividem continuamente a tela em novos frames HTML.\n\nCada escolha produz novas combinações entre imagens e fragmentos de texto. Não existe um percurso único nem um desfecho definitivo. A narrativa surge da navegação do visitante, que reconstrói gradualmente uma conversa marcada por silêncio, trauma, distância afetiva e memória.\n\nA obra utiliza apenas recursos extremamente simples da Web de 1996: HTML, frames, imagens GIF em preto e branco e hyperlinks. Essa economia formal faz com que toda a experiência dependa da arquitetura do navegador.\n\nMy Boyfriend Came Back from the War tornou-se um marco porque mostrou que uma página Web podia constituir uma linguagem artística própria, independente do cinema, da literatura ou da pintura. Sua influência pode ser percebida em inúmeras obras posteriores de hipertexto, ficção digital e narrativas interativas.",
-  "quote_text": "The browser becomes the page, and the page becomes the story.",
-  "quote_author": "Olia Lialina",
+  "quote_text": "O navegador torna-se a página, e a página torna-se a história.",
+  "quote_author": "Texto curatorial",
   "portrait_url": "/assets/my-boyfriend-came-back-from-the-war/portrait.jpg",
   "hero_url": "/assets/my-boyfriend-came-back-from-the-war/hero.png",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/my-boyfriend-came-back-from-the-war/01.jpg",
-      "alt": "Tela inicial da obra",
-      "caption": "Primeira tela apresentada ao visitante."
-    },
-    {
-      "url": "/assets/my-boyfriend-came-back-from-the-war/02.png",
-      "alt": "Divisão em frames HTML",
-      "caption": "Os hyperlinks dividem continuamente a interface."
-    },
-    {
-      "url": "/assets/my-boyfriend-came-back-from-the-war/03.jpg",
-      "alt": "Narrativa fragmentada",
-      "caption": "Texto e imagem organizados em múltiplos frames."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Olia+Lialina+My+Boyfriend+Came+Back+From+The+War",
-      "title": "Pesquisar vídeos sobre a obra"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://anthology.rhizome.org/my-boyfriend-came-back-from-the-war",
-      "label": "Net Art Anthology — My Boyfriend Came Back from the War"
-    },
-    {
-      "url": "https://sites.rhizome.org/anthology/my-boyfriend-came-back-from-the-war.html",
-      "label": "Versão preservada da obra"
-    },
-    {
-      "url": "https://art.teleportacia.org/observation/war/",
-      "label": "Versão original (Teleportacia)"
-    },
-    {
-      "url": "https://art.teleportacia.org/",
-      "label": "Teleportacia"
-    }
-  ],
-  "tags": [
-    "net art",
-    "hipertexto",
-    "HTML",
-    "frames",
-    "browser art",
-    "narrativa interativa",
-    "guerra",
-    "memória",
-    "Olia Lialina",
-    "World Wide Web"
-  ]
+  "gallery_json": "[\n        {\n            \"url\":\"/assets/my-boyfriend-came-back-from-the-war/01.jpg\",\n            \"alt\":\"Tela inicial da obra\",\n            \"caption\":\"Primeira tela apresentada ao visitante.\"\n        },\n        {\n            \"url\":\"/assets/my-boyfriend-came-back-from-the-war/02.png\",\n            \"alt\":\"Divisão em frames HTML\",\n            \"caption\":\"Os hyperlinks dividem continuamente a interface.\"\n        },\n        {\n            \"url\":\"/assets/my-boyfriend-came-back-from-the-war/03.jpg\",\n            \"alt\":\"Narrativa fragmentada\",\n            \"caption\":\"Texto e imagem organizados em múltiplos frames.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://vimeo.com/157143069\",\n        \"title\": \"Olia Lialina — 20 anos de My Boyfriend Came Back from the War\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\":\"https://anthology.rhizome.org/my-boyfriend-came-back-from-the-war\",\n            \"label\":\"Net Art Anthology — My Boyfriend Came Back from the War\"\n        },\n        {\n            \"url\":\"https://sites.rhizome.org/anthology/my-boyfriend-came-back-from-the-war.html\",\n            \"label\":\"Versão preservada da obra\"\n        },\n        {\n            \"url\":\"https://art.teleportacia.org/observation/war/\",\n            \"label\":\"Versão original (Teleportacia)\"\n        },\n        {\n            \"url\":\"https://art.teleportacia.org/\",\n            \"label\":\"Teleportacia\"\n        }\n    ]",
+  "tags_json": "[\n        \"net art\",\n        \"hipertexto\",\n        \"HTML\",\n        \"frames\",\n        \"browser art\",\n        \"narrativa interativa\",\n        \"guerra\",\n        \"memória\",\n        \"Olia Lialina\",\n        \"World Wide Web\"\n    ]",
+  "is_published": 1
 }

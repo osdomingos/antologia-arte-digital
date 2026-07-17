@@ -8,63 +8,18 @@
   "start_year": 2002,
   "period_label": "2000–2009",
   "period_color": "#00a878",
-  "medium": "Arte para dispositivos móveis, internet, telefonia celular, instalação em rede",
-  "summary": "Projeto pioneiro de arte móvel que explora a circulação de imagens e textos entre celulares, internet e espaço urbano.",
+  "medium": "Intervenção urbana em painéis eletrônicos, website e participação em rede",
+  "summary": "Intervenção em que participantes enviavam pela internet imagens e textos exibidos em painéis eletrônicos publicitários no espaço urbano de São Paulo.",
   "artist_bio": "Giselle Beiguelman (1962) é artista, professora e pesquisadora brasileira. Sua produção investiga cultura digital, memória, mobilidade, inteligência artificial e preservação tecnológica, sendo uma das principais referências latino-americanas em arte e tecnologia.",
-  "statement": "egoscópio investiga como dispositivos móveis alteram nossa percepção do espaço, da comunicação e da construção da identidade.",
-  "body_text": "Produzido em 2002, egoscópio foi um dos primeiros trabalhos brasileiros a utilizar telefones celulares e redes móveis como plataforma artística.\n\nA obra propõe um sistema de comunicação distribuído entre internet, telefones celulares e espaço urbano. Em vez de compreender o celular apenas como ferramenta de comunicação pessoal, Giselle Beiguelman o transforma em interface artística, antecipando práticas que se tornariam comuns anos depois com smartphones e redes sociais.\n\nO projeto investiga deslocamentos físicos e informacionais, produzindo uma experiência em que mensagens, imagens e participantes circulam continuamente entre diferentes dispositivos e espaços urbanos.\n\negoscópio marca uma transição importante da arte digital: a internet deixa de estar confinada ao computador de mesa e passa a acompanhar o corpo em movimento. Essa mudança inaugura uma nova geração de trabalhos voltados à mobilidade, à conectividade permanente e às mídias locativas.",
+  "statement": "egoscópio desloca conteúdos pessoais da tela privada para a escala pública da cidade, transformando a rede em instrumento de ocupação temporária da paisagem urbana.",
+  "body_text": "Realizado em 2002, egoscópio articulou internet e painéis eletrônicos publicitários instalados em áreas de grande circulação de São Paulo. Por meio do website do projeto, participantes enviavam imagens e textos que eram incorporados à programação desses dispositivos urbanos.\n\nA obra apropriava-se de uma infraestrutura normalmente dedicada à publicidade para exibir manifestações pessoais e conteúdos produzidos em rede. O título combina “ego” e “escópio”, sugerindo um aparelho destinado a observar e projetar a construção pública do eu.\n\nEm vez de tratar a internet como um espaço separado da cidade, Giselle Beiguelman explora a continuidade entre telas, redes e arquitetura. A circulação digital torna-se intervenção física, enquanto mensagens privadas ou individuais adquirem escala coletiva.\n\negoscópio integra um conjunto de trabalhos pioneiros da artista sobre espaços cíbridos, mobilidade e presença distribuída, antecipando a disseminação de telas conectadas e da publicação constante de identidades no espaço urbano.",
   "quote_text": "A mobilidade transforma a própria experiência da rede.",
   "quote_author": "Giselle Beiguelman",
   "portrait_url": "/assets/egoscopio/portrait.jpg",
   "hero_url": "/assets/egoscopio/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/egoscopio/01.jpg",
-      "alt": "Documentação de egoscópio",
-      "caption": "Participação através de dispositivos móveis."
-    },
-    {
-      "url": "/assets/egoscopio/02.jpg",
-      "alt": "Interface do projeto",
-      "caption": "Integração entre internet e telefonia celular."
-    },
-    {
-      "url": "/assets/egoscopio/03.jpg",
-      "alt": "Registro da instalação",
-      "caption": "A rede acompanha o corpo em movimento."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Giselle+Beiguelman+egoscopio",
-      "title": "Pesquisar vídeos sobre egoscópio"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://www.desvirtual.com/egoscopio/",
-      "label": "Arquivo do projeto"
-    },
-    {
-      "url": "https://www.gisellebeiguelman.com/",
-      "label": "Site oficial de Giselle Beiguelman"
-    },
-    {
-      "url": "https://www.itaucultural.org.br/ocupacao/giselle-beiguelman/",
-      "label": "Ocupação Itaú Cultural"
-    }
-  ],
-  "tags": [
-    "arte móvel",
-    "telefonia celular",
-    "internet",
-    "Brasil",
-    "mídias locativas",
-    "arte em rede",
-    "mobilidade",
-    "Giselle Beiguelman",
-    "arte digital",
-    "América Latina"
-  ]
+  "gallery_json": "[\n        {\n            \"url\":\"/assets/egoscopio/01.jpg\",\n            \"alt\":\"Documentação de egoscópio\",\n            \"caption\":\"Participação através de dispositivos móveis.\"\n        },\n        {\n            \"url\":\"/assets/egoscopio/02.jpg\",\n            \"alt\":\"Interface do projeto\",\n            \"caption\":\"Integração entre internet e telefonia celular.\"\n        },\n        {\n            \"url\":\"/assets/egoscopio/03.jpg\",\n            \"alt\":\"Registro da instalação\",\n            \"caption\":\"A rede acompanha o corpo em movimento.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://www.itaucultural.org.br/ocupacao/giselle-beiguelman/\",\n        \"title\": \"Entrevistas e documentação da trajetória de Giselle Beiguelman\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\":\"https://www.desvirtual.com/egoscopio/\",\n            \"label\":\"Arquivo do projeto\"\n        },\n        {\n            \"url\":\"https://www.gisellebeiguelman.com/\",\n            \"label\":\"Site oficial de Giselle Beiguelman\"\n        },\n        {\n            \"url\":\"https://www.itaucultural.org.br/ocupacao/giselle-beiguelman/\",\n            \"label\":\"Ocupação Itaú Cultural\"\n        }\n    ]",
+  "tags_json": "[\n        \"arte móvel\",\n        \"telefonia celular\",\n        \"internet\",\n        \"Brasil\",\n        \"mídias locativas\",\n        \"arte em rede\",\n        \"mobilidade\",\n        \"Giselle Beiguelman\",\n        \"arte digital\",\n        \"América Latina\"\n    ]",
+  "is_published": 1
 }

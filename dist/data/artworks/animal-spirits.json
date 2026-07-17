@@ -8,63 +8,18 @@
   "start_year": 2022,
   "period_label": "2020–Presente",
   "period_color": "#8E24AA",
-  "medium": "Videoinstalação, animação generativa, sensores, instalação imersiva",
-  "summary": "Instalação que combina filme, animação gerada em tempo real e sensores ambientais para investigar inteligência artificial, criptomoedas, ecologia e sistemas econômicos.",
+  "medium": "Vídeo HD monocanal, simulação computacional ao vivo, sensores, esferas de vidro, plantas e materiais orgânicos",
+  "summary": "Instalação imersiva que conecta especulação financeira, inteligência artificial, criação de animais e ecologia por meio de filme, simulação computacional, sensores e organismos vivos.",
   "artist_bio": "Hito Steyerl (1966) é artista, cineasta e escritora alemã. Sua produção investiga as relações entre tecnologia, poder, circulação de imagens, inteligência artificial e economia digital, sendo uma das vozes mais influentes da arte contemporânea.",
   "statement": "Animal Spirits aproxima ecologia e inteligência artificial para mostrar que sistemas tecnológicos também dependem de formas de cuidado, infraestrutura e relações materiais.",
-  "body_text": "Apresentada pela primeira vez em 2022, Animal Spirits reúne um filme em alta definição, uma animação computacional que se transforma continuamente e uma instalação composta por esferas de vidro, plantas vivas, sensores e iluminação artificial.\n\nO título faz referência ao conceito econômico formulado por John Maynard Keynes para descrever os impulsos emocionais que influenciam mercados financeiros. Steyerl utiliza essa ideia para relacionar o comportamento especulativo de criptomoedas e NFTs às infraestruturas materiais que sustentam a inteligência artificial e a economia digital.\n\nA animação em tempo real responde continuamente aos dados coletados pelos sensores presentes na instalação, produzindo um ambiente que nunca se repete exatamente. Ao lado dessa dimensão computacional, plantas vivas e elementos orgânicos reforçam a dependência entre sistemas digitais e processos ecológicos.\n\nAnimal Spirits amplia a crítica recorrente da artista às tecnologias contemporâneas, mostrando que algoritmos, mercados e inteligência artificial não existem separados do mundo físico, mas fazem parte de ecossistemas políticos, econômicos e ambientais.",
-  "quote_text": "Technology always grows inside an ecosystem.",
-  "quote_author": "Hito Steyerl",
+  "body_text": "Animal Spirits foi apresentada no Kunsthaus Graz em 2022 como uma instalação imersiva que articula níveis digitais e analógicos. O conjunto inclui vídeo, simulação computacional em tempo real, sensores, esferas de vidro, plantas e materiais orgânicos.\n\nO título recupera a expressão de John Maynard Keynes para os impulsos emocionais e irracionais que movem os mercados. Steyerl aproxima esse conceito da especulação com criptomoedas, NFTs e inteligência artificial, tratando a economia como um sistema de crenças, desejos e comportamentos coletivos.\n\nA obra também acompanha relações de cuidado e domesticação. Sensores e organismos vivos introduzem variações materiais que impedem que o ambiente seja reduzido a uma imagem autônoma ou puramente virtual.\n\nAnimal Spirits mostra que tecnologias digitais dependem de energia, trabalho, recursos naturais e ecossistemas. Em vez de separar natureza e computação, a instalação evidencia como ambas são continuamente produzidas em conjunto.",
+  "quote_text": "A tecnologia nunca existe fora de um ecossistema.",
+  "quote_author": "Texto curatorial",
   "portrait_url": "/assets/animal-spirits/portrait.png",
   "hero_url": "/assets/animal-spirits/hero.webp",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/animal-spirits/01.webp",
-      "alt": "Vista da instalação Animal Spirits",
-      "caption": "Filme, animação generativa e plantas compõem o ambiente."
-    },
-    {
-      "url": "/assets/animal-spirits/02.jpg",
-      "alt": "Animação em tempo real",
-      "caption": "A simulação muda continuamente a partir de dados coletados por sensores."
-    },
-    {
-      "url": "/assets/animal-spirits/03.webp",
-      "alt": "Detalhe da instalação",
-      "caption": "A obra conecta IA, ecologia e economia digital."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Hito+Steyerl+Animal+Spirits",
-      "title": "Animal Spirits"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://www.hitosteyerl.net/",
-      "label": "Site oficial de Hito Steyerl"
-    },
-    {
-      "url": "https://www.estherschipper.com/exhibitions/1100-animal-spirits-hito-steyerl/",
-      "label": "Esther Schipper – Animal Spirits"
-    },
-    {
-      "url": "https://www.museum-joanneum.at/en/kunsthaus-graz/our-programme/exhibitions/event/hito-steyerl",
-      "label": "Kunsthaus Graz"
-    }
-  ],
-  "tags": [
-    "inteligência artificial",
-    "IA",
-    "NFT",
-    "criptomoedas",
-    "ecologia",
-    "instalação",
-    "animação generativa",
-    "sensores",
-    "Hito Steyerl",
-    "arte digital"
-  ]
+  "gallery_json": "[\n        {\n            \"url\":\"/assets/animal-spirits/01.webp\",\n            \"alt\":\"Vista da instalação Animal Spirits\",\n            \"caption\":\"Filme, animação generativa e plantas compõem o ambiente.\"\n        },\n        {\n            \"url\":\"/assets/animal-spirits/02.jpg\",\n            \"alt\":\"Animação em tempo real\",\n            \"caption\":\"A simulação muda continuamente a partir de dados coletados por sensores.\"\n        },\n        {\n            \"url\":\"/assets/animal-spirits/03.webp\",\n            \"alt\":\"Detalhe da instalação\",\n            \"caption\":\"A obra conecta IA, ecologia e economia digital.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://www.hitosteyerl.net/animal-spirits\",\n        \"title\": \"Animal Spirits — documentação oficial\"\n    },\n    {\n        \"url\": \"https://www.museum-joanneum.at/en/kunsthaus-graz/exhibitions/exhibitions/events/event/11293/hito-steyerl-2\",\n        \"title\": \"Animal Spirits — Kunsthaus Graz\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\":\"https://www.hitosteyerl.net/\",\n            \"label\":\"Site oficial de Hito Steyerl\"\n        },\n        {\n            \"url\":\"https://www.estherschipper.com/exhibitions/1100-animal-spirits-hito-steyerl/\",\n            \"label\":\"Esther Schipper – Animal Spirits\"\n        },\n        {\n            \"url\":\"https://www.museum-joanneum.at/en/kunsthaus-graz/our-programme/exhibitions/event/hito-steyerl\",\n            \"label\":\"Kunsthaus Graz\"\n        }\n    ]",
+  "tags_json": "[\n        \"inteligência artificial\",\n        \"IA\",\n        \"NFT\",\n        \"criptomoedas\",\n        \"ecologia\",\n        \"instalação\",\n        \"animação generativa\",\n        \"sensores\",\n        \"Hito Steyerl\",\n        \"arte digital\"\n    ]",
+  "is_published": 1
 }

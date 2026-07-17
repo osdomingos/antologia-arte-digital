@@ -17,46 +17,9 @@
   "quote_author": "Texto curatorial",
   "portrait_url": "/assets/cysp-1/nicolas-schoffer.jpg",
   "hero_url": "/assets/cysp-1/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/cysp-1/01.jpg",
-      "alt": "CYSP 1, escultura cibernética de Nicolas Schöffer",
-      "caption": "CYSP 1, 1956."
-    },
-    {
-      "url": "/assets/cysp-1/02.jpg",
-      "alt": "Detalhe da estrutura metálica de CYSP 1",
-      "caption": "Detalhe da estrutura, sensores e placas móveis."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Nicolas+Schoffer+CYSP+1",
-      "title": "Registros e apresentações de CYSP 1"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://www.dacs.org.uk/artwork/cysp-1-spatiodynamic-cybernetics-1956-65184",
-      "label": "DACS — CYSP 1"
-    },
-    {
-      "url": "https://buffaloakg.org/blog/caught-camera-nicolas-sch%C3%B6ffer-installing-works-art-today-kinetic-optic%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B",
-      "label": "Buffalo AKG Art Museum — Nicolas Schöffer e CYSP 1"
-    },
-    {
-      "url": "https://artelectronicmedia.com/en/artwork/cysp-1-2/",
-      "label": "Art & Electronic Media — CYSP 1"
-    }
-  ],
-  "tags": [
-    "cibernética",
-    "escultura cinética",
-    "robótica",
-    "sensores",
-    "feedback",
-    "interatividade",
-    "arte eletrônica"
-  ]
+  "gallery_json": "[\n        {\n            \"url\": \"/assets/cysp-1/01.jpg\",\n            \"alt\": \"CYSP 1, escultura cibernética de Nicolas Schöffer\",\n            \"caption\": \"CYSP 1, 1956.\"\n        },\n        {\n            \"url\": \"/assets/cysp-1/02.jpg\",\n            \"alt\": \"Detalhe da estrutura metálica de CYSP 1\",\n            \"caption\": \"Detalhe da estrutura, sensores e placas móveis.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://systemssamples.omeka.net/items/show/1\",\n        \"title\": \"CYSP I em funcionamento\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\": \"https://www.dacs.org.uk/artwork/cysp-1-spatiodynamic-cybernetics-1956-65184\",\n            \"label\": \"DACS — CYSP 1\"\n        },\n        {\n            \"url\": \"https://buffaloakg.org/blog/caught-camera-nicolas-sch%C3%B6ffer-installing-works-art-today-kinetic-optic%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B\",\n            \"label\": \"Buffalo AKG Art Museum — Nicolas Schöffer e CYSP 1\"\n        },\n        {\n            \"url\": \"https://artelectronicmedia.com/en/artwork/cysp-1-2/\",\n            \"label\": \"Art & Electronic Media — CYSP 1\"\n        }\n    ]",
+  "tags_json": "[\n        \"cibernética\",\n        \"escultura cinética\",\n        \"robótica\",\n        \"sensores\",\n        \"feedback\",\n        \"interatividade\",\n        \"arte eletrônica\"\n    ]",
+  "is_published": 1
 }

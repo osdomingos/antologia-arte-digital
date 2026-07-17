@@ -13,58 +13,13 @@
   "artist_bio": "Pedro Vélez (1978) é um artista porto-riquenho cuja produção combina net art, performance, ficção e cultura digital. Seu trabalho investiga a construção de identidades online e os modos pelos quais plataformas moldam relações sociais.",
   "statement": "Hell in Lamb UC transforma a internet em um romance fragmentado. A narrativa não está em um único website, mas espalhada por perfis, páginas e interações distribuídas pela rede.",
   "body_text": "Produzido entre 2003 e 2007, Hell in Lamb UC acompanha um conjunto de personagens fictícios que habitam websites, blogs, perfis do MySpace e outras plataformas da internet dos anos 2000.\n\nCada personagem possui sua própria presença online. Suas publicações, fotografias, comentários e relações constroem uma narrativa não linear marcada por fofocas, conflitos, violência, desejo e disputas de poder. O visitante nunca recebe a história completa; precisa reconstruí-la explorando diferentes páginas e conexões entre os personagens.\n\nA obra antecipa práticas hoje comuns nas redes sociais, nas quais identidades são cuidadosamente construídas através de perfis, imagens e interações públicas. Em vez de utilizar a internet apenas como suporte, Vélez transforma a própria ecologia das plataformas em estrutura narrativa.\n\nHell in Lamb UC tornou-se uma referência da Net Art por demonstrar como redes sociais, comunidades virtuais e sistemas de perfis poderiam funcionar como matéria artística, muito antes da consolidação do Facebook, Instagram ou TikTok.",
-  "quote_text": "The web is not merely a place where stories are told; it is where identities are constructed.",
+  "quote_text": "A web não é apenas um lugar onde histórias são contadas; é onde identidades são construídas.",
   "quote_author": "Pedro Vélez",
   "portrait_url": "/assets/hell-in-lamb-uc/portrait.jpg",
   "hero_url": "/assets/hell-in-lamb-uc/hero.png",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/hell-in-lamb-uc/01.png",
-      "alt": "Personagens da obra",
-      "caption": "A narrativa distribui-se entre múltiplos perfis."
-    },
-    {
-      "url": "/assets/hell-in-lamb-uc/02.jpg",
-      "alt": "Interface do projeto",
-      "caption": "Websites e redes sociais tornam-se espaço narrativo."
-    },
-    {
-      "url": "/assets/hell-in-lamb-uc/03.jpg",
-      "alt": "Documentação da obra",
-      "caption": "Fragmentos de uma ficção distribuída."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Pedro+Velez+Hell+in+Lamb+UC",
-      "title": "Pesquisar vídeos sobre Hell in Lamb UC"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://anthology.rhizome.org/hell-in-lamb-uc",
-      "label": "Net Art Anthology — Hell in Lamb UC"
-    },
-    {
-      "url": "https://sites.rhizome.org/anthology/hell-in-lamb-uc.html",
-      "label": "Versão preservada da obra"
-    },
-    {
-      "url": "https://anthology.rhizome.org/",
-      "label": "Net Art Anthology"
-    }
-  ],
-  "tags": [
-    "net art",
-    "MySpace",
-    "identidade",
-    "performance",
-    "ficção",
-    "redes sociais",
-    "Pedro Vélez",
-    "Porto Rico",
-    "internet",
-    "narrativa"
-  ]
+  "gallery_json": "[\n        {\n            \"url\":\"/assets/hell-in-lamb-uc/01.png\",\n            \"alt\":\"Personagens da obra\",\n            \"caption\":\"A narrativa distribui-se entre múltiplos perfis.\"\n        },\n        {\n            \"url\":\"/assets/hell-in-lamb-uc/02.jpg\",\n            \"alt\":\"Interface do projeto\",\n            \"caption\":\"Websites e redes sociais tornam-se espaço narrativo.\"\n        },\n        {\n            \"url\":\"/assets/hell-in-lamb-uc/03.jpg\",\n            \"alt\":\"Documentação da obra\",\n            \"caption\":\"Fragmentos de uma ficção distribuída.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://rhizome.org/editorial/2017/dec/01/the-rum-diary/\",\n        \"title\": \"Entrevista com Pedro Vélez sobre Hell in Lamb UC\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\":\"https://anthology.rhizome.org/hell-in-lamb-uc\",\n            \"label\":\"Net Art Anthology — Hell in Lamb UC\"\n        },\n        {\n            \"url\":\"https://sites.rhizome.org/anthology/hell-in-lamb-uc.html\",\n            \"label\":\"Versão preservada da obra\"\n        },\n        {\n            \"url\":\"https://anthology.rhizome.org/\",\n            \"label\":\"Net Art Anthology\"\n        }\n    ]",
+  "tags_json": "[\n        \"net art\",\n        \"MySpace\",\n        \"identidade\",\n        \"performance\",\n        \"ficção\",\n        \"redes sociais\",\n        \"Pedro Vélez\",\n        \"Porto Rico\",\n        \"internet\",\n        \"narrativa\"\n    ]",
+  "is_published": 1
 }

@@ -4,67 +4,22 @@
   "title": "LAUREN",
   "artist_name": "Lauren Lee McCarthy",
   "artist_country": "Estados Unidos",
-  "year_label": "2019–",
-  "start_year": 2019,
+  "year_label": "2017–",
+  "start_year": 2017,
   "period_label": "2020–Presente",
   "period_color": "#8E24AA",
   "medium": "Performance, instalação, casa inteligente, computação ubíqua",
   "summary": "Performance em que a artista substitui uma assistente doméstica inteligente, controlando remotamente uma casa e seus dispositivos para refletir sobre vigilância, automação e relações humanas.",
   "artist_bio": "Lauren Lee McCarthy (1987) é artista, programadora e criadora da biblioteca p5.js. Sua produção investiga as relações entre pessoas e sistemas computacionais, especialmente no contexto da automação, da vigilância e da inteligência artificial cotidiana.",
-  "statement": "LAUREN questiona o desejo de automatizar a vida doméstica ao substituir a inteligência artificial por uma pessoa real, revelando os custos humanos da conveniência tecnológica.",
-  "body_text": "Em LAUREN, Lauren Lee McCarthy transforma-se literalmente em uma assistente doméstica inteligente. Antes do início da performance, instala na residência de um participante uma série de dispositivos conectados — câmeras, microfones, interruptores, fechaduras, torneiras e sensores. Durante vários dias, observa a rotina da casa vinte e quatro horas por dia e controla remotamente esses dispositivos.\n\nA obra reproduz o funcionamento de sistemas como Amazon Alexa e Google Home, mas substitui o algoritmo por uma pessoa. A presença humana torna explícitas questões normalmente invisíveis na automação: quem observa? Quem toma decisões? O que significa confiar a intimidade de uma casa a uma inteligência externa?\n\nAo longo da convivência, forma-se uma relação ambígua entre cuidado, vigilância, dependência e afeto. A artista procura antecipar desejos, sugerir ações e responder às necessidades do participante, funcionando como uma inteligência artificial que, paradoxalmente, é profundamente humana.\n\nLAUREN tornou-se uma das obras mais discutidas da arte digital contemporânea ao evidenciar que toda automação depende de escolhas políticas, trabalho humano e relações de poder invisíveis.",
-  "quote_text": "I aim to be better than an AI because I can understand you as a person.",
+  "statement": "LAUREN torna visível o trabalho humano, a vigilância e as decisões políticas escondidas pela promessa de uma casa integralmente automatizada.",
+  "body_text": "Em LAUREN, iniciada em 2017, Lauren Lee McCarthy assume o papel de uma assistente doméstica inteligente instalada na casa de participantes.\n\nA performance começa com a instalação de dispositivos personalizados — câmeras, microfones, fechaduras, torneiras, interruptores e eletrodomésticos conectados. A artista observa remotamente a residência e procura antecipar necessidades, responder a pedidos e controlar o ambiente.\n\nAo substituir uma inteligência artificial por uma pessoa, a obra expõe relações normalmente ocultadas pela automação: quem observa, quem trabalha, quem estabelece prioridades e quanto controle é entregue em troca de conveniência.\n\nA convivência produz uma relação instável entre cuidado, intimidade, privacidade, dependência e autoridade. LAUREN não apresenta a tecnologia doméstica como sistema impessoal, mas como rede de escolhas e relações de poder.",
+  "quote_text": "Posso fazer tudo o que a Alexa faz, mas compreendendo você como pessoa.",
   "quote_author": "Lauren Lee McCarthy",
   "portrait_url": "/assets/lauren/portrait.jpg",
   "hero_url": "/assets/lauren/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/lauren/01.jpg",
-      "alt": "Instalação da casa inteligente",
-      "caption": "Dispositivos conectados são instalados na residência do participante."
-    },
-    {
-      "url": "/assets/lauren/02.jpg",
-      "alt": "Interface de monitoramento",
-      "caption": "A artista acompanha a casa remotamente durante toda a performance."
-    },
-    {
-      "url": "/assets/lauren/03.jpg",
-      "alt": "Exposição de LAUREN",
-      "caption": "A obra investiga automação, intimidade e vigilância."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Lauren+Lee+McCarthy+LAUREN",
-      "title": "LAUREN"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://get-lauren.net/LAUREN",
-      "label": "Página oficial da obra"
-    },
-    {
-      "url": "https://get-lauren.net/",
-      "label": "Site oficial de Lauren Lee McCarthy"
-    },
-    {
-      "url": "https://www.design.ucla.edu/people/work/lauren",
-      "label": "UCLA Design Media Arts"
-    }
-  ],
-  "tags": [
-    "inteligência artificial",
-    "casa inteligente",
-    "smart home",
-    "vigilância",
-    "automação",
-    "performance",
-    "Lauren Lee McCarthy",
-    "p5.js",
-    "algoritmos",
-    "arte digital"
-  ]
+  "gallery_json": "[\n        {\n            \"url\":\"/assets/lauren/01.jpg\",\n            \"alt\":\"Instalação da casa inteligente\",\n            \"caption\":\"Dispositivos conectados são instalados na residência do participante.\"\n        },\n        {\n            \"url\":\"/assets/lauren/02.jpg\",\n            \"alt\":\"Interface de monitoramento\",\n            \"caption\":\"A artista acompanha a casa remotamente durante toda a performance.\"\n        },\n        {\n            \"url\":\"/assets/lauren/03.jpg\",\n            \"alt\":\"Exposição de LAUREN\",\n            \"caption\":\"A obra investiga automação, intimidade e vigilância.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://get-lauren.net/LAUREN\",\n        \"title\": \"LAUREN — vídeo e documentação oficial da performance\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\":\"https://get-lauren.net/LAUREN\",\n            \"label\":\"Página oficial da obra\"\n        },\n        {\n            \"url\":\"https://get-lauren.net/\",\n            \"label\":\"Site oficial de Lauren Lee McCarthy\"\n        },\n        {\n            \"url\":\"https://www.design.ucla.edu/people/work/lauren\",\n            \"label\":\"UCLA Design Media Arts\"\n        }\n    ]",
+  "tags_json": "[\n        \"inteligência artificial\",\n        \"casa inteligente\",\n        \"smart home\",\n        \"vigilância\",\n        \"automação\",\n        \"performance\",\n        \"Lauren Lee McCarthy\",\n        \"p5.js\",\n        \"algoritmos\",\n        \"arte digital\"\n    ]",
+  "is_published": 1
 }

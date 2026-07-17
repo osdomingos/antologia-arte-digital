@@ -13,62 +13,12 @@
   "artist_bio": "Eduardo Kac (1962) é um artista brasileiro pioneiro da poesia digital, holografia, telepresença, arte em rede e bioarte. Desde os anos 1980 investiga como tecnologias de comunicação transformam linguagem, presença e relações entre organismos e máquinas.",
   "statement": "Ornitorrinco redefine o conceito de presença. O visitante deixa de observar uma obra à distância para ocupar, através de um robô, um corpo situado em outro lugar do planeta.",
   "body_text": "Iniciado em 1989 em colaboração com o engenheiro Ed Bennett, Ornitorrinco é considerado o primeiro sistema artístico de telepresença totalmente móvel e sem fios. O robô podia ser controlado remotamente através da rede telefônica e, posteriormente, pela Internet.\n\nO participante comandava os movimentos do robô utilizando o teclado de um telefone convencional. Cada tecla correspondia a uma direção de deslocamento, permitindo navegar pelo ambiente, contornar obstáculos e interagir fisicamente com objetos presentes no espaço remoto.\n\nAo longo de sete anos, o projeto assumiu diferentes configurações apresentadas em museus, universidades e festivais internacionais. Entre elas destaca-se Ornitorrinco in Eden (1994), considerada a primeira obra de telepresença realizada através da World Wide Web. Nessa versão, participantes distribuídos entre Seattle, Lexington, Chicago e Rio de Janeiro compartilhavam simultaneamente o controle do robô, criando uma experiência coletiva de presença distribuída.\n\nDiferentemente da videoconferência tradicional, Ornitorrinco não se limitava à transmissão de imagens. O participante ocupava efetivamente um corpo robótico capaz de agir sobre o espaço físico, estabelecendo uma nova relação entre percepção, ação e distância.\n\nA série tornou-se um marco internacional da arte digital ao unir robótica, telecomunicações, interatividade e internet décadas antes da popularização da teleoperação e da robótica conectada. Muitas discussões contemporâneas sobre telepresença, robôs remotos e ambientes híbridos encontram em Ornitorrinco um de seus antecedentes mais importantes.",
-  "quote_text": "Telepresence privileges real time over real space.",
+  "quote_text": "A telepresença privilegia o tempo real em relação ao espaço real.",
   "quote_author": "Eduardo Kac",
   "portrait_url": "/assets/ornitorrinco/portrait.jpg",
   "hero_url": "/assets/ornitorrinco/hero.gif",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/ornitorrinco/01.jpg",
-      "alt": "Primeira versão do telerrobô Ornitorrinco",
-      "caption": "O robô desenvolvido por Eduardo Kac e Ed Bennett em 1989."
-    },
-    {
-      "url": "/assets/ornitorrinco/02.jpg",
-      "alt": "Ornitorrinco in Eden",
-      "caption": "Versão apresentada pela Internet em 1994."
-    },
-    {
-      "url": "/assets/ornitorrinco/03.jpg",
-      "alt": "Participantes controlando o robô remotamente",
-      "caption": "A experiência de telepresença distribuída."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Eduardo+Kac+Ornitorrinco",
-      "title": "Pesquisar vídeos sobre Ornitorrinco"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://www.ekac.org/interactive.html",
-      "label": "Eduardo Kac — The Ornitorrinco Project"
-    },
-    {
-      "url": "https://www.ekac.org/ornitorrinco-read-more.html",
-      "label": "Cronologia completa de Ornitorrinco"
-    },
-    {
-      "url": "https://www.ekac.org/ornitelep.html",
-      "label": "Arte da Telepresença"
-    },
-    {
-      "url": "https://www.neme.org/texts/robotic-art-chronology",
-      "label": "Robotic Art Chronology"
-    }
-  ],
-  "tags": [
-    "telepresença",
-    "telerrobótica",
-    "internet",
-    "robótica",
-    "arte em rede",
-    "Brasil",
-    "Eduardo Kac",
-    "telecomunicações",
-    "interatividade",
-    "arte digital"
-  ]
+  "gallery_json": "[\n        {\n            \"url\":\"/assets/ornitorrinco/01.jpg\",\n            \"alt\":\"Primeira versão do telerrobô Ornitorrinco\",\n            \"caption\":\"O robô desenvolvido por Eduardo Kac e Ed Bennett em 1989.\"\n        },\n        {\n            \"url\":\"/assets/ornitorrinco/02.jpg\",\n            \"alt\":\"Ornitorrinco in Eden\",\n            \"caption\":\"Versão apresentada pela Internet em 1994.\"\n        },\n        {\n            \"url\":\"/assets/ornitorrinco/03.jpg\",\n            \"alt\":\"Participantes controlando o robô remotamente\",\n            \"caption\":\"A experiência de telepresença distribuída.\"\n        }\n    ]",
+  "references_json": "[\n        {\n            \"url\":\"https://www.ekac.org/interactive.html\",\n            \"label\":\"Eduardo Kac — The Ornitorrinco Project\"\n        },\n        {\n            \"url\":\"https://www.ekac.org/ornitorrinco-read-more.html\",\n            \"label\":\"Cronologia completa de Ornitorrinco\"\n        },\n        {\n            \"url\":\"https://www.ekac.org/ornitelep.html\",\n            \"label\":\"Arte da Telepresença\"\n        },\n        {\n            \"url\":\"https://www.neme.org/texts/robotic-art-chronology\",\n            \"label\":\"Robotic Art Chronology\"\n        }\n    ]",
+  "tags_json": "[\n        \"telepresença\",\n        \"telerrobótica\",\n        \"internet\",\n        \"robótica\",\n        \"arte em rede\",\n        \"Brasil\",\n        \"Eduardo Kac\",\n        \"telecomunicações\",\n        \"interatividade\",\n        \"arte digital\"\n    ]",
+  "is_published": 1
 }

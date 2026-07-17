@@ -13,62 +13,13 @@
   "artist_bio": "Eva & Franco Mattes (nascidos em 1976) são uma dupla italiana de artistas que atua desde os anos 1990. Inicialmente utilizaram o pseudônimo 0100101110101101.org e produziram algumas das obras mais influentes da Net Art. Sua pesquisa aborda vigilância, autoria, apropriação, redes, cultura digital e comportamento online.",
   "statement": "Life Sharing leva ao extremo a lógica da internet como espaço de compartilhamento. Em vez de expor apenas obras, os artistas decidiram tornar pública a própria infraestrutura de suas vidas digitais.",
   "body_text": "Realizado entre 2001 e 2003, Life Sharing consistiu na transformação do computador doméstico de Eva & Franco Mattes em um servidor web completamente acessível ao público. Qualquer visitante podia navegar pelas pastas do sistema, ler e-mails, baixar fotografias, consultar documentos pessoais, examinar códigos-fonte, arquivos financeiros, projetos em andamento e praticamente todo o conteúdo armazenado na máquina.\n\nO projeto foi inicialmente encomendado pelo Walker Art Center e surgiu em um momento em que redes peer-to-peer como Napster transformavam radicalmente a cultura do compartilhamento. Os artistas propuseram uma inversão radical da lógica da privacidade: em vez de proteger seus dados, decidiram disponibilizá-los integralmente.\n\nO título constitui um jogo de palavras com \"file sharing\". Para os artistas, compartilhar arquivos significava compartilhar a própria vida. A obra antecipou discussões que se tornariam centrais nas décadas seguintes: vigilância, exposição voluntária, economia dos dados, redes sociais e erosão da fronteira entre esfera pública e privada.\n\nApós permanecer online por mais de três anos, Life Sharing foi encerrada em 2003. Em 2018, a Rhizome restaurou integralmente a obra para a Net Art Anthology, reconhecendo-a como um dos trabalhos fundamentais da história da internet artística.",
-  "quote_text": "File Sharing = Life Sharing.",
+  "quote_text": "Compartilhar arquivos é compartilhar a vida.",
   "quote_author": "Eva & Franco Mattes",
   "portrait_url": "/assets/life-sharing/portrait.jpg",
   "hero_url": "/assets/life-sharing/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/life-sharing/01.jpg",
-      "alt": "Página inicial de Life Sharing",
-      "caption": "Interface original do servidor público."
-    },
-    {
-      "url": "/assets/life-sharing/02.jpg",
-      "alt": "Estrutura de diretórios",
-      "caption": "Visitantes navegavam livremente pelas pastas do computador."
-    },
-    {
-      "url": "/assets/life-sharing/03.png",
-      "alt": "Documentação da obra",
-      "caption": "Registro do projeto restaurado pela Rhizome."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Eva+Franco+Mattes+Life+Sharing",
-      "title": "Pesquisar vídeos sobre Life Sharing"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://anthology.rhizome.org/life-sharing",
-      "label": "Net Art Anthology — Life Sharing"
-    },
-    {
-      "url": "https://lifesharing.rhizome.org/",
-      "label": "Versão restaurada da obra"
-    },
-    {
-      "url": "https://0100101110101101.org/life-sharing-is-back/",
-      "label": "Life Sharing is Back — Eva & Franco Mattes"
-    },
-    {
-      "url": "https://artbase.rhizome.org/wiki/Q3961",
-      "label": "Rhizome ArtBase"
-    }
-  ],
-  "tags": [
-    "net art",
-    "privacidade",
-    "vigilância",
-    "file sharing",
-    "performance",
-    "internet",
-    "dados",
-    "Eva & Franco Mattes",
-    "servidor",
-    "web"
-  ]
+  "gallery_json": "[\n        {\n            \"url\":\"/assets/life-sharing/01.jpg\",\n            \"alt\":\"Página inicial de Life Sharing\",\n            \"caption\":\"Interface original do servidor público.\"\n        },\n        {\n            \"url\":\"/assets/life-sharing/02.jpg\",\n            \"alt\":\"Estrutura de diretórios\",\n            \"caption\":\"Visitantes navegavam livremente pelas pastas do computador.\"\n        },\n        {\n            \"url\":\"/assets/life-sharing/03.png\",\n            \"alt\":\"Documentação da obra\",\n            \"caption\":\"Registro do projeto restaurado pela Rhizome.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://www.youtube.com/watch?v=ckFUvZmgheg\",\n        \"title\": \"Eva & Franco Mattes revisitam Life Sharing e outras obras de internet\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\":\"https://anthology.rhizome.org/life-sharing\",\n            \"label\":\"Net Art Anthology — Life Sharing\"\n        },\n        {\n            \"url\":\"https://lifesharing.rhizome.org/\",\n            \"label\":\"Versão restaurada da obra\"\n        },\n        {\n            \"url\":\"https://0100101110101101.org/life-sharing-is-back/\",\n            \"label\":\"Life Sharing is Back — Eva & Franco Mattes\"\n        },\n        {\n            \"url\":\"https://artbase.rhizome.org/wiki/Q3961\",\n            \"label\":\"Rhizome ArtBase\"\n        }\n    ]",
+  "tags_json": "[\n        \"net art\",\n        \"privacidade\",\n        \"vigilância\",\n        \"file sharing\",\n        \"performance\",\n        \"internet\",\n        \"dados\",\n        \"Eva & Franco Mattes\",\n        \"servidor\",\n        \"web\"\n    ]",
+  "is_published": 1
 }

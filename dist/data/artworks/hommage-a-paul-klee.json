@@ -17,46 +17,9 @@
   "quote_author": "Texto curatorial",
   "portrait_url": "/assets/hommage-a-paul-klee/frieder-nake.jpg",
   "hero_url": "/assets/hommage-a-paul-klee/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/hommage-a-paul-klee/01.jpg",
-      "alt": "Hommage à Paul Klee, 13/9/65 Nr. 2, de Frieder Nake",
-      "caption": "Frieder Nake, Hommage à Paul Klee, 13/9/65 Nr. 2, 1965."
-    },
-    {
-      "url": "/assets/hommage-a-paul-klee/02.jpg",
-      "alt": "Detalhe das linhas e formas circulares da obra",
-      "caption": "Detalhe da estrutura programada de linhas, grades e círculos."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Frieder+Nake+Hommage+a+Paul+Klee",
-      "title": "Vídeos e entrevistas sobre Frieder Nake"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://zkm.de/en/artworks/hommage-a-paul-klee-nr-2",
-      "label": "ZKM — Hommage à Paul Klee Nr. 2"
-    },
-    {
-      "url": "https://vamaf.org/our-work/acquisitions/hommage-a-paul-klee-13-9-65-nr-2-print-by-frieder-nake-1965/",
-      "label": "V&A Americas Foundation — Hommage à Paul Klee"
-    },
-    {
-      "url": "https://gazelliarthouse.com/artworks/8175-frieder-nake-hommage-a-paul-klee-13-9-65-nr.2-1965/",
-      "label": "Gazelli Art House — Hommage à Paul Klee"
-    }
-  ],
-  "tags": [
-    "arte computacional",
-    "algoritmo",
-    "plotter",
-    "arte generativa",
-    "acaso",
-    "programação",
-    "abstração geométrica"
-  ]
+  "gallery_json": "[\n        {\n            \"url\": \"/assets/hommage-a-paul-klee/01.jpg\",\n            \"alt\": \"Hommage à Paul Klee, 13/9/65 Nr. 2, de Frieder Nake\",\n            \"caption\": \"Frieder Nake, Hommage à Paul Klee, 13/9/65 Nr. 2, 1965.\"\n        },\n        {\n            \"url\": \"/assets/hommage-a-paul-klee/02.jpg\",\n            \"alt\": \"Detalhe das linhas e formas circulares da obra\",\n            \"caption\": \"Detalhe da estrutura programada de linhas, grades e círculos.\"\n        }\n    ]",
+  "videos_json": "[]",
+  "references_json": "[\n        {\n            \"url\": \"https://zkm.de/en/artworks/hommage-a-paul-klee-nr-2\",\n            \"label\": \"ZKM — Hommage à Paul Klee Nr. 2\"\n        },\n        {\n            \"url\": \"https://vamaf.org/our-work/acquisitions/hommage-a-paul-klee-13-9-65-nr-2-print-by-frieder-nake-1965/\",\n            \"label\": \"V&A Americas Foundation — Hommage à Paul Klee\"\n        },\n        {\n            \"url\": \"https://gazelliarthouse.com/artworks/8175-frieder-nake-hommage-a-paul-klee-13-9-65-nr.2-1965/\",\n            \"label\": \"Gazelli Art House — Hommage à Paul Klee\"\n        }\n    ]",
+  "tags_json": "[\n        \"arte computacional\",\n        \"algoritmo\",\n        \"plotter\",\n        \"arte generativa\",\n        \"acaso\",\n        \"programação\",\n        \"abstração geométrica\"\n    ]",
+  "is_published": 1
 }

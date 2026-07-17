@@ -14,55 +14,12 @@
   "statement": "M3x3 demonstra que algoritmos podem organizar não apenas imagens, mas também o corpo humano, transformando o computador em um instrumento coreográfico.",
   "body_text": "Realizada em 1973, M3x3 é considerada a primeira videodança produzida no Brasil e uma das primeiras do mundo concebidas a partir de procedimentos computacionais.\n\nA obra parte da ideia de que movimentos podem ser descritos matematicamente. Um programa calcula combinações possíveis de posições e deslocamentos, que posteriormente são executados por bailarinos diante da câmera.\n\nAo contrário do cinema tradicional, em que a câmera registra uma coreografia previamente criada, em M3x3 a própria estrutura coreográfica nasce de um sistema algorítmico. O computador deixa de ser apenas uma ferramenta de cálculo e passa a participar da construção estética da obra.\n\nA pesquisa amplia o alcance da arte computacional iniciado por Waldemar Cordeiro poucos anos antes. Em vez de manipular imagens digitais, Analívia transforma o corpo em um sistema programável, aproximando dança, matemática, computação e vídeo.\n\nHoje, M3x3 é reconhecida internacionalmente como uma obra pioneira da videodança, da arte computacional e das relações entre performance e algoritmos.",
   "quote_text": "O computador pode organizar movimentos da mesma maneira que organiza formas geométricas.",
-  "quote_author": "Analívia Cordeiro",
+  "quote_author": "Texto curatorial",
   "portrait_url": "/assets/m3x3/analivia-cordeiro.jpg",
   "hero_url": "/assets/m3x3/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/m3x3/01.jpg",
-      "alt": "Cena de M3x3",
-      "caption": "Analívia Cordeiro, M3x3, 1973."
-    },
-    {
-      "url": "/assets/m3x3/02.jpg",
-      "alt": "Sequência coreográfica",
-      "caption": "A composição dos movimentos segue uma estrutura algorítmica."
-    },
-    {
-      "url": "/assets/m3x3/03.png",
-      "alt": "Registro da videodança",
-      "caption": "Computador, dança e vídeo articulados em um mesmo sistema."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=ana+livia+cordeiro+m3x3",
-      "title": "Pesquisar vídeos sobre M3x3 no YouTube"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://enciclopedia.itaucultural.org.br/pessoa3914/analivia-cordeiro",
-      "label": "Enciclopédia Itaú Cultural — Analívia Cordeiro"
-    },
-    {
-      "url": "https://www.videobrasil.org.br/",
-      "label": "Associação Cultural Videobrasil"
-    },
-    {
-      "url": "https://www.scielo.br/j/ars/",
-      "label": "Revista Ars (USP)"
-    }
-  ],
-  "tags": [
-    "videodança",
-    "algoritmos",
-    "coreografia",
-    "Brasil",
-    "performance",
-    "arte computacional",
-    "corpo",
-    "vídeo"
-  ]
+  "gallery_json": "[\n        {\n            \"url\": \"/assets/m3x3/01.jpg\",\n            \"alt\": \"Cena de M3x3\",\n            \"caption\": \"Analívia Cordeiro, M3x3, 1973.\"\n        },\n        {\n            \"url\": \"/assets/m3x3/02.jpg\",\n            \"alt\": \"Sequência coreográfica\",\n            \"caption\": \"A composição dos movimentos segue uma estrutura algorítmica.\"\n        },\n        {\n            \"url\": \"/assets/m3x3/03.png\",\n            \"alt\": \"Registro da videodança\",\n            \"caption\": \"Computador, dança e vídeo articulados em um mesmo sistema.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://www.analivia.com.br/videodance-portugues/\",\n        \"title\": \"M3X3 e a videodança de Analívia Cordeiro\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\": \"https://enciclopedia.itaucultural.org.br/pessoa3914/analivia-cordeiro\",\n            \"label\": \"Enciclopédia Itaú Cultural — Analívia Cordeiro\"\n        },\n        {\n            \"url\": \"https://www.videobrasil.org.br/\",\n            \"label\": \"Associação Cultural Videobrasil\"\n        },\n        {\n            \"url\": \"https://www.scielo.br/j/ars/\",\n            \"label\": \"Revista Ars (USP)\"\n        }\n    ]",
+  "tags_json": "[\n        \"videodança\",\n        \"algoritmos\",\n        \"coreografia\",\n        \"Brasil\",\n        \"performance\",\n        \"arte computacional\",\n        \"corpo\",\n        \"vídeo\"\n    ]",
+  "is_published": 1
 }

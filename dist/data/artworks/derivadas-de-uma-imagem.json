@@ -17,52 +17,9 @@
   "quote_author": "Texto curatorial",
   "portrait_url": "/assets/derivadas-de-uma-imagem/waldemar-cordeiro.jpg",
   "hero_url": "/assets/derivadas-de-uma-imagem/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/derivadas-de-uma-imagem/01.jpg",
-      "alt": "Derivadas de uma imagem, 1969",
-      "caption": "Waldemar Cordeiro e Giorgio Moscati, Derivadas de uma imagem, 1969."
-    },
-    {
-      "url": "/assets/derivadas-de-uma-imagem/02.jpg",
-      "alt": "Detalhe da obra",
-      "caption": "A fotografia é convertida em dados e processada por algoritmos."
-    },
-    {
-      "url": "/assets/derivadas-de-uma-imagem/03.jpg",
-      "alt": "IBM 360/44 utilizado no projeto",
-      "caption": "Computador IBM 360/44 utilizado nas pesquisas de Cordeiro e Moscati."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Waldemar+Cordeiro+Derivadas+de+uma+imagem",
-      "title": "Vídeos sobre Waldemar Cordeiro e arte computacional"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://enciclopedia.itaucultural.org.br/pessoa9650/waldemar-cordeiro",
-      "label": "Enciclopédia Itaú Cultural — Waldemar Cordeiro"
-    },
-    {
-      "url": "https://www.scielo.br/j/ars/a/RhVxWk7WVk7Kt7ZLk6cQxNm/",
-      "label": "Ars (USP) — Waldemar Cordeiro e a arte computacional"
-    },
-    {
-      "url": "https://dam.org/museum/artists_ui/artists/waldemar-cordeiro/",
-      "label": "Digital Art Museum — Waldemar Cordeiro"
-    }
-  ],
-  "tags": [
-    "arte computacional",
-    "processamento de imagem",
-    "América Latina",
-    "Brasil",
-    "IBM 360",
-    "algoritmos",
-    "fotografia",
-    "história da arte digital"
-  ]
+  "gallery_json": "[\n        {\n            \"url\": \"/assets/derivadas-de-uma-imagem/01.jpg\",\n            \"alt\": \"Derivadas de uma imagem, 1969\",\n            \"caption\": \"Waldemar Cordeiro e Giorgio Moscati, Derivadas de uma imagem, 1969.\"\n        },\n        {\n            \"url\": \"/assets/derivadas-de-uma-imagem/02.jpg\",\n            \"alt\": \"Detalhe da obra\",\n            \"caption\": \"A fotografia é convertida em dados e processada por algoritmos.\"\n        },\n        {\n            \"url\": \"/assets/derivadas-de-uma-imagem/03.jpg\",\n            \"alt\": \"IBM 360/44 utilizado no projeto\",\n            \"caption\": \"Computador IBM 360/44 utilizado nas pesquisas de Cordeiro e Moscati.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://www.youtube.com/watch?v=QRsCgbIr6bc\",\n        \"title\": \"Waldemar Cordeiro: Bits do Planeta\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\": \"https://enciclopedia.itaucultural.org.br/pessoa9650/waldemar-cordeiro\",\n            \"label\": \"Enciclopédia Itaú Cultural — Waldemar Cordeiro\"\n        },\n        {\n            \"url\": \"https://www.scielo.br/j/ars/a/RhVxWk7WVk7Kt7ZLk6cQxNm/\",\n            \"label\": \"Ars (USP) — Waldemar Cordeiro e a arte computacional\"\n        },\n        {\n            \"url\": \"https://dam.org/museum/artists_ui/artists/waldemar-cordeiro/\",\n            \"label\": \"Digital Art Museum — Waldemar Cordeiro\"\n        }\n    ]",
+  "tags_json": "[\n        \"arte computacional\",\n        \"processamento de imagem\",\n        \"América Latina\",\n        \"Brasil\",\n        \"IBM 360\",\n        \"algoritmos\",\n        \"fotografia\",\n        \"história da arte digital\"\n    ]",
+  "is_published": 1
 }

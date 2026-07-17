@@ -8,63 +8,18 @@
   "start_year": 2015,
   "period_label": "2010–2019",
   "period_color": "#009688",
-  "medium": "Série de fotografias digitais, poesia, impressão inkjet",
-  "summary": "Série de autorretratos digitais e textos que utiliza estética pós-internet para discutir identidade trans, raça, afrofuturismo e autorrepresentação nas redes.",
+  "medium": "Série composta por dois autorretratos digitais e dois trabalhos textuais impressos por jato de tinta",
+  "summary": "Série de autorretratos e poemas apresentada na New Museum Triennial de 2015, em que Juliana Huxtable constrói personagens que articulam identidade trans, negritude, mitologia e cultura digital.",
   "artist_bio": "Juliana Huxtable (1987) é artista, escritora, DJ e poeta norte-americana. Sua prática reúne fotografia digital, performance, literatura e cultura da internet para investigar raça, identidade trans, construção do corpo e comunidades online. Em 2015 tornou-se uma das artistas de maior destaque da New Museum Triennial.",
   "statement": "Universal Crop Tops transforma o autorretrato digital em uma tecnologia de construção de identidade, questionando as fronteiras entre corpo físico, avatar e performance social.",
-  "body_text": "Produzida em 2015, Universal Crop Tops for All the Self-Canonized Saints of Becoming reúne uma série de grandes autorretratos digitais acompanhados de textos poéticos escritos pela própria artista. Em cada imagem, Huxtable aparece como uma figura híbrida, misturando elementos humanos, mitológicos, tecnológicos e extraterrestres.\n\nA série dialoga diretamente com a cultura das redes sociais, onde identidades são continuamente produzidas, editadas e compartilhadas. Em vez de apresentar o autorretrato como representação fiel do corpo, Huxtable utiliza edição digital, ficção especulativa e afrofuturismo para imaginar formas de existência que escapam às categorias convencionais de gênero, raça e sexualidade.\n\nOs poemas que acompanham as imagens ampliam esse universo ao tratar a internet como um espaço simultaneamente emancipador e violento, onde processos de autoconstrução convivem com vigilância, mercantilização da diferença e circulação permanente de imagens.\n\nUniversal Crop Tops tornou-se uma das obras emblemáticas da arte pós-internet ao demonstrar que plataformas digitais não apenas representam identidades, mas participam ativamente de sua criação.",
-  "quote_text": "Self-representation is both fantasy and survival.",
+  "body_text": "Universal Crop Tops for All the Self-Canonized Saints of Becoming foi apresentada na trienal Surround Audience, do New Museum, em 2015. A série reunia dois autorretratos digitais e dois trabalhos textuais impressos por jato de tinta.\n\nNos autorretratos, Huxtable encena figuras híbridas inspiradas por afrofuturismo, histórias extraterrestres, histórias em quadrinhos, hip-hop e imaginários religiosos. As imagens não documentam uma identidade estável: funcionam como autoimaginações e avatares para um repertório em transformação.\n\nA combinação de poesia e retrato rompe a separação entre imagem pública, experiência vivida e ficção. Huxtable utiliza procedimentos associados à edição digital e à circulação em redes sociais, mas desloca-os para impressões monumentais e para o espaço institucional.\n\nA série afirma a autorrepresentação como prática de invenção e disputa, ao mesmo tempo em que examina como diferenças podem ser transformadas em mercadoria pela cultura e pelas instituições.",
+  "quote_text": "Meus trabalhos são avatares para a lista sempre crescente de referências na minha cabeça.",
   "quote_author": "Juliana Huxtable",
   "portrait_url": "/assets/universal-crop-tops/portrait.jpg",
   "hero_url": "/assets/universal-crop-tops/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/universal-crop-tops/01.webp",
-      "alt": "Untitled (Psychosocial Stuntin’)",
-      "caption": "Autorretrato da série apresentado na New Museum Triennial."
-    },
-    {
-      "url": "/assets/universal-crop-tops/02.webp",
-      "alt": "Untitled (Destroying Flesh)",
-      "caption": "A série mistura afrofuturismo, cultura digital e ficção especulativa."
-    },
-    {
-      "url": "/assets/universal-crop-tops/03.jpg",
-      "alt": "Vista da instalação",
-      "caption": "Fotografia e poesia constroem identidades híbridas entre corpo e avatar."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Juliana+Huxtable+Universal+Crop+Tops",
-      "title": "Universal Crop Tops"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://www.jtt.art/artists/juliana-huxtable",
-      "label": "JTT Gallery"
-    },
-    {
-      "url": "https://www.studiomuseum.org/artworks/untitled-psychosocial-stuntin",
-      "label": "Studio Museum in Harlem"
-    },
-    {
-      "url": "https://newmuseum.org/exhibitions/view/surround-audience",
-      "label": "New Museum Triennial 2015"
-    }
-  ],
-  "tags": [
-    "pós-internet",
-    "identidade digital",
-    "autorretrato",
-    "afrofuturismo",
-    "transfuturismo",
-    "queer",
-    "fotografia digital",
-    "redes sociais",
-    "Juliana Huxtable",
-    "arte digital"
-  ]
+  "gallery_json": "[\n    {\n        \"url\":\"/assets/universal-crop-tops/01.webp\",\n        \"alt\":\"Untitled (Psychosocial Stuntin’)\",\n        \"caption\":\"Autorretrato da série apresentado na New Museum Triennial.\"\n    },\n    {\n        \"url\":\"/assets/universal-crop-tops/02.webp\",\n        \"alt\":\"Untitled (Destroying Flesh)\",\n        \"caption\":\"A série mistura afrofuturismo, cultura digital e ficção especulativa.\"\n    },\n    {\n        \"url\":\"/assets/universal-crop-tops/03.jpg\",\n        \"alt\":\"Vista da instalação\",\n        \"caption\":\"Fotografia e poesia constroem identidades híbridas entre corpo e avatar.\"\n    }\n]",
+  "videos_json": "[\n    {\n        \"url\": \"https://www.vogue.com/article/juliana-huxtable-new-museum-triennial\",\n        \"title\": \"Juliana Huxtable comenta os autorretratos da série\"\n    }\n]",
+  "references_json": "[\n    {\n        \"url\":\"https://www.jtt.art/artists/juliana-huxtable\",\n        \"label\":\"JTT Gallery\"\n    },\n    {\n        \"url\":\"https://www.studiomuseum.org/artworks/untitled-psychosocial-stuntin\",\n        \"label\":\"Studio Museum in Harlem\"\n    },\n    {\n        \"url\":\"https://newmuseum.org/exhibitions/view/surround-audience\",\n        \"label\":\"New Museum Triennial 2015\"\n    }\n]",
+  "tags_json": "[\n    \"pós-internet\",\n    \"identidade digital\",\n    \"autorretrato\",\n    \"afrofuturismo\",\n    \"transfuturismo\",\n    \"queer\",\n    \"fotografia digital\",\n    \"redes sociais\",\n    \"Juliana Huxtable\",\n    \"arte digital\"\n]",
+  "is_published": 1
 }

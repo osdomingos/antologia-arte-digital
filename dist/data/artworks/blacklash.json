@@ -13,62 +13,12 @@
   "artist_bio": "Mongrel foi um coletivo britânico formado por Graham Harwood, Richard Pierre-Davis, Matsuko Yokokoji e Mervin Jarman. Atuando entre arte, programação e ativismo, o grupo investigou identidade racial, vigilância, colonialismo, classificação e cultura digital por meio de software, websites, jogos e instalações.",
   "statement": "BlackLash transforma um videogame em instrumento de crítica social. Em vez de utilizar a estética dos jogos apenas como linguagem visual, o próprio ato de jogar torna-se uma experiência política.",
   "body_text": "Criado em 1998, BlackLash é um dos primeiros exemplos importantes de game art dentro da história da Net Art. A obra apropria a mecânica de Tempest (1981), clássico jogo vetorial da Atari, substituindo sua abstração geométrica por um universo marcado por racismo estrutural e violência urbana.\n\nNo início da partida, o jogador escolhe entre quatro personagens estereotipados da juventude negra britânica: Professional, Crime Lord, Lover ou Dry Cleaner. Em seguida, enfrenta ondas sucessivas de policiais, membros da Ku Klux Klan, juízes, agulhas hipodérmicas, símbolos neonazistas e outros elementos associados à opressão racial.\n\nMongrel utiliza deliberadamente caricaturas ofensivas para revelar como a sociedade produz identidades racializadas. O objetivo não é reproduzir esses estereótipos, mas desmontá-los através da ironia e da participação ativa do jogador.\n\nAo converter um jogo de arcade em comentário político, BlackLash inaugura uma vertente crítica da game art que influenciaria artistas como Gonzalo Frasca, Molleindustria e inúmeros projetos posteriores de jogos ativistas.\n\nA obra também demonstra que a Net Art não se restringia ao navegador ou ao hipertexto. Jogos digitais, software e interfaces interativas tornaram-se igualmente espaços de experimentação artística e política.",
-  "quote_text": "We are in the middle of a war of classification.",
+  "quote_text": "Estamos no meio de uma guerra de classificação.",
   "quote_author": "Mongrel",
   "portrait_url": "/assets/blacklash/portrait.jpg",
   "hero_url": "/assets/blacklash/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/blacklash/01.jpg",
-      "alt": "Tela inicial de BlackLash",
-      "caption": "Menu principal da obra."
-    },
-    {
-      "url": "/assets/blacklash/02.jpg",
-      "alt": "Gameplay de BlackLash",
-      "caption": "Combate inspirado em Tempest."
-    },
-    {
-      "url": "/assets/blacklash/03.jpg",
-      "alt": "Inimigos da obra",
-      "caption": "Policiais, membros da KKK e outros símbolos da violência racial."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Mongrel+BlackLash",
-      "title": "Pesquisar vídeos sobre BlackLash"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://anthology.rhizome.org/blacklash",
-      "label": "Net Art Anthology — BlackLash"
-    },
-    {
-      "url": "https://sites.rhizome.org/anthology/blacklash.html",
-      "label": "Versão preservada da obra"
-    },
-    {
-      "url": "https://www.mongrel.org.uk/",
-      "label": "Arquivo do coletivo Mongrel"
-    },
-    {
-      "url": "https://nettime.org/Lists-Archives/nettime-l-9902/msg00077.html",
-      "label": "Entrevista com Mongrel sobre BlackLash"
-    }
-  ],
-  "tags": [
-    "net art",
-    "game art",
-    "videogame",
-    "racismo",
-    "ativismo",
-    "Mongrel",
-    "browser game",
-    "Tempest",
-    "crítica social",
-    "identidade"
-  ]
+  "gallery_json": "[\n        {\n            \"url\":\"/assets/blacklash/01.jpg\",\n            \"alt\":\"Tela inicial de BlackLash\",\n            \"caption\":\"Menu principal da obra.\"\n        },\n        {\n            \"url\":\"/assets/blacklash/02.jpg\",\n            \"alt\":\"Gameplay de BlackLash\",\n            \"caption\":\"Combate inspirado em Tempest.\"\n        },\n        {\n            \"url\":\"/assets/blacklash/03.jpg\",\n            \"alt\":\"Inimigos da obra\",\n            \"caption\":\"Policiais, membros da KKK e outros símbolos da violência racial.\"\n        }\n    ]",
+  "references_json": "[\n        {\n            \"url\":\"https://anthology.rhizome.org/blacklash\",\n            \"label\":\"Net Art Anthology — BlackLash\"\n        },\n        {\n            \"url\":\"https://sites.rhizome.org/anthology/blacklash.html\",\n            \"label\":\"Versão preservada da obra\"\n        },\n        {\n            \"url\":\"https://www.mongrel.org.uk/\",\n            \"label\":\"Arquivo do coletivo Mongrel\"\n        },\n        {\n            \"url\":\"https://nettime.org/Lists-Archives/nettime-l-9902/msg00077.html\",\n            \"label\":\"Entrevista com Mongrel sobre BlackLash\"\n        }\n    ]",
+  "tags_json": "[\n        \"net art\",\n        \"game art\",\n        \"videogame\",\n        \"racismo\",\n        \"ativismo\",\n        \"Mongrel\",\n        \"browser game\",\n        \"Tempest\",\n        \"crítica social\",\n        \"identidade\"\n    ]",
+  "is_published": 1
 }

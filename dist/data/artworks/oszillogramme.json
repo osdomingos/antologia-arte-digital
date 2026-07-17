@@ -17,46 +17,9 @@
   "quote_author": "Herbert W. Franke",
   "portrait_url": "/assets/oszillogramme/herbert-franke.jpg",
   "hero_url": "/assets/oszillogramme/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/oszillogramme/01.jpg",
-      "alt": "Imagem abstrata da série Oszillogramme",
-      "caption": "Herbert W. Franke, Oszillogramme, década de 1950."
-    },
-    {
-      "url": "/assets/oszillogramme/02.jpg",
-      "alt": "Forma eletrônica registrada fotograficamente",
-      "caption": "Registro fotográfico de sinal eletrônico produzido em osciloscópio."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Herbert+W+Franke+computer+art",
-      "title": "Herbert W. Franke — arte, ciência e computação"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://zkm.de/en/herbert-w-franke",
-      "label": "ZKM — Herbert W. Franke Archive"
-    },
-    {
-      "url": "https://art-meets-science.io/en/herbert-w-franke-overview-work/",
-      "label": "Art Meets Science — séries e obras de Herbert W. Franke"
-    },
-    {
-      "url": "https://dam.org/museum/artists_ui/artists/herbert-franke/",
-      "label": "Digital Art Museum — Herbert W. Franke"
-    }
-  ],
-  "tags": [
-    "arte eletrônica",
-    "osciloscópio",
-    "fotografia experimental",
-    "abstração",
-    "matemática",
-    "arte generativa",
-    "visualização científica"
-  ]
+  "gallery_json": "[\n        {\n            \"url\": \"/assets/oszillogramme/01.jpg\",\n            \"alt\": \"Imagem abstrata da série Oszillogramme\",\n            \"caption\": \"Herbert W. Franke, Oszillogramme, década de 1950.\"\n        },\n        {\n            \"url\": \"/assets/oszillogramme/02.jpg\",\n            \"alt\": \"Forma eletrônica registrada fotograficamente\",\n            \"caption\": \"Registro fotográfico de sinal eletrônico produzido em osciloscópio.\"\n        }\n    ]",
+  "videos_json": "[]",
+  "references_json": "[\n        {\n            \"url\": \"https://zkm.de/en/herbert-w-franke\",\n            \"label\": \"ZKM — Herbert W. Franke Archive\"\n        },\n        {\n            \"url\": \"https://art-meets-science.io/en/herbert-w-franke-overview-work/\",\n            \"label\": \"Art Meets Science — séries e obras de Herbert W. Franke\"\n        },\n        {\n            \"url\": \"https://dam.org/museum/artists_ui/artists/herbert-franke/\",\n            \"label\": \"Digital Art Museum — Herbert W. Franke\"\n        }\n    ]",
+  "tags_json": "[\n        \"arte eletrônica\",\n        \"osciloscópio\",\n        \"fotografia experimental\",\n        \"abstração\",\n        \"matemática\",\n        \"arte generativa\",\n        \"visualização científica\"\n    ]",
+  "is_published": 1
 }

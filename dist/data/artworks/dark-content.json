@@ -4,67 +4,22 @@
   "title": "Dark Content",
   "artist_name": "Eva & Franco Mattes",
   "artist_country": "Itália",
-  "year_label": "2015–",
+  "year_label": "2015",
   "start_year": 2015,
   "period_label": "2010–2019",
   "period_color": "#009688",
   "medium": "Videoinstalação, entrevistas, internet",
   "summary": "Série de vídeos baseada em entrevistas com moderadores de conteúdo da internet, revelando o trabalho invisível que sustenta plataformas como Facebook, YouTube e Instagram.",
   "artist_bio": "Eva & Franco Mattes são uma dupla italiana reconhecida internacionalmente por investigar internet, vigilância, autoria, cultura digital e plataformas online. Desde os anos 1990 desenvolvem obras que exploram os impactos sociais e políticos das tecnologias em rede.",
-  "statement": "Dark Content desloca a atenção das imagens que vemos para aquelas que nunca chegamos a ver. A obra revela o trabalho humano oculto por trás da aparente automatização das plataformas digitais.",
-  "body_text": "Iniciada em 2015, Dark Content reúne entrevistas com moderadores profissionais responsáveis por analisar milhares de imagens e vídeos publicados diariamente em plataformas digitais. Esses trabalhadores decidem quais conteúdos permanecem online e quais devem ser removidos segundo políticas internas de empresas como Facebook, Google e outras grandes plataformas.\n\nPor razões de segurança e confidencialidade, os entrevistados aparecem representados por avatares digitais, enquanto suas vozes são recriadas por síntese de fala. Essa escolha reforça a condição paradoxal desses profissionais: pessoas fundamentais para o funcionamento da internet, mas cuja identidade permanece invisível.\n\nAo longo da série surgem relatos sobre assassinatos, pornografia infantil, terrorismo, tortura, acidentes fatais e outras formas extremas de violência vistas diariamente durante o trabalho. A obra evidencia o impacto psicológico desse tipo de atividade e questiona a ideia de que a moderação de conteúdo seja realizada exclusivamente por algoritmos.\n\nDark Content tornou-se uma referência para discussões sobre trabalho digital, plataformas, inteligência artificial, censura, trauma e infraestrutura invisível da internet.",
-  "quote_text": "The internet is cleaned by human eyes.",
-  "quote_author": "Eva & Franco Mattes",
+  "statement": "Dark Content revela que a aparente automatização das plataformas depende de trabalhadores humanos expostos continuamente a imagens violentas e submetidos a regras corporativas pouco transparentes.",
+  "body_text": "Dark Content é uma série de seis videoinstalações iniciada em 2015 a partir de entrevistas com moderadores profissionais de conteúdo digital.\n\nEsses trabalhadores analisam publicações denunciadas ou filtradas por plataformas e decidem quais materiais devem permanecer acessíveis. Seus relatos mostram que a remoção de violência, exploração sexual, tortura e outros conteúdos extremos não é executada apenas por algoritmos.\n\nPara proteger a identidade dos entrevistados, a obra utiliza avatares digitais e vozes alteradas ou sintetizadas. A própria forma dos vídeos reforça a condição desses profissionais: pessoas essenciais à infraestrutura da rede, mas apresentadas ao público como se fossem processos automáticos.\n\nA série aborda trauma laboral, terceirização, censura privada, políticas de plataforma e o custo psicológico da manutenção cotidiana de ambientes digitais.",
+  "quote_text": "A limpeza da internet ainda depende de olhos humanos.",
+  "quote_author": "Texto curatorial",
   "portrait_url": "/assets/dark-content/portrait.jpg",
   "hero_url": "/assets/dark-content/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/dark-content/01.jpg",
-      "alt": "Entrevista da série",
-      "caption": "Moderadores aparecem representados por avatares digitais."
-    },
-    {
-      "url": "/assets/dark-content/02.jpg",
-      "alt": "Instalação",
-      "caption": "As entrevistas são apresentadas em monitores separados."
-    },
-    {
-      "url": "/assets/dark-content/03.jpg",
-      "alt": "Vista da exposição",
-      "caption": "A obra revela a infraestrutura humana das plataformas digitais."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Eva+Franco+Mattes+Dark+Content",
-      "title": "Pesquisar vídeos sobre Dark Content"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://0100101110101101.org/dark-content/",
-      "label": "Página oficial da obra"
-    },
-    {
-      "url": "https://0100101110101101.org/",
-      "label": "Site oficial de Eva & Franco Mattes"
-    },
-    {
-      "url": "https://www.artsy.net/show/carroll-slash-fletcher-abuse-standards-violations/info",
-      "label": "Exposição Abuse Standards Violations"
-    }
-  ],
-  "tags": [
-    "moderação de conteúdo",
-    "plataformas",
-    "Facebook",
-    "YouTube",
-    "trabalho digital",
-    "vigilância",
-    "Eva & Franco Mattes",
-    "internet",
-    "censura",
-    "arte digital"
-  ]
+  "gallery_json": "[\n        {\n            \"url\":\"/assets/dark-content/01.jpg\",\n            \"alt\":\"Entrevista da série\",\n            \"caption\":\"Moderadores aparecem representados por avatares digitais.\"\n        },\n        {\n            \"url\":\"/assets/dark-content/02.jpg\",\n            \"alt\":\"Instalação\",\n            \"caption\":\"As entrevistas são apresentadas em monitores separados.\"\n        },\n        {\n            \"url\":\"/assets/dark-content/03.jpg\",\n            \"alt\":\"Vista da exposição\",\n            \"caption\":\"A obra revela a infraestrutura humana das plataformas digitais.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://0100101110101101.org/dark-content-trailer/\",\n        \"title\": \"Dark Content — trailer oficial\"\n    },\n    {\n        \"url\": \"https://0100101110101101.org/interview-about-dark-content/\",\n        \"title\": \"Entrevista sobre Dark Content\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\":\"https://0100101110101101.org/dark-content/\",\n            \"label\":\"Página oficial da obra\"\n        },\n        {\n            \"url\":\"https://0100101110101101.org/\",\n            \"label\":\"Site oficial de Eva & Franco Mattes\"\n        },\n        {\n            \"url\":\"https://www.artsy.net/show/carroll-slash-fletcher-abuse-standards-violations/info\",\n            \"label\":\"Exposição Abuse Standards Violations\"\n        }\n    ]",
+  "tags_json": "[\n        \"moderação de conteúdo\",\n        \"plataformas\",\n        \"Facebook\",\n        \"YouTube\",\n        \"trabalho digital\",\n        \"vigilância\",\n        \"Eva & Franco Mattes\",\n        \"internet\",\n        \"censura\",\n        \"arte digital\"\n    ]",
+  "is_published": 1
 }

@@ -4,71 +4,22 @@
   "title": "DOKU",
   "artist_name": "LuYang",
   "artist_country": "China",
-  "year_label": "2020",
-  "start_year": 2020,
+  "year_label": "2019–",
+  "start_year": 2019,
   "period_label": "2020–Presente",
   "period_color": "#8E24AA",
-  "medium": "Instalação multimídia, animação 3D, videogame e performance digital",
-  "summary": "Projeto transmídia protagonizado por um avatar digital que investiga identidade, consciência, morte, espiritualidade budista e inteligência artificial através de animações, instalações e experiências interativas.",
+  "medium": "Projeto transmídia com avatar digital, filmes em animação 3D, captura de movimento, instalações e performances",
+  "summary": "Ciclo contínuo de filmes, instalações e performances protagonizado por DOKU, avatar digital sem gênero criado a partir do rosto e do corpo digitalizados de LuYang.",
   "artist_bio": "LuYang (1984) é uma artista chinesa cuja produção combina animação digital, videogames, motores gráficos, captura de movimento e cultura pop para investigar neurociência, religião, identidade e pós-humanismo. Seu trabalho integra coleções e exposições de instituições como Centre Pompidou, M+, Mori Art Museum, ZKM e Biennale di Venezia.",
   "statement": "DOKU dissolve a ideia de identidade fixa ao substituir o artista por um avatar digital capaz de existir simultaneamente em diferentes corpos, mídias e mundos virtuais.",
-  "body_text": "Desenvolvido a partir de 2020, DOKU é um projeto contínuo centrado em um avatar digital criado por LuYang a partir de seu próprio corpo escaneado. O personagem não possui gênero definido nem corresponde exatamente à artista, funcionando como uma entidade virtual capaz de assumir múltiplas formas e existir simultaneamente em animações, instalações, videogames, videoclipes e ambientes imersivos.\n\nProduzido com captura de movimento, modelagem tridimensional e motores gráficos em tempo real, DOKU percorre universos inspirados por videogames, anime, música eletrônica, cosmologias budistas e visualizações científicas do cérebro. Em diferentes episódios, o avatar morre, renasce, multiplica-se e atravessa estados sucessivos de transformação, articulando conceitos de reencarnação, consciência e pós-humanismo.\n\nAo substituir a presença física da artista por uma entidade digital persistente, LuYang questiona autoria, identidade e corporalidade na cultura computacional. O projeto aproxima arte contemporânea, entretenimento digital e performance virtual sem estabelecer hierarquias entre essas linguagens.\n\nDOKU tornou-se uma das obras mais influentes da década de 2020 ao consolidar o avatar digital como uma prática artística de longa duração, expandindo as possibilidades do worldbuilding e da performance virtual na arte contemporânea.",
-  "quote_text": null,
-  "quote_author": null,
+  "body_text": "DOKU é um projeto contínuo iniciado por LuYang em 2019. Seu protagonista é um avatar digital sem gênero construído a partir da digitalização do rosto e do corpo da artista, combinado a movimentos capturados de diferentes performers.\n\nO nome deriva de dokusho dokushi, expressão budista associada a nascer e morrer sozinho. O personagem atravessa filmes, videoclipes, instalações, performances e ambientes interativos, assumindo formas e estados distintos sem constituir uma identidade fixa.\n\nOs capítulos do ciclo articulam animação 3D, captura facial e corporal, motores gráficos, dança e referências a filosofias budistas. Questões sobre reencarnação, consciência, ilusão, desejo e mortalidade são tratadas por meio de uma estética próxima de videogames, anime e cultura de clubes.\n\nDOKU permite que LuYang se apresente sem depender de presença física, gênero ou de um único corpo. O avatar não é somente representação da artista: funciona como entidade autônoma capaz de atravessar mídias, temporalidades e ciclos de existência.",
+  "quote_text": "DOKU é uma identidade digital sem gênero, capaz de atravessar corpos, mundos e ciclos.",
+  "quote_author": "Texto curatorial",
   "portrait_url": "/assets/doku/portrait.jpg",
   "hero_url": "/assets/doku/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/doku/01.webp",
-      "alt": "Avatar DOKU",
-      "caption": "O avatar digital assume diferentes identidades ao longo do projeto."
-    },
-    {
-      "url": "/assets/doku/02.webp",
-      "alt": "Instalação",
-      "caption": "Animações em larga escala transformam o espaço expositivo em um ambiente imersivo."
-    },
-    {
-      "url": "/assets/doku/03.jpg",
-      "alt": "Cena da animação",
-      "caption": "Budismo, videogames e cultura pop compõem o universo visual de DOKU."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=LuYang+DOKU",
-      "title": "DOKU"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://www.luyang.asia/",
-      "label": "Site oficial"
-    },
-    {
-      "url": "https://www.lissongallery.com/artists/luyang/",
-      "label": "Lisson Gallery"
-    },
-    {
-      "url": "https://www.labiennale.org/en/art/2022/luyang",
-      "label": "Biennale di Venezia 2022"
-    },
-    {
-      "url": "https://www.mplus.org.hk/en/collection/objects/doku-the-self-2021-2022-2022128/",
-      "label": "M+ Hong Kong"
-    }
-  ],
-  "tags": [
-    "avatar",
-    "performance virtual",
-    "animação 3D",
-    "captura de movimento",
-    "videogame",
-    "budismo",
-    "pós-humanismo",
-    "China",
-    "arte digital",
-    "LuYang"
-  ]
+  "gallery_json": "[\n    {\n        \"url\":\"/assets/doku/01.webp\",\n        \"alt\":\"Avatar DOKU\",\n        \"caption\":\"O avatar digital assume diferentes identidades ao longo do projeto.\"\n    },\n    {\n        \"url\":\"/assets/doku/02.webp\",\n        \"alt\":\"Instalação\",\n        \"caption\":\"Animações em larga escala transformam o espaço expositivo em um ambiente imersivo.\"\n    },\n    {\n        \"url\":\"/assets/doku/03.jpg\",\n        \"alt\":\"Cena da animação\",\n        \"caption\":\"Budismo, videogames e cultura pop compõem o universo visual de DOKU.\"\n    }\n]",
+  "videos_json": "[\n    {\n        \"url\": \"https://vimeo.com/luyang\",\n        \"title\": \"Canal oficial de LuYang com filmes da série DOKU\"\n    },\n    {\n        \"url\": \"https://www.fondationlouisvuitton.fr/en/events/lu-yang-doku-the-illusion\",\n        \"title\": \"DOKU The Illusion — documentação da exposição\"\n    }\n]",
+  "references_json": "[\n    {\n        \"url\":\"https://www.luyang.asia/\",\n        \"label\":\"Site oficial\"\n    },\n    {\n        \"url\":\"https://www.lissongallery.com/artists/luyang/\",\n        \"label\":\"Lisson Gallery\"\n    },\n    {\n        \"url\":\"https://www.labiennale.org/en/art/2022/luyang\",\n        \"label\":\"Biennale di Venezia 2022\"\n    },\n    {\n        \"url\":\"https://www.mplus.org.hk/en/collection/objects/doku-the-self-2021-2022-2022128/\",\n        \"label\":\"M+ Hong Kong\"\n    }\n]",
+  "tags_json": "[\n    \"avatar\",\n    \"performance virtual\",\n    \"animação 3D\",\n    \"captura de movimento\",\n    \"videogame\",\n    \"budismo\",\n    \"pós-humanismo\",\n    \"China\",\n    \"arte digital\",\n    \"LuYang\"\n]",
+  "is_published": 1
 }

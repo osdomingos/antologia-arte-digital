@@ -9,58 +9,17 @@
   "period_label": "2020–Presente",
   "period_color": "#8E24AA",
   "medium": "Instalação, imagens produzidas com IA, tipografia, stop motion",
-  "summary": "Instalação que investiga os vieses da inteligência artificial através de criaturas híbridas produzidas com modelos generativos, animação e objetos tipográficos.",
+  "summary": "Exposição que combina imagens produzidas com inteligência artificial, impressões, objetos tipográficos e vídeo para investigar vieses algorítmicos e fusões entre natureza e tecnologia.",
   "artist_bio": "Fernando Velázquez (Montevidéu, 1970) é artista, curador e educador radicado em São Paulo. Sua pesquisa investiga as tecnologias contemporâneas como forças que moldam percepção, cognição e experiência. Trabalha com instalações, vídeo, performance, objetos e sistemas computacionais em uma abordagem crítica da cultura tecnológica.",
-  "statement": "Biastiário propõe que toda inteligência artificial produz também um bestiário: um conjunto de criaturas formadas pelos vieses culturais, históricos e políticos presentes nos dados que alimentam os modelos.",
-  "body_text": "Apresentada em 2025 na Zipper Galeria, Biastiário: matriz das malícias investiga as imagens produzidas por inteligência artificial como sintomas dos sistemas culturais que as originam.\n\nO título combina as palavras \"bias\" (viés) e \"bestiário\", aproximando os antigos livros medievais de criaturas fantásticas dos atuais modelos generativos de imagem. As figuras produzidas pela inteligência artificial parecem simultaneamente familiares e estranhas, como organismos surgidos de uma fusão entre biosfera, tecnosfera, carne, código e glitch.\n\nA instalação reúne grandes imagens impressas que ocupam paredes e teto como afrescos de uma capela imaginária, placas tipográficas fundidas em chumbo contendo poemas e frases, além de um vídeo em stop motion composto por mais de mil imagens. Um pedal permite interromper o fluxo da animação para examinar cada quadro individualmente, revelando os processos internos da geração algorítmica.\n\nEm vez de tratar a IA como instrumento neutro, Fernando Velázquez evidencia que toda tecnologia carrega memórias, preconceitos e escolhas históricas. O trabalho desloca o debate da capacidade técnica dos modelos para as estruturas culturais que determinam aquilo que eles aprendem a imaginar.",
-  "quote_text": "Every artificial intelligence also dreams through human bias.",
-  "quote_author": "Fernando Velázquez",
+  "statement": "Biastiário aproxima o bestiário medieval dos modelos generativos contemporâneos, propondo criaturas formadas pelos vieses culturais, históricos e políticos inscritos nos dados.",
+  "body_text": "Apresentada na Zipper Galeria, em São Paulo, em 2025, Biastiário: matriz das malícias foi a quinta exposição individual de Fernando Velázquez no espaço. O título funde bias — viés, em inglês — e bestiário, tradição medieval que reunia criaturas fantásticas com funções morais e pedagógicas.\n\nAs imagens, produzidas com auxílio de inteligência artificial, ocupavam paredes e teto como afrescos de uma capela imaginária. Seus seres híbridos parecem vestígios de um futuro em que biosfera e tecnosfera se fundiram em uma pós-ecologia de carne, código e glitch.\n\nA exposição também incluía objetos feitos com tipos móveis de chumbo provenientes de antigas gráficas, além de textos e vídeo em stop motion. A materialidade da impressão tipográfica era colocada em tensão com a velocidade das imagens generativas.\n\nAo aproximar tecnologias de épocas distintas, Velázquez mostra que nenhuma técnica é neutra: tanto a prensa quanto os modelos de inteligência artificial carregam decisões, memórias, exclusões e formas de poder.",
+  "quote_text": "Toda tecnologia traz consigo marcas, memórias e vieses.",
+  "quote_author": "Texto curatorial",
   "portrait_url": "/assets/biastiario/portrait.png",
   "hero_url": "/assets/biastiario/hero.webp",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/biastiario/01.webp",
-      "alt": "Vista geral da instalação",
-      "caption": "As imagens ocupam paredes e teto como afrescos contemporâneos."
-    },
-    {
-      "url": "/assets/biastiario/02.webp",
-      "alt": "Imagens produzidas por IA",
-      "caption": "Criaturas híbridas revelam os vieses dos modelos generativos."
-    },
-    {
-      "url": "/assets/biastiario/03.webp",
-      "alt": "Vídeo em stop motion",
-      "caption": "Um pedal permite interromper o fluxo da animação quadro a quadro."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Fernando+Velazquez+Biastiario",
-      "title": "Biastiário: matriz das malícias"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://fernandovelazquez.art/",
-      "label": "Site oficial do artista"
-    },
-    {
-      "url": "https://www.zippergaleria.com.br/en/exhibitions/234-biastiario-matriz-das-malicias-fernando-velazquez/overview/",
-      "label": "Zipper Galeria — Biastiário: matriz das malícias"
-    }
-  ],
-  "tags": [
-    "inteligência artificial",
-    "IA generativa",
-    "bias",
-    "viés algorítmico",
-    "imagem sintética",
-    "stop motion",
-    "tipografia",
-    "glitch",
-    "Fernando Velázquez",
-    "arte digital"
-  ]
+  "gallery_json": "[\n    {\n        \"url\":\"/assets/biastiario/01.webp\",\n        \"alt\":\"Vista geral da instalação\",\n        \"caption\":\"As imagens ocupam paredes e teto como afrescos contemporâneos.\"\n    },\n    {\n        \"url\":\"/assets/biastiario/02.webp\",\n        \"alt\":\"Imagens produzidas por IA\",\n        \"caption\":\"Criaturas híbridas revelam os vieses dos modelos generativos.\"\n    },\n    {\n        \"url\":\"/assets/biastiario/03.webp\",\n        \"alt\":\"Vídeo em stop motion\",\n        \"caption\":\"Um pedal permite interromper o fluxo da animação quadro a quadro.\"\n    }\n]",
+  "videos_json": "[\n    {\n        \"url\": \"https://www.zippergaleria.com.br/exhibitions/234-biastiario-matriz-das-malicias-fernando-velazquez/works/\",\n        \"title\": \"Biastiário: matriz das malícias — documentação da exposição\"\n    }\n]",
+  "references_json": "[\n    {\n        \"url\":\"https://fernandovelazquez.art/\",\n        \"label\":\"Site oficial do artista\"\n    },\n    {\n        \"url\":\"https://www.zippergaleria.com.br/en/exhibitions/234-biastiario-matriz-das-malicias-fernando-velazquez/overview/\",\n        \"label\":\"Zipper Galeria — Biastiário: matriz das malícias\"\n    }\n]",
+  "tags_json": "[\n    \"inteligência artificial\",\n    \"IA generativa\",\n    \"bias\",\n    \"viés algorítmico\",\n    \"imagem sintética\",\n    \"stop motion\",\n    \"tipografia\",\n    \"glitch\",\n    \"Fernando Velázquez\",\n    \"arte digital\"\n]",
+  "is_published": 1
 }

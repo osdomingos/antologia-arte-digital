@@ -17,70 +17,9 @@
   "quote_author": "Texto curatorial",
   "portrait_url": "https://www.ekac.org/kac.portrait.jpg",
   "hero_url": "https://www.ekac.org/Kac.Minitel.Reabracadabra.1985.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "https://www.ekac.org/Kac.Minitel.Reabracadabra.1985.jpg",
-      "alt": "Reabracadabra exibida em um terminal Minitel",
-      "caption": "Eduardo Kac, Reabracadabra, 1985. Terminal Minitel com poema digital animado."
-    },
-    {
-      "url": "https://www.ekac.org/Reabracadabra.8frames.jpg",
-      "alt": "Oito quadros da animação Reabracadabra",
-      "caption": "Sequência de oito momentos da animação de Reabracadabra."
-    },
-    {
-      "url": "https://www.moma.org/media/W1siZiIsIjQzOTkzNCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=a0d8cacc19e93ef9",
-      "alt": "Reabracadabra na coleção do Museum of Modern Art",
-      "caption": "Reabracadabra em terminal Minitel. Acervo do Museum of Modern Art, Nova York."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://vimeo.com/189945892",
-      "title": "Reabracadabra — animação da obra"
-    },
-    {
-      "url": "https://www.youtube.com/results?search_query=Eduardo+Kac+Reabracadabra",
-      "title": "Pesquisar vídeos sobre Reabracadabra"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://anthology.rhizome.org/reabracadabra",
-      "label": "Net Art Anthology — Reabracadabra"
-    },
-    {
-      "url": "https://www.ekac.org/reabracadabraanimation.html",
-      "label": "Eduardo Kac — Reabracadabra"
-    },
-    {
-      "url": "https://www.moma.org/collection/works/290552",
-      "label": "Museum of Modern Art — Reabracadabra"
-    },
-    {
-      "url": "https://www.tate.org.uk/art/artworks/kac-reabracadabra-t16420",
-      "label": "Tate — Reabracadabra"
-    },
-    {
-      "url": "https://rhizome.org/editorial/2016/nov/03/when-net-art-outlives-the-net-eduardo-kacs-poetry-for-videotexto/",
-      "label": "Rhizome — When Net Art Outlives the Net"
-    },
-    {
-      "url": "https://artsandculture.google.com/story/the-making-of-rhizome-s-net-art-anthology-eduardo-kac-s-reabracadabra-rhizome/0gWRpxLUkktNKA",
-      "label": "Google Arts & Culture — preservação de Reabracadabra"
-    }
-  ],
-  "tags": [
-    "videotexto",
-    "Minitel",
-    "poesia digital",
-    "arte em rede",
-    "Brasil",
-    "animação",
-    "linguagem",
-    "preservação digital",
-    "pré-internet",
-    "net art"
-  ]
+  "gallery_json": "[\n        {\n            \"url\": \"https://www.ekac.org/Kac.Minitel.Reabracadabra.1985.jpg\",\n            \"alt\": \"Reabracadabra exibida em um terminal Minitel\",\n            \"caption\": \"Eduardo Kac, Reabracadabra, 1985. Terminal Minitel com poema digital animado.\"\n        },\n        {\n            \"url\": \"https://www.ekac.org/Reabracadabra.8frames.jpg\",\n            \"alt\": \"Oito quadros da animação Reabracadabra\",\n            \"caption\": \"Sequência de oito momentos da animação de Reabracadabra.\"\n        },\n        {\n            \"url\": \"https://www.moma.org/media/W1siZiIsIjQzOTkzNCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=a0d8cacc19e93ef9\",\n            \"alt\": \"Reabracadabra na coleção do Museum of Modern Art\",\n            \"caption\": \"Reabracadabra em terminal Minitel. Acervo do Museum of Modern Art, Nova York.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://vimeo.com/189945892\",\n        \"title\": \"Reabracadabra — registro integral da animação\"\n    },\n    {\n        \"url\": \"https://artsandculture.google.com/story/the-making-of-rhizome-s-net-art-anthology-eduardo-kac-s-reabracadabra-rhizome/0gWRpxLUkktNKA\",\n        \"title\": \"Eduardo Kac comenta a criação e a preservação de Reabracadabra\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\": \"https://anthology.rhizome.org/reabracadabra\",\n            \"label\": \"Net Art Anthology — Reabracadabra\"\n        },\n        {\n            \"url\": \"https://www.ekac.org/reabracadabraanimation.html\",\n            \"label\": \"Eduardo Kac — Reabracadabra\"\n        },\n        {\n            \"url\": \"https://www.moma.org/collection/works/290552\",\n            \"label\": \"Museum of Modern Art — Reabracadabra\"\n        },\n        {\n            \"url\": \"https://www.tate.org.uk/art/artworks/kac-reabracadabra-t16420\",\n            \"label\": \"Tate — Reabracadabra\"\n        },\n        {\n            \"url\": \"https://rhizome.org/editorial/2016/nov/03/when-net-art-outlives-the-net-eduardo-kacs-poetry-for-videotexto/\",\n            \"label\": \"Rhizome — When Net Art Outlives the Net\"\n        },\n        {\n            \"url\": \"https://artsandculture.google.com/story/the-making-of-rhizome-s-net-art-anthology-eduardo-kac-s-reabracadabra-rhizome/0gWRpxLUkktNKA\",\n            \"label\": \"Google Arts & Culture — preservação de Reabracadabra\"\n        }\n    ]",
+  "tags_json": "[\n        \"videotexto\",\n        \"Minitel\",\n        \"poesia digital\",\n        \"arte em rede\",\n        \"Brasil\",\n        \"animação\",\n        \"linguagem\",\n        \"preservação digital\",\n        \"pré-internet\",\n        \"net art\"\n    ]",
+  "is_published": 1
 }

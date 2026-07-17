@@ -4,67 +4,22 @@
   "title": "EverythingIveEverWantedtoKnow.com",
   "artist_name": "Martine Syms",
   "artist_country": "Estados Unidos",
-  "year_label": "2017",
-  "start_year": 2017,
-  "period_label": "2010–2019",
-  "period_color": "#009688",
+  "year_label": "2007",
+  "start_year": 2007,
+  "period_label": "2000–2009",
+  "period_color": "#00a878",
   "medium": "Website, banco de dados, net art",
   "summary": "Obra que transforma anos de buscas realizadas no Google em um retrato autobiográfico composto apenas por dados.",
   "artist_bio": "Martine Syms (1988) é artista, escritora e editora norte-americana. Sua produção investiga raça, linguagem, tecnologia, internet e cultura visual, articulando vídeo, publicação, performance e net art. É uma das principais artistas negras da arte digital contemporânea.",
   "statement": "EverythingIveEverWantedtoKnow.com demonstra que mecanismos de busca produzem uma autobiografia involuntária muito antes das redes sociais transformarem dados pessoais em mercadoria.",
-  "body_text": "Produzida a partir do histórico de pesquisas realizadas entre 2004 e 2007, a obra apresenta exclusivamente as consultas feitas pela artista em mecanismos de busca. O visitante encontra apenas uma longa lista de perguntas, palavras e frases pesquisadas ao longo de vários anos.\n\nNão há fotografias, vídeos ou informações biográficas convencionais. Ainda assim, a sucessão das buscas revela interesses, medos, desejos, dúvidas e mudanças de vida. A obra transforma rastros digitais em autorretrato.\n\nAntecipando discussões sobre vigilância algorítmica, mineração de dados e capitalismo de plataforma, EverythingIveEverWantedtoKnow.com mostra que nossos históricos de busca podem revelar aspectos íntimos da personalidade, mesmo quando produzidos sem intenção autobiográfica.",
-  "quote_text": "Search history is autobiography.",
+  "body_text": "Concluída em 2007, EverythingIveEverWantedtoKnow.com reúne as pesquisas feitas por Martine Syms no Google entre 2004 e 2007. A artista registrou manualmente as consultas durante esse período e depois as organizou em um website.\n\nA interface apresenta uma lista extensa de palavras, perguntas e frases pesquisadas. Não há fotografias nem uma narrativa autobiográfica convencional; ainda assim, o conjunto revela interesses, preocupações, referências culturais, tarefas cotidianas e mudanças de pensamento.\n\nSyms relaciona o projeto à escrita automática e a procedimentos de restrição associados ao Oulipo. O texto é pessoal, mas também composto por linguagem encontrada: cada busca surge do encontro entre uma necessidade individual e a estrutura de um mecanismo de busca.\n\nA obra transforma rastros digitais em autorretrato e antecipa debates sobre memória de plataforma, coleta de dados e a capacidade dos históricos de pesquisa de produzir perfis íntimos de seus usuários.",
+  "quote_text": "O histórico de buscas é uma autobiografia.",
   "quote_author": "Martine Syms",
   "portrait_url": "/assets/everythingiveeverwantedtoknow-com/portrait.jpg",
   "hero_url": "/assets/everythingiveeverwantedtoknow-com/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/everythingiveeverwantedtoknow-com/01.png",
-      "alt": "Interface da obra",
-      "caption": "Buscas."
-    },
-    {
-      "url": "/assets/everythingiveeverwantedtoknow-com/02.png",
-      "alt": "Detalhe das buscas",
-      "caption": "O histórico de pesquisas torna-se narrativa autobiográfica."
-    },
-    {
-      "url": "/assets/everythingiveeverwantedtoknow-com/03.png",
-      "alt": "Versão preservada",
-      "caption": "Documentação da obra na Net Art Anthology."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Martine+Syms+EverythingIveEverWantedtoKnow.com",
-      "title": "Pesquisar vídeos sobre a obra"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://anthology.rhizome.org/everythingiveeverwantedtoknow-com",
-      "label": "Net Art Anthology — EverythingIveEverWantedtoKnow.com"
-    },
-    {
-      "url": "https://everythingiveeverwantedtoknow.com/",
-      "label": "Website da obra"
-    },
-    {
-      "url": "https://www.martinesy.ms/",
-      "label": "Site oficial de Martine Syms"
-    }
-  ],
-  "tags": [
-    "net art",
-    "Google",
-    "dados",
-    "autobiografia",
-    "vigilância",
-    "identidade",
-    "internet",
-    "Martine Syms",
-    "busca",
-    "capitalismo de dados"
-  ]
+  "gallery_json": "[\n        {\n            \"url\":\"/assets/everythingiveeverwantedtoknow-com/01.png\",\n            \"alt\":\"Interface da obra\",\n            \"caption\":\"Buscas.\"\n        },\n        {\n            \"url\":\"/assets/everythingiveeverwantedtoknow-com/02.png\",\n            \"alt\":\"Detalhe das buscas\",\n            \"caption\":\"O histórico de pesquisas torna-se narrativa autobiográfica.\"\n        },\n        {\n            \"url\":\"/assets/everythingiveeverwantedtoknow-com/03.png\",\n            \"alt\":\"Versão preservada\",\n            \"caption\":\"Documentação da obra na Net Art Anthology.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://rhizome.org/editorial/2017/dec/15/growing-up-google-martine-syms/\",\n        \"title\": \"Entrevista com Martine Syms sobre EverythingIveEverWantedtoKnow.com\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\":\"https://anthology.rhizome.org/everythingiveeverwantedtoknow-com\",\n            \"label\":\"Net Art Anthology — EverythingIveEverWantedtoKnow.com\"\n        },\n        {\n            \"url\":\"https://everythingiveeverwantedtoknow.com/\",\n            \"label\":\"Website da obra\"\n        },\n        {\n            \"url\":\"https://www.martinesy.ms/\",\n            \"label\":\"Site oficial de Martine Syms\"\n        }\n    ]",
+  "tags_json": "[\n        \"net art\",\n        \"Google\",\n        \"dados\",\n        \"autobiografia\",\n        \"vigilância\",\n        \"identidade\",\n        \"internet\",\n        \"Martine Syms\",\n        \"busca\",\n        \"capitalismo de dados\"\n    ]",
+  "is_published": 1
 }

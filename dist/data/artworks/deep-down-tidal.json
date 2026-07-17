@@ -8,67 +8,18 @@
   "start_year": 2017,
   "period_label": "2010–2019",
   "period_color": "#009688",
-  "medium": "Vídeo HD monocanal, instalação",
+  "medium": "Vídeo HD monocanal, cor e som, 18 min 40 s",
   "summary": "Vídeo-ensaio que investiga as relações entre infraestrutura da internet, colonialismo, diáspora africana, espiritualidade e comunicação.",
   "artist_bio": "Tabita Rezaire (1989) é artista, pesquisadora e curadora franco-guianense. Sua prática conecta tecnologia, cosmologias africanas, cura, ecologia, ciência e crítica pós-colonial. Seu trabalho foi apresentado no Centre Pompidou, MoMA, Tate Modern, Serpentine, MASP e diversas bienais internacionais.",
-  "statement": "Deep Down Tidal revela que a internet não existe apenas na nuvem: ela repousa fisicamente no fundo do oceano, seguindo trajetórias herdadas do colonialismo.",
-  "body_text": "Produzido em 2017, Deep Down Tidal investiga a infraestrutura física que sustenta a internet global. Em vez de tratar a rede como um espaço abstrato e imaterial, Tabita Rezaire dirige o olhar para os milhares de quilômetros de cabos de fibra óptica instalados no fundo dos oceanos.\n\nA artista demonstra que esses cabos frequentemente seguem antigas rotas marítimas coloniais utilizadas pelo tráfico transatlântico de pessoas escravizadas. Dessa forma, a infraestrutura contemporânea das telecomunicações passa a ser compreendida como continuidade material de processos históricos de colonização, exploração e circulação desigual de poder.\n\nMisturando animação digital, mapas, imagens de arquivo, iconografia espiritual, gráficos científicos e narração ensaística, a obra propõe uma leitura cosmológica da água como meio de transmissão de memória, conhecimento e comunicação. O oceano deixa de ser apenas um espaço geográfico para tornar-se uma interface tecnológica, política e espiritual.\n\nDeep Down Tidal tornou-se uma das obras mais influentes da arte digital contemporânea ao deslocar a discussão da internet das interfaces visíveis para sua infraestrutura material, revelando as relações entre tecnologia, colonialismo, ecologia e conhecimento afro-diaspórico.",
-  "quote_text": null,
-  "quote_author": null,
+  "statement": "Deep Down Tidal revela a materialidade oceânica da internet e relaciona os cabos submarinos contemporâneos às rotas históricas do colonialismo e do tráfico transatlântico.",
+  "body_text": "Deep Down Tidal, de 2017, é um vídeo-ensaio sobre a água como interface de comunicação. A obra percorre cabos de fibra óptica, cidades submersas, corpos afogados, histórias de navegação e formas espirituais de transmissão.\n\nTabita Rezaire parte da infraestrutura física da internet: milhares de quilômetros de cabos instalados no fundo dos oceanos. Muitas dessas linhas acompanham rotas abertas pela expansão colonial e pelo tráfico transatlântico de pessoas escravizadas.\n\nO vídeo combina diagramas, imagens digitais, narração, música e referências cosmológicas. Essa montagem recusa a ideia de que a rede seja uma nuvem imaterial e mostra como circulação de dados, poder geopolítico e extração de recursos permanecem ligados.\n\nAo mesmo tempo, a água aparece como meio de memória e transmissão ancestral. A obra não reduz o oceano a infraestrutura: apresenta-o como espaço vivo em que tecnologias, violências históricas e conhecimentos espirituais se cruzam.",
+  "quote_text": "O oceano é o lugar de uma complexa rede de comunicações.",
+  "quote_author": "Texto curatorial",
   "portrait_url": "/assets/deep-down-tidal/portrait.jpg",
   "hero_url": "/assets/deep-down-tidal/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/deep-down-tidal/01.webp",
-      "alt": "Still do vídeo",
-      "caption": "Cabos submarinos e cosmologias aquáticas estruturam a narrativa da obra."
-    },
-    {
-      "url": "/assets/deep-down-tidal/02.avif",
-      "alt": "Instalação",
-      "caption": "A obra combina vídeo, mapas, animação e ensaio audiovisual."
-    },
-    {
-      "url": "/assets/deep-down-tidal/03.webp",
-      "alt": "Frame do vídeo",
-      "caption": "A água aparece como tecnologia de memória e comunicação."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://vimeo.com/248887185",
-      "title": "Deep Down Tidal"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://tabitarezaire.com/",
-      "label": "Site oficial"
-    },
-    {
-      "url": "https://goodman-gallery.com/exhibitions/exotic-trade-tabita-rezaire/artworks",
-      "label": "Goodman Gallery"
-    },
-    {
-      "url": "https://artsandculture.google.com/asset/deep-down-tidal-tabita-rezaire/rwFOxO-4Jb2cEA",
-      "label": "Google Arts & Culture"
-    },
-    {
-      "url": "https://www.idfa.nl/en/film/b34ff427-21b2-4b49-b44b-cbbf6aa246f6/deep-down-tidal/",
-      "label": "IDFA"
-    }
-  ],
-  "tags": [
-    "internet",
-    "infraestrutura",
-    "cabos submarinos",
-    "colonialismo",
-    "afrofuturismo",
-    "ecologia",
-    "vídeo-ensaio",
-    "telecomunicações",
-    "arte digital",
-    "Tabita Rezaire"
-  ]
+  "gallery_json": "[\n    {\n        \"url\":\"/assets/deep-down-tidal/01.webp\",\n        \"alt\":\"Still do vídeo\",\n        \"caption\":\"Cabos submarinos e cosmologias aquáticas estruturam a narrativa da obra.\"\n    },\n    {\n        \"url\":\"/assets/deep-down-tidal/02.avif\",\n        \"alt\":\"Instalação\",\n        \"caption\":\"A obra combina vídeo, mapas, animação e ensaio audiovisual.\"\n    },\n    {\n        \"url\":\"/assets/deep-down-tidal/03.webp\",\n        \"alt\":\"Frame do vídeo\",\n        \"caption\":\"A água aparece como tecnologia de memória e comunicação.\"\n    }\n]",
+  "videos_json": "[\n    {\n        \"url\": \"https://vimeo.com/248887185\",\n        \"title\": \"Deep Down Tidal — vídeo integral\"\n    },\n    {\n        \"url\": \"https://goodman-gallery.com/artists/tabita-rezaire/deep-down-tidal-118702\",\n        \"title\": \"Deep Down Tidal — documentação da obra\"\n    }\n]",
+  "references_json": "[\n    {\n        \"url\":\"https://tabitarezaire.com/\",\n        \"label\":\"Site oficial\"\n    },\n    {\n        \"url\":\"https://goodman-gallery.com/exhibitions/exotic-trade-tabita-rezaire/artworks\",\n        \"label\":\"Goodman Gallery\"\n    },\n    {\n        \"url\":\"https://artsandculture.google.com/asset/deep-down-tidal-tabita-rezaire/rwFOxO-4Jb2cEA\",\n        \"label\":\"Google Arts & Culture\"\n    },\n    {\n        \"url\":\"https://www.idfa.nl/en/film/b34ff427-21b2-4b49-b44b-cbbf6aa246f6/deep-down-tidal/\",\n        \"label\":\"IDFA\"\n    }\n]",
+  "tags_json": "[\n    \"internet\",\n    \"infraestrutura\",\n    \"cabos submarinos\",\n    \"colonialismo\",\n    \"afrofuturismo\",\n    \"ecologia\",\n    \"vídeo-ensaio\",\n    \"telecomunicações\",\n    \"arte digital\",\n    \"Tabita Rezaire\"\n]",
+  "is_published": 1
 }

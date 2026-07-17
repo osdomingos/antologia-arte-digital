@@ -13,44 +13,13 @@
   "artist_bio": "Ben F. Laposky (1914–2000) foi um artista e matemático norte-americano considerado um dos pioneiros da arte eletrônica e da arte computacional. Seus experimentos antecedem o uso do computador digital na produção artística.",
   "statement": "Oscillons demonstra que sinais eletrônicos podem ser utilizados como matéria-prima para a produção de imagens abstratas, antecipando diversas discussões posteriores sobre computação gráfica e arte digital.",
   "body_text": "Em Oscillons, Laposky utilizava circuitos analógicos para controlar a trajetória do feixe luminoso de um osciloscópio. As imagens eram registradas fotograficamente em longa exposição, transformando fenômenos elétricos invisíveis em composições abstratas. Embora não empregasse computadores digitais, a série é frequentemente considerada um dos primeiros marcos da arte digital devido à utilização de processos eletrônicos e matemáticos como procedimento criativo.\n\nSua pesquisa inaugura uma mudança importante: a imagem deixa de ser produzida diretamente pela mão do artista e passa a emergir da manipulação de sistemas tecnológicos.",
-  "quote_text": "Electronic abstractions.",
+  "quote_text": "Abstrações eletrônicas.",
   "quote_author": "Ben Laposky",
   "portrait_url": "/assets/oscillons/ben-laposky.jpg",
   "hero_url": "/assets/oscillons/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/oscillons/01.jpg",
-      "alt": "Oscillon nº 4",
-      "caption": "Uma das primeiras imagens eletrônicas produzidas por Laposky."
-    },
-    {
-      "url": "/assets/oscillons/02.jpg",
-      "alt": "Conjunto de Oscillons",
-      "caption": "Seleção de fotografias da série Oscillons."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/results?search_query=Ben+Laposky+Oscillons",
-      "title": "Vídeos sobre Ben Laposky e Oscillons"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Ben_Laposky",
-      "label": "Wikipedia — Ben Laposky"
-    },
-    {
-      "url": "https://computerhistory.org/",
-      "label": "Computer History Museum"
-    }
-  ],
-  "tags": [
-    "arte eletrônica",
-    "osciloscópio",
-    "abstração",
-    "história da arte digital",
-    "pioneiros"
-  ]
+  "gallery_json": "[\n        {\n            \"url\": \"/assets/oscillons/01.jpg\",\n            \"alt\": \"Oscillon nº 4\",\n            \"caption\": \"Uma das primeiras imagens eletrônicas produzidas por Laposky.\"\n        },\n        {\n            \"url\": \"/assets/oscillons/02.jpg\",\n            \"alt\": \"Conjunto de Oscillons\",\n            \"caption\": \"Seleção de fotografias da série Oscillons.\"\n        }\n    ]",
+  "videos_json": "[]",
+  "references_json": "[\n        {\n            \"url\": \"https://en.wikipedia.org/wiki/Ben_Laposky\",\n            \"label\": \"Wikipedia — Ben Laposky\"\n        },\n        {\n            \"url\": \"https://computerhistory.org/\",\n            \"label\": \"Computer History Museum\"\n        }\n    ]",
+  "tags_json": "[\n        \"arte eletrônica\",\n        \"osciloscópio\",\n        \"abstração\",\n        \"história da arte digital\",\n        \"pioneiros\"\n    ]",
+  "is_published": 1
 }

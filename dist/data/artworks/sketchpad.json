@@ -13,59 +13,13 @@
   "artist_bio": "Ivan Sutherland, nascido em 1938, é um cientista da computação norte-americano e um dos pioneiros da computação gráfica. Desenvolveu Sketchpad durante seu doutorado em Engenharia Elétrica no Massachusetts Institute of Technology, concluído em 1963.",
   "statement": "Sketchpad transforma o computador de uma máquina operada por comandos abstratos em um espaço visual no qual a pessoa pode agir diretamente sobre imagens.",
   "body_text": "Sketchpad foi desenvolvido por Ivan Sutherland no computador experimental TX-2 do MIT Lincoln Laboratory. Utilizando uma caneta óptica, o usuário podia apontar diretamente para a tela, desenhar linhas, selecionar elementos e modificar figuras geométricas em tempo real.\n\nO sistema introduziu uma forma de interação radicalmente diferente da computação baseada apenas em cartões perfurados, números e comandos textuais. A tela deixou de ser somente um dispositivo de saída e passou a funcionar como uma superfície ativa de criação.\n\nSketchpad também permitia estabelecer relações e restrições entre elementos geométricos. Linhas podiam ser mantidas paralelas ou perpendiculares, formas podiam compartilhar dimensões e alterações feitas em um elemento original podiam ser propagadas para suas cópias.\n\nEssa lógica antecipou recursos presentes em programas de desenho vetorial, modelagem tridimensional, arquitetura, engenharia e interfaces gráficas contemporâneas. Sua importância para a arte digital está menos em uma imagem específica e mais na criação de um novo modo de produzir imagens: desenhar, editar e organizar formas diretamente dentro de um sistema computacional.",
-  "quote_text": "The Sketchpad system makes it possible for a man and a computer to converse rapidly through the medium of line drawings.",
+  "quote_text": "O sistema Sketchpad torna possível que uma pessoa e um computador conversem rapidamente por meio de desenhos lineares.",
   "quote_author": "Ivan Sutherland",
   "portrait_url": "/assets/sketchpad/ivan-sutherland.jpg",
   "hero_url": "/assets/sketchpad/hero.jpg",
-  "is_published": 1,
-  "gallery": [
-    {
-      "url": "/assets/sketchpad/01.png",
-      "alt": "Ivan Sutherland utilizando Sketchpad no computador TX-2",
-      "caption": "Ivan Sutherland demonstra Sketchpad utilizando uma caneta óptica."
-    },
-    {
-      "url": "/assets/sketchpad/02.jpg",
-      "alt": "Interface gráfica do sistema Sketchpad",
-      "caption": "Formas geométricas manipuladas diretamente na tela do TX-2."
-    },
-    {
-      "url": "/assets/sketchpad/03.jpg",
-      "alt": "Diagrama produzido com Sketchpad",
-      "caption": "Desenho estruturado produzido no sistema Sketchpad."
-    }
-  ],
-  "videos": [
-    {
-      "url": "https://www.youtube.com/watch?v=6orsmFndx_o",
-      "title": "Ivan Sutherland demonstrando Sketchpad"
-    }
-  ],
-  "references": [
-    {
-      "url": "https://dspace.mit.edu/entities/publication/b5e8025c-c8b2-4843-84e0-76db824e07e6",
-      "label": "MIT — Sketchpad: A Man-Machine Graphical Communication System"
-    },
-    {
-      "url": "https://www.computerhistory.org/revolution/computer-graphics-music-and-art/15/209",
-      "label": "Computer History Museum — Don't Write It, Draw It"
-    },
-    {
-      "url": "https://computerhistory.org/blog/the-remarkable-ivan-sutherland/",
-      "label": "Computer History Museum — The Remarkable Ivan Sutherland"
-    },
-    {
-      "url": "https://www.computerhistory.org/timeline/1963/",
-      "label": "Computer History Museum — Timeline 1963"
-    }
-  ],
-  "tags": [
-    "computação gráfica",
-    "interface gráfica",
-    "interação humano-computador",
-    "caneta óptica",
-    "desenho vetorial",
-    "CAD",
-    "manipulação direta"
-  ]
+  "gallery_json": "[\n        {\n            \"url\": \"/assets/sketchpad/01.png\",\n            \"alt\": \"Ivan Sutherland utilizando Sketchpad no computador TX-2\",\n            \"caption\": \"Ivan Sutherland demonstra Sketchpad utilizando uma caneta óptica.\"\n        },\n        {\n            \"url\": \"/assets/sketchpad/02.jpg\",\n            \"alt\": \"Interface gráfica do sistema Sketchpad\",\n            \"caption\": \"Formas geométricas manipuladas diretamente na tela do TX-2.\"\n        },\n        {\n            \"url\": \"/assets/sketchpad/03.jpg\",\n            \"alt\": \"Diagrama produzido com Sketchpad\",\n            \"caption\": \"Desenho estruturado produzido no sistema Sketchpad.\"\n        }\n    ]",
+  "videos_json": "[\n    {\n        \"url\": \"https://www.youtube.com/watch?v=5RyU50qbvzQ\",\n        \"title\": \"Demonstração histórica do Sketchpad\"\n    }\n]",
+  "references_json": "[\n        {\n            \"url\": \"https://dspace.mit.edu/entities/publication/b5e8025c-c8b2-4843-84e0-76db824e07e6\",\n            \"label\": \"MIT — Sketchpad: A Man-Machine Graphical Communication System\"\n        },\n        {\n            \"url\": \"https://www.computerhistory.org/revolution/computer-graphics-music-and-art/15/209\",\n            \"label\": \"Computer History Museum — Don't Write It, Draw It\"\n        },\n        {\n            \"url\": \"https://computerhistory.org/blog/the-remarkable-ivan-sutherland/\",\n            \"label\": \"Computer History Museum — The Remarkable Ivan Sutherland\"\n        },\n        {\n            \"url\": \"https://www.computerhistory.org/timeline/1963/\",\n            \"label\": \"Computer History Museum — Timeline 1963\"\n        }\n    ]",
+  "tags_json": "[\n        \"computação gráfica\",\n        \"interface gráfica\",\n        \"interação humano-computador\",\n        \"caneta óptica\",\n        \"desenho vetorial\",\n        \"CAD\",\n        \"manipulação direta\"\n    ]",
+  "is_published": 1
 }
